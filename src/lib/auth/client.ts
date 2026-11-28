@@ -1,6 +1,7 @@
 import { genericOAuthClient } from "better-auth/client/plugins";
 import { createAuthClient } from "better-auth/react";
 import { runPreSignInSignOut, runSignOut } from "../../../scripts/sign-out-plan.mjs";
+import { abrirEntradaRevelatio, almacenCasa, aplicarMensaje, esperarMensajeCasa, publicarCasa } from "@/lib/revelatio-casa";
 import { GROK_PROVIDERS } from "./providers";
 
 /**
@@ -91,22 +92,34 @@ type PopupMessage = { source: "grok-auth-popup"; token: string | null; error?: s
  *   `popup.server.ts`) — 302s to the broker/upstream login (no app chrome) and,
  *   on return, posts the session bearer token back. We store it and refresh the
  *   session; no top-level navigation of the iframe to the broker.
- * - **Deployed** (and local non-iframe): a normal full-page redirect into the broker.
+ * - **Deployed** (and local non-iframe): abre el popup de RevelatiO
+ *   (`/entrar?popup=1`). La cuenta Peregrino y el cuaderno son los de esa casa.
+ *   `/api/auth` de este sitio no es la sesión.
  *
- * Either way it clears any existing local session FIRST so switching providers
- * actually switches identity.
+ * En el sitio publicado la ventana de RevelatiO se abre en el mismo gesto,
+ * antes de cualquier espera. En la vista previa se cierra la sesión local
+ * antes de seguir, para que cambiar de proveedor cambie la identidad.
  */
 export async function signIn(
   providerId: string,
   opts: { callbackURL?: string; errorCallbackURL?: string } = {},
 ): Promise<void> {
   const callbackURL = opts.callbackURL ?? "/";
-  const errorCallbackURL = opts.errorCallbackURL ?? "/";
+
+  if (!inLivePreview()) {
+    const popup = abrirEntradaRevelatio();
+    if (!popup) throw new Error("El navegador bloqueó la ventana de entrada. Permite ventanas para entrar.");
+    const msg = await esperarMensajeCasa(popup);
+    if (msg.type === "cancelled") throw new Error("Entrada cancelada.");
+    aplicarMensaje(msg, almacenCasa());
+    publicarCasa();
+    return;
+  }
 
   // Open the popup SYNCHRONOUSLY on the user gesture — before any await
   // (including signOut). Awaiting first drops user-gesture privilege in some
   // browsers when the opener is a cross-origin live-preview iframe.
-  const popup = inLivePreview() ? openSignInPopup(providerId) : null;
+  const popup = openSignInPopup(providerId);
 
   // Clear any prior session so switching providers actually switches identity.
   // Bounded because the popup is already open — a request that never settles
@@ -142,14 +155,6 @@ export async function signIn(
     }
     return;
   }
-
-  const { data, error } = await authClient.signIn.oauth2({
-    providerId,
-    callbackURL,
-    errorCallbackURL,
-  });
-  if (error) throw new Error(error.message ?? "Sign-in failed");
-  if (data?.url) window.location.href = data.url;
 }
 
 /**

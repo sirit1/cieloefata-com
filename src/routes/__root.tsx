@@ -1,5 +1,6 @@
 import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
+import { CasaProvider } from "@/lib/revelatio-casa-react";
 import { FichaPalabra } from "@/components/ficha-palabra";
 import { IdleBar } from "@/components/idle-bar";
 import { EnlacesVuelta } from "@/components/enlaces-vuelta";
@@ -58,6 +59,7 @@ export const Route = createRootRoute({
       <body className="min-h-dvh bg-parchment text-ink">
         <PreviewHostBridge />
         <IdleBar />
+        <CasaProvider>
         <AuthProvider>
           <div className="flex min-h-dvh flex-col">
             <BannerVerdad />
@@ -72,6 +74,7 @@ export const Route = createRootRoute({
           <EnlacesVuelta />
           <Medicion />
         </AuthProvider>
+        </CasaProvider>
         <Scripts />
       </body>
     </html>

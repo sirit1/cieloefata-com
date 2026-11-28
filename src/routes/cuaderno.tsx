@@ -1,23 +1,21 @@
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { CuadernoEstudio } from "@/components/cuaderno-estudio";
+import { HojaCuaderno } from "@/components/hoja-cuaderno";
 import { LeerCapitulo } from "@/components/leer-capitulo";
 import { Refs } from "@/components/cite";
 import { Retomar } from "@/components/retomar";
 import { aulaSinActo, cerrarAulaSiEscrito, type AulaAbierta } from "@/lib/aula-abierta";
-import { useCurrentUser } from "@/lib/auth/use-current-user";
-import { authEnabled, signIn } from "@/lib/auth/client";
+import { signIn } from "@/lib/auth/client";
 import { GROK_PROVIDERS } from "@/lib/auth/providers";
-import { guardarActo, leerActos } from "@/lib/cuaderno.functions";
 import {
   clearBorrador,
   loadBorrador,
-  loadCuaderno,
   saveBorrador,
-  saveCuaderno,
   type CuadernoDraft,
   type CuadernoEntry,
 } from "@/lib/cuaderno-store";
+import { useCasa } from "@/lib/use-casa";
+import { notaNueva } from "@/lib/revelatio-casa";
 import { semanaVigente } from "@/lib/calendario";
 import { CUADERNO_VACIO } from "@/lib/copy-nivel";
 import { PRIMERA_VEZ } from "@/lib/pilar";
@@ -52,8 +50,8 @@ export const Route = createFileRoute("/cuaderno")({
 
 function CuadernoPage() {
   const { ref = "" } = Route.useSearch();
-  const user = useCurrentUser();
-  const userId = user && !user.isDevFallback ? user.id : null;
+  const casa = useCasa();
+  const clave = casa.sesion ? "peregrino" : null;
   const [items, setItems] = useState<CuadernoEntry[]>([]);
   const [indicativo, setIndicativo] = useState("");
   const [decision, setDecision] = useState("");
@@ -66,27 +64,19 @@ function CuadernoPage() {
 
   useEffect(() => {
     setHidratado(false);
-    const local = loadCuaderno(userId);
-    setItems(local);
+    const actos = casa.notas
+      .filter((note) => note.kind === "decision" && !note.deleted)
+      .map((note) => ({
+        ref: note.ref,
+        indicativo: "",
+        decision: note.body,
+        testigo: "",
+        note: "",
+        at: note.at,
+      }));
+    setItems(actos);
     setPendiente(aulaSinActo());
-    const draft = loadBorrador(userId);
-    if (userId) {
-      leerActos()
-        .then((rows) => {
-          const byAt = new Map<string, CuadernoEntry>();
-          for (const row of rows) byAt.set(row.at, row);
-          for (const row of local) {
-            if (!byAt.has(row.at)) {
-              byAt.set(row.at, row);
-              void guardarActo({ data: row }).catch(() => undefined);
-            }
-          }
-          const merged = [...byAt.values()].sort((a, b) => b.at.localeCompare(a.at));
-          saveCuaderno(merged, userId);
-          setItems(merged);
-        })
-        .catch(() => undefined);
-    }
+    const draft = loadBorrador(clave);
     if (ref) {
       setPassage(ref);
       if (draft && draft.ref === ref) {
@@ -104,12 +94,12 @@ function CuadernoPage() {
     }
     const t = window.setTimeout(() => setHidratado(true), 0);
     return () => window.clearTimeout(t);
-  }, [ref, userId]);
+  }, [ref, casa.notas, clave]);
 
   useEffect(() => {
     if (!hidratado) return;
-    saveBorrador({ ref: passage, indicativo, decision, testigo, note }, userId);
-  }, [hidratado, passage, indicativo, decision, testigo, note, userId]);
+    saveBorrador({ ref: passage, indicativo, decision, testigo, note }, clave);
+  }, [hidratado, passage, indicativo, decision, testigo, note, clave]);
 
   function aplicar(draft: CuadernoDraft | { ref: string }) {
     setPassage(draft.ref);
@@ -121,40 +111,44 @@ function CuadernoPage() {
     }
   }
 
-  function save(e: React.FormEvent) {
+  async function save(e: React.FormEvent) {
     e.preventDefault();
     if (!decision.trim()) return;
-    const next: CuadernoEntry[] = [
-      {
-        ref: passage.trim() || "Sin referencia",
-        indicativo: indicativo.trim(),
-        decision: decision.trim(),
-        testigo: testigo.trim(),
-        note: note.trim(),
-        at: new Date().toISOString(),
-      },
-      ...items,
-    ];
-    saveCuaderno(next, userId);
-    if (userId) void guardarActo({ data: next[0] }).catch(() => undefined);
-    setItems(next);
+    if (!casa.sesion) {
+      casa.entrar();
+      return;
+    }
+    const refPaso = passage.trim() || "Sin referencia";
+    const body = [
+      indicativo.trim() ? `Indicativo: ${indicativo.trim()}` : "",
+      decision.trim(),
+      testigo.trim() ? `Testigo: ${testigo.trim()}` : "",
+      note.trim(),
+    ]
+      .filter(Boolean)
+      .join("\n\n");
+    try {
+      await casa.guardar([notaNueva({ ref: refPaso, body, kind: "decision" })]);
+    } catch {
+      return;
+    }
     setIndicativo("");
     setDecision("");
     setTestigo("");
     setNote("");
     setPassage("");
-    clearBorrador(userId);
-    cerrarAulaSiEscrito(passage.trim() || "Sin referencia");
+    clearBorrador(clave);
+    cerrarAulaSiEscrito(refPaso);
     setPendiente(aulaSinActo());
-    setGuardado(passage.trim() || "Sin referencia");
+    setGuardado(refPaso);
   }
 
   const semana = semanaVigente();
   const ficha = fichaEstudio(semana.studySlug);
   const vacio = items.length === 0;
-  const persistencia = userId
-    ? "Lo que escribes queda guardado en tu cuenta y lo verás en cualquier dispositivo donde inicies sesión. No se comparte con nadie."
-    : "Por ahora lo que escribes se guarda solo en este navegador. Si inicias sesión, lo verás también en tus otros dispositivos.";
+  const persistencia = casa.sesion
+    ? "Lo escrito queda en el cuaderno de tu cuenta Peregrino, el mismo de RevelatiO."
+    : "Para guardar el acto hay que entrar con esa cuenta. Este sitio no guarda otro cuaderno.";
 
   return (
     <main className="mx-auto max-w-2xl px-4 py-16 md:py-24">
@@ -186,7 +180,7 @@ function CuadernoPage() {
         </Link>
       </p>
 
-      <Retomar userId={userId} onContinuar={aplicar} />
+      <Retomar userId={clave} onContinuar={aplicar} />
 
       {vacio ? (
         <aside className="mt-8 border border-rule bg-paper px-5 py-6">
@@ -308,7 +302,7 @@ function CuadernoPage() {
       <section className="mt-12">
         <h2 className="font-serif text-2xl">Lo escrito</h2>
         <p className="mt-3 font-sans text-sm text-ink-soft">{persistencia}</p>
-        {authEnabled && !userId ? (
+        {!casa.sesion ? (
           <p className="mt-3 font-sans text-sm">
             {GROK_PROVIDERS.map((p, i) => (
               <span key={p.providerId}>
@@ -327,7 +321,7 @@ function CuadernoPage() {
         {items.length === 0 ? (
           <p className="mt-4 leading-relaxed text-ink-soft">
             Cuando se guarde el primer acto, quedará aquí, con fecha.
-            {userId ? " La cuenta lo guarda." : " Este navegador lo recuerda hasta que entres."}
+            {casa.sesion ? " La cuenta lo guarda." : " Entra para guardarlo en el cuaderno."}
           </p>
         ) : (
           <ul className="mt-6 space-y-6">
@@ -369,7 +363,7 @@ function CuadernoPage() {
           Escuela, lectura diaria y maná. Estas notas viven en la cuenta de quien entra. El acto de
           obediencia de arriba sigue siendo el de Santiago: ser hacedor de la palabra.
         </p>
-        <CuadernoEstudio leccion={null} />
+        <HojaCuaderno leccion={null} />
       </section>
     </main>
   );

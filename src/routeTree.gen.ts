@@ -74,6 +74,7 @@ import { Route as ApiCuadernoHigieneRouteImport } from './routes/api/cuaderno/hi
 import { Route as CursoExamenSlugRouteImport } from './routes/curso/examen/$slug'
 import { Route as EstudiosSlugGuiaRouteImport } from './routes/estudios/$slug_.guia'
 import { Route as ApiCuadernoAudioIdRouteImport } from './routes/api/cuaderno/audio/$id'
+import { Route as ApiCursoAudioDiaRouteImport } from './routes/api/curso/audio/$dia'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -401,6 +402,11 @@ const ApiCuadernoAudioIdRoute = ApiCuadernoAudioIdRouteImport.update({
   path: '/api/cuaderno/audio/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiCursoAudioDiaRoute = ApiCursoAudioDiaRouteImport.update({
+  id: '/api/curso/audio/$dia',
+  path: '/api/curso/audio/$dia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -468,6 +474,7 @@ export interface FileRoutesByFullPath {
   '/curso/examen/$slug': typeof CursoExamenSlugRoute
   '/estudios/$slug/guia': typeof EstudiosSlugGuiaRoute
   '/api/cuaderno/audio/$id': typeof ApiCuadernoAudioIdRoute
+  '/api/curso/audio/$dia': typeof ApiCursoAudioDiaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -535,6 +542,7 @@ export interface FileRoutesByTo {
   '/curso/examen/$slug': typeof CursoExamenSlugRoute
   '/estudios/$slug/guia': typeof EstudiosSlugGuiaRoute
   '/api/cuaderno/audio/$id': typeof ApiCuadernoAudioIdRoute
+  '/api/curso/audio/$dia': typeof ApiCursoAudioDiaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -603,6 +611,7 @@ export interface FileRoutesById {
   '/curso/examen/$slug': typeof CursoExamenSlugRoute
   '/estudios/$slug_/guia': typeof EstudiosSlugGuiaRoute
   '/api/cuaderno/audio/$id': typeof ApiCuadernoAudioIdRoute
+  '/api/curso/audio/$dia': typeof ApiCursoAudioDiaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -672,6 +681,7 @@ export interface FileRouteTypes {
     | '/curso/examen/$slug'
     | '/estudios/$slug/guia'
     | '/api/cuaderno/audio/$id'
+    | '/api/curso/audio/$dia'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -739,6 +749,7 @@ export interface FileRouteTypes {
     | '/curso/examen/$slug'
     | '/estudios/$slug/guia'
     | '/api/cuaderno/audio/$id'
+    | '/api/curso/audio/$dia'
   id:
     | '__root__'
     | '/'
@@ -806,6 +817,7 @@ export interface FileRouteTypes {
     | '/curso/examen/$slug'
     | '/estudios/$slug_/guia'
     | '/api/cuaderno/audio/$id'
+    | '/api/curso/audio/$dia'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -873,6 +885,7 @@ export interface RootRouteChildren {
   CursoExamenSlugRoute: typeof CursoExamenSlugRoute
   EstudiosSlugGuiaRoute: typeof EstudiosSlugGuiaRoute
   ApiCuadernoAudioIdRoute: typeof ApiCuadernoAudioIdRoute
+  ApiCursoAudioDiaRoute: typeof ApiCursoAudioDiaRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -1332,6 +1345,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiCuadernoAudioIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/curso/audio/$dia': {
+      id: '/api/curso/audio/$dia'
+      path: '/api/curso/audio/$dia'
+      fullPath: '/api/curso/audio/$dia'
+      preLoaderRoute: typeof ApiCursoAudioDiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -1412,6 +1432,7 @@ const rootRouteChildren: RootRouteChildren = {
   CursoExamenSlugRoute: CursoExamenSlugRoute,
   EstudiosSlugGuiaRoute: EstudiosSlugGuiaRoute,
   ApiCuadernoAudioIdRoute: ApiCuadernoAudioIdRoute,
+  ApiCursoAudioDiaRoute: ApiCursoAudioDiaRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

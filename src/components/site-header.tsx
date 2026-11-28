@@ -2,6 +2,7 @@ import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
 import { Menu, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Seal } from "@/components/seal";
+import { TitularCuenta } from "@/components/titular-cuenta";
 import { SostenerBoton } from "@/components/sostener";
 import { TemaBoton } from "@/components/tema-boton";
 import { VolverRevelatio } from "@/components/volver-revelatio";
@@ -123,8 +124,10 @@ export function SiteHeader() {
               pathname === "/sostener" ? "bg-gold-soft text-navy" : "text-parchment"
             }`}
           />
+          <TitularCuenta />
         </nav>
         <div className="ml-auto flex items-center lg:hidden">
+          <TitularCuenta alSalir={() => setOpen(false)} />
           <Link to="/buscar" className="icono-btn" aria-label="Buscar" onClick={() => setOpen(false)}>
             <Search size={20} aria-hidden />
           </Link>
@@ -176,6 +179,9 @@ export function SiteHeader() {
               >
                 El camino
               </Link>
+            </li>
+            <li>
+              <TitularCuenta alSalir={() => setOpen(false)} />
             </li>
           </ul>
           <p className="mx-auto mt-4 max-w-5xl font-serif text-sm text-parchment/80">

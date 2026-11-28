@@ -1,5 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { CuadernoLado } from "@/components/cuaderno-estudio";
+import { EscucharLeccion } from "@/components/escuchar-leccion";
 import { IndiceLeccion } from "@/components/indice-leccion";
 import { LeccionCuerpo } from "@/components/leccion-curso";
 import { Subir } from "@/components/subir";
@@ -62,6 +63,7 @@ function DiaPage() {
           · Día {dia.n}
         </p>
         <h1 className="mt-3">{dia.titulo}</h1>
+        <EscucharLeccion dia={dia.n} />
         <p className="casa-una-linea mt-4">
           Versículo para memorizar: {dia.cita}
         </p>
