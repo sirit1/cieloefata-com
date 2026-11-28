@@ -92,6 +92,37 @@ body:has(.casa-escuela) {
   height: auto;
 }
 
+.casa-escuela .casa-muestra {
+  display: grid;
+  grid-template-columns: minmax(0, 34rem) minmax(16rem, 1fr);
+  gap: 1.1rem 1.6rem;
+  align-items: start;
+  margin: 1.75rem 0 0;
+}
+
+.casa-escuela .casa-muestra-foto {
+  display: block;
+}
+
+.casa-escuela .casa-muestra-foto:focus-visible {
+  outline: 2px solid #1e3a6e;
+  outline-offset: 3px;
+}
+
+.casa-escuela .casa-muestra img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2c9a4;
+  background: #fffaf3;
+}
+
+.casa-escuela .casa-muestra figcaption {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
 .casa-escuela .casa-dias {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -209,9 +240,18 @@ body:has(.casa-escuela) {
 }
 
 @media (max-width: 720px) {
-  .casa-escuela .casa-hero { grid-template-columns: 1fr; }
-  .casa-escuela .casa-dias { grid-template-columns: 1fr 1fr; }
-  .casa-escuela .casa-sello { width: 88px; }
+  .casa-escuela .casa-hero {
+    grid-template-columns: 1fr;
+  }
+  .casa-escuela .casa-dias {
+    grid-template-columns: 1fr 1fr;
+  }
+  .casa-escuela .casa-sello {
+    width: 88px;
+  }
+  .casa-escuela .casa-muestra {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* El cuaderno acompaña el scroll en la lección. En el teléfono es una hoja, no una segunda columna. */
