@@ -3,13 +3,15 @@ import { createFileRoute } from "@tanstack/react-router";
 export const Route = createFileRoute("/api/curso/audio/$dia")({
   server: {
     handlers: {
-      GET: async ({ request, params }) => {
-        const { traerAudioLeccion } = await import("@/lib/curso/audio-drive");
-        return traerAudioLeccion(params.dia, request);
+      GET: async ({ params }) => {
+        const { redirigirAudioLeccion } =
+          await import("@/lib/curso/audio-publico");
+        return redirigirAudioLeccion(params.dia);
       },
-      HEAD: async ({ request, params }) => {
-        const { traerAudioLeccion } = await import("@/lib/curso/audio-drive");
-        return traerAudioLeccion(params.dia, request);
+      HEAD: async ({ params }) => {
+        const { redirigirAudioLeccion } =
+          await import("@/lib/curso/audio-publico");
+        return redirigirAudioLeccion(params.dia);
       },
     },
   },
