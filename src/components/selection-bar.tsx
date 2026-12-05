@@ -1,10 +1,10 @@
 import { Highlighter } from "lucide-react";
 import { useEffect, useState } from "react";
-import { GROK_PROVIDERS, authEnabled, signIn } from "@/lib/auth/client";
-import { useCurrentUserState } from "@/lib/auth/use-current-user";
+import { GROK_PROVIDERS, signIn } from "@/lib/auth/client";
 import { contextoDesdeDom, fechaLocal } from "@/lib/cuaderno-dom";
 import type { ContextoNota } from "@/lib/cuaderno-estudio";
-import { crearNotaEstudio } from "@/lib/cuaderno-estudio.functions";
+import { useCasa } from "@/lib/use-casa";
+import { notaNueva } from "@/lib/revelatio-casa";
 
 type Sel = { text: string; x: number; y: number; node: Node | null };
 
@@ -14,8 +14,8 @@ function editable(n: Node | null) {
 }
 
 export function SelectionBar() {
-  const { user, isPending } = useCurrentUserState();
-  const conCuenta = Boolean(user) && (!authEnabled || !user?.isDevFallback);
+  const casa = useCasa();
+  const conCuenta = Boolean(casa.sesion);
   const [sel, setSel] = useState<Sel | null>(null);
   const [mensaje, setMensaje] = useState("");
   const [aviso, setAviso] = useState(false);
@@ -64,7 +64,7 @@ export function SelectionBar() {
   }, []);
 
   async function guardar(contexto: ContextoNota) {
-    if (isPending) return;
+    if (!casa.listo) return;
     if (!conCuenta) {
       window.dispatchEvent(
         new CustomEvent<ContextoNota>("cuaderno-estudio-borrador", {
@@ -80,7 +80,14 @@ export function SelectionBar() {
     }
     setGuardando(true);
     try {
-      await crearNotaEstudio({ data: { ...contexto, texto: "" } });
+      await casa.guardar([
+        notaNueva({
+          ref: contexto.referencia || contexto.fuente || "Cielo Efata",
+          verse: contexto.pasaje || undefined,
+          body: contexto.textoSeleccionado,
+          kind: "recorte",
+        }),
+      ]);
       window.dispatchEvent(new CustomEvent("cuaderno-estudio-actualizado"));
       setAviso(false);
       setMensaje(

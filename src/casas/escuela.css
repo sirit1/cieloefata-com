@@ -1,4 +1,4 @@
-/* Casa Escuela: academia, sello y días publicados del módulo uno.
+/* Casa Escuela: academia, sello y lecciones del curso. */
    Títulos: Playfair Display. Cuerpo: Karla.
    Cabecera y pie siguen Cormorant y Source Sans.
    No hay avance inventado: la rejilla muestra los días que de verdad están publicados. */
@@ -90,6 +90,37 @@ body:has(.casa-escuela) {
 .casa-escuela .casa-sello {
   width: 120px;
   height: auto;
+}
+
+.casa-escuela .casa-muestra {
+  display: grid;
+  grid-template-columns: minmax(0, 34rem) minmax(16rem, 1fr);
+  gap: 1.1rem 1.6rem;
+  align-items: start;
+  margin: 1.75rem 0 0;
+}
+
+.casa-escuela .casa-muestra-foto {
+  display: block;
+}
+
+.casa-escuela .casa-muestra-foto:focus-visible {
+  outline: 2px solid #1e3a6e;
+  outline-offset: 3px;
+}
+
+.casa-escuela .casa-muestra img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2c9a4;
+  background: #fffaf3;
+}
+
+.casa-escuela .casa-muestra figcaption {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
 }
 
 .casa-escuela .casa-dias {
@@ -209,9 +240,18 @@ body:has(.casa-escuela) {
 }
 
 @media (max-width: 720px) {
-  .casa-escuela .casa-hero { grid-template-columns: 1fr; }
-  .casa-escuela .casa-dias { grid-template-columns: 1fr 1fr; }
-  .casa-escuela .casa-sello { width: 88px; }
+  .casa-escuela .casa-hero {
+    grid-template-columns: 1fr;
+  }
+  .casa-escuela .casa-dias {
+    grid-template-columns: 1fr 1fr;
+  }
+  .casa-escuela .casa-sello {
+    width: 88px;
+  }
+  .casa-escuela .casa-muestra {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* El cuaderno acompaña el scroll en la lección. En el teléfono es una hoja, no una segunda columna. */
@@ -287,10 +327,10 @@ body:has(.casa-escuela) {
   font-weight: 700;
 }
 
-@media (min-width: 1100px) {
+@media (min-width: 768px) {
   .leccion-marco {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 22.5rem;
+    grid-template-columns: minmax(0, 1.08fr) minmax(16rem, 0.92fr);
     align-items: start;
     max-width: 1240px;
     margin: 0 auto;
@@ -298,6 +338,11 @@ body:has(.casa-escuela) {
 
   .leccion-marco .casa-escuela {
     max-width: none;
+  }
+
+  .leccion-marco > .cuaderno-ancla {
+    align-self: stretch;
+    min-height: 100%;
   }
 
   .cuaderno-lado,
@@ -309,13 +354,12 @@ body:has(.casa-escuela) {
     left: auto;
     right: auto;
     bottom: auto;
-    max-height: calc(100dvh - 8.4rem);
-    margin: 1.2rem 1rem 2rem 0;
-    overflow: auto;
-    background: #fffaf3;
-    color: #2a1c1c;
-    border: 1px solid #e2c9a4;
-    border-top: 3px solid #7a1f2b;
+    max-height: none;
+    margin: 1.2rem 0.75rem 2rem 0;
+    overflow: visible;
+    background: transparent;
+    color: #1c2430;
+    border: 0;
     box-shadow: none;
   }
 
@@ -323,6 +367,12 @@ body:has(.casa-escuela) {
   .cuaderno-cerrar,
   .cuaderno-velo {
     display: none;
+  }
+}
+
+@media (min-width: 1100px) {
+  .leccion-marco {
+    grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 0.8fr);
   }
 }
 
@@ -574,4 +624,188 @@ body:has(.casa-escuela) {
 
 .cuaderno-panel a {
   color: #1e3a6e;
+}
+
+.hoja-rayada {
+  position: relative;
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 33px, #e1e8f1 33px 34px),
+    #fdfdfa;
+  color: #1c2430;
+  min-height: 16rem;
+}
+
+.hoja-rayada::before {
+  content: "";
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #e8a7a7;
+  pointer-events: none;
+}
+
+.hoja-cuerpo {
+  padding: 34px 28px 40px 54px;
+  font-family: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 34px;
+}
+
+.hoja-pestaña,
+.hoja-cita,
+.hoja-donde,
+.hoja-titular,
+.hoja-ref,
+.hoja-resto,
+.hoja-vacia {
+  margin: 0;
+  font-family: "Karla Casa", "Source Sans 3", sans-serif;
+  font-size: 0.78rem;
+  line-height: 34px;
+  letter-spacing: 0.04em;
+}
+
+.hoja-pestaña {
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7a1f2b;
+}
+
+.hoja-titulo {
+  margin: 0;
+  font-family: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 34px;
+}
+
+.hoja-forma,
+.hoja-entrada,
+.hoja-notas {
+  margin: 0;
+  padding: 0;
+}
+
+.hoja-forma label,
+.hoja-entrada p,
+.hoja-cuerpo-nota {
+  display: block;
+  margin: 0;
+}
+
+.hoja-forma textarea {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  resize: vertical;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: 34px;
+}
+
+.hoja-forma button,
+.hoja-entrada button,
+.hoja-quitar {
+  min-height: 2.75rem;
+  margin: 0 0.5rem 0 0;
+  padding: 0 0.2rem;
+  border: 0;
+  background: transparent;
+  color: #1e3a6e;
+  font-family: "Karla Casa", "Source Sans 3", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 34px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hoja-notas {
+  list-style: none;
+}
+
+.hoja-aviso {
+  margin: 0;
+  color: #7a1f2b;
+  font-family: "Karla Casa", "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  line-height: 34px;
+}
+
+.escuchar-leccion-caja {
+  margin-top: 1rem;
+}
+
+.escuchar-leccion {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid #7a1f2b;
+  background: #7a1f2b;
+  color: #fffaf3;
+  font-family: "Karla Casa", "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.escuchar-leccion-audio {
+  display: block;
+  width: min(100%, 28rem);
+  margin-top: 0.75rem;
+}
+
+.titular-cuenta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  margin-left: 0.35rem;
+  color: #f4e3c0;
+  font-family: "Karla Casa", "Source Sans 3", sans-serif;
+  font-size: 0.78rem;
+}
+
+.titular-cuenta img {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.titular-nombre {
+  max-width: 9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.titular-entrar,
+.titular-salir {
+  min-height: 2.75rem;
+  padding: 0 0.35rem;
+  border: 0;
+  background: transparent;
+  color: #f4e3c0;
+  font: inherit;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 599px) {
+  .hoja-rayada::before {
+    left: 22px;
+  }
+
+  .hoja-cuerpo {
+    padding-left: 40px;
+  }
 }

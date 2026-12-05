@@ -9,20 +9,30 @@ import {
   CURSO_RITMO,
   CURSO_TITULO,
   alumnoConNombreYCorreo,
+  leccionAunNoEscrita,
   leccionCerradaPara,
+  leccionEscrita,
   leccionRequiereInscripcion,
   mensajeAuth,
   validarInscripcion,
 } from "./acceso.ts";
 
-const PROHIBIDO = /lecciones abiertas|lecciones disponibles|30 lecciones|treinta lecciones|diez lecciones/i;
+const PROHIBIDO =
+  /lecciones abiertas|lecciones disponibles|30 lecciones|treinta lecciones|diez lecciones|primer módulo|está abierto|ya escrito|días 1 al 30|días uno al treinta/i;
 
 describe("acceso al curso", () => {
-  it("deja el día 1 abierto y cierra del 2 en adelante cuando hay auth", () => {
+  it("deja el día 1 abierto, pide cuenta del 2 al 10 y no trata del 11 como lección escrita", () => {
+    assert.equal(leccionEscrita(1), true);
+    assert.equal(leccionEscrita(10), true);
+    assert.equal(leccionEscrita(11), false);
+    assert.equal(leccionAunNoEscrita(11), true);
+    assert.equal(leccionAunNoEscrita(30), true);
     assert.equal(leccionRequiereInscripcion(1), false);
     assert.equal(leccionRequiereInscripcion(2), true);
-    assert.equal(leccionRequiereInscripcion(30), true);
+    assert.equal(leccionRequiereInscripcion(10), true);
+    assert.equal(leccionRequiereInscripcion(11), false);
     assert.equal(leccionCerradaPara(1, true, null), false);
+    assert.equal(leccionCerradaPara(11, true, null), false);
     assert.equal(leccionCerradaPara(2, true, null), true);
     assert.equal(leccionCerradaPara(2, true, { name: "Ana", email: "ana@iglesia.org" }), false);
     assert.equal(leccionCerradaPara(2, true, { name: "", email: "ana@iglesia.org" }), true);

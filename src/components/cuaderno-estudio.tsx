@@ -24,6 +24,7 @@ import {
   listarNotasEstudio,
   type EstadoCuaderno,
 } from "@/lib/cuaderno-estudio.functions";
+import { HojaCuaderno } from "@/components/hoja-cuaderno";
 import { MANA_SEMANA_API, MANA_URL } from "@/lib/recibir";
 
 type Leccion = { n: number; titulo: string; cita: string };
@@ -99,7 +100,7 @@ export function CuadernoLado({ dia }: { dia: Leccion }) {
         >
           Cerrar
         </button>
-        <CuadernoEstudio leccion={dia} />
+        <HojaCuaderno leccion={dia} />
       </aside>
     </div>
   );

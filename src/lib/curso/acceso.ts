@@ -20,7 +20,13 @@ export const CURSO_RITMO =
   "Se lee y se escudriña la Escritura a su tiempo. No hay rachas ni plazos. Al finalizar el curso hay certificado.";
 
 export const CURSO_CUENTA =
-  "El curso no se cobra. La primera lección está abierta, sin cuenta. Para seguir, el estudiante deja su nombre y su correo: es la misma cuenta del cuaderno. El índice de abajo es el módulo uno, ya escrito. Lo que aún no está escrito se entrega a su tiempo.";
+  "El curso no se cobra. La primera lección está abierta, sin cuenta. Para seguir, el alumno deja su nombre y su correo: es la misma cuenta del cuaderno. Con esa cuenta se leen ahora los días dos al diez. Las que siguen se entregan a su tiempo.";
+
+/** Los días 1 a 10 son el texto publicado. Del 11 en adelante el temario solo tiene título. */
+export const CURSO_ESCRITO_HASTA = 10;
+
+export const CURSO_AUN_NO =
+  "Esta lección aún no está escrita. Se entrega a su tiempo.";
 
 export const CURSO_PORTADA =
   "Trescientas sesenta y cinco lecciones, día por día. Se lee y se escudriña la Escritura a su tiempo.";
@@ -32,9 +38,17 @@ export type AlumnoNombreCorreo = {
   email?: string | null;
 };
 
-/** El día 1 se lee sin cuenta. Del 2 en adelante, la cuenta pide nombre y correo. */
+export function leccionEscrita(n: number): boolean {
+  return Number.isInteger(n) && n >= 1 && n <= CURSO_ESCRITO_HASTA;
+}
+
+export function leccionAunNoEscrita(n: number): boolean {
+  return Number.isInteger(n) && n > CURSO_ESCRITO_HASTA;
+}
+
+/** El día 1 se lee sin cuenta. Los días 2 a 10 piden nombre y correo. Del 11 en adelante no hay lección que abrir. */
 export function leccionRequiereInscripcion(n: number): boolean {
-  return Number.isInteger(n) && n > 1;
+  return leccionEscrita(n) && n > 1;
 }
 
 export function alumnoConNombreYCorreo(user: AlumnoNombreCorreo | null): boolean {

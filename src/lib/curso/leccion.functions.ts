@@ -1,11 +1,12 @@
 import { createMiddleware, createServerFn } from "@tanstack/react-start";
-import { CURSO_DESCRIPCION } from "./acceso";
+import { CURSO_AUN_NO, CURSO_DESCRIPCION, leccionAunNoEscrita } from "./acceso";
 import { diaPorSlug, type Bloque } from "./index";
 
 export type LeccionCargada = {
   encontrada: boolean;
   bloques: Bloque[];
   cerrado: boolean;
+  pendiente: boolean;
   versiculo: string | null;
   descripcion: string;
 };
@@ -14,6 +15,7 @@ const vacia: LeccionCargada = {
   encontrada: false,
   bloques: [],
   cerrado: false,
+  pendiente: false,
   versiculo: null,
   descripcion: CURSO_DESCRIPCION,
 };
@@ -31,8 +33,9 @@ function slugDe(data: unknown): string {
 }
 
 /**
- * Carga el día en el servidor. Del 2 en adelante, sin nombre y correo,
- * no devuelve el versículo ni el cuerpo.
+ * Carga el día en el servidor.
+ * Los días 11 a 30 son títulos: no se devuelve el cuerpo.
+ * Los días 2 a 10, sin nombre y correo, no devuelven el versículo ni el cuerpo.
  */
 export const cargarLeccion = createServerFn({ method: "GET" })
   .middleware([sesionOpcional])
@@ -40,6 +43,9 @@ export const cargarLeccion = createServerFn({ method: "GET" })
   .handler(async ({ data: slug, context }): Promise<LeccionCargada> => {
     const dia = diaPorSlug(slug);
     if (!dia) return vacia;
+    if (leccionAunNoEscrita(dia.n)) {
+      return { ...vacia, encontrada: true, pendiente: true, descripcion: CURSO_AUN_NO };
+    }
     const bearer = typeof context.bearerToken === "string" ? context.bearerToken : undefined;
     const { leccionEstaCerrada } = await import("./acceso.server");
     if (dia.n > 1 && (await leccionEstaCerrada(dia.n, bearer))) {
@@ -52,6 +58,7 @@ export const cargarLeccion = createServerFn({ method: "GET" })
       encontrada: true,
       bloques: await textoDia(dia.n),
       cerrado: false,
+      pendiente: false,
       versiculo: apertura?.versiculo ?? null,
       descripcion: apertura?.intro ?? CURSO_DESCRIPCION,
     };

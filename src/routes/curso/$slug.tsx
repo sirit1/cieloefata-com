@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { createFileRoute, Link, notFound, useRouter } from "@tanstack/react-router";
 import { CuadernoLado } from "@/components/cuaderno-estudio";
+import { EscucharLeccion } from "@/components/escuchar-leccion";
 import { IndiceLeccion } from "@/components/indice-leccion";
 import { InscripcionCurso } from "@/components/inscripcion-curso";
 import { LeccionCuerpo } from "@/components/leccion-curso";
@@ -38,7 +39,7 @@ export const Route = createFileRoute("/curso/$slug")({
 });
 
 function DiaPage() {
-  const { dia, bloques, cerrado, versiculo, descripcion } = Route.useLoaderData();
+  const { dia, bloques, cerrado, pendiente, versiculo, descripcion } = Route.useLoaderData();
   const { user } = useCurrentUserState();
   const router = useRouter();
   const inscrito = alumnoDeCuenta(user);
@@ -52,6 +53,26 @@ function DiaPage() {
     pedido.current = true;
     void router.invalidate();
   }, [cerrado, inscrito, router]);
+
+  if (pendiente) {
+    return (
+      <main className="casa-escuela">
+        <p className="kicker">
+          <Link to="/curso" className="underline">
+            {CURSO_NOMBRE}
+          </Link>{" "}
+          · Día {dia.n}
+        </p>
+        <h1 className="mt-3">{dia.titulo}</h1>
+        <p className="mt-6 text-lg leading-relaxed">{descripcion}</p>
+        <p className="mt-4 leading-relaxed">
+          <Link to="/curso" className="text-link underline">
+            Volver al índice
+          </Link>
+        </p>
+      </main>
+    );
+  }
 
   if (cerrado && !inscrito) {
     return (
@@ -101,6 +122,7 @@ function DiaPage() {
           · Día {dia.n}
         </p>
         <h1 className="mt-3">{dia.titulo}</h1>
+        <EscucharLeccion dia={dia.n} />
         <p className="casa-una-linea mt-4">
           Versículo para memorizar: {dia.cita}
         </p>
