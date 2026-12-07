@@ -11,7 +11,7 @@ import { ArticleJsonLd } from "@/components/json-ld";
 import { fechasArticulo, lineaFechas } from "@/lib/calendario";
 import { estudioTienePack } from "@/lib/catalogo";
 import { etiquetaEstudio } from "@/lib/etiquetas";
-import { pageHead, tituloEstudio } from "@/lib/seo";
+import { descripcionEstudio, pageHead, tituloEstudio, tituloSeccion } from "@/lib/seo";
 import { InsigniaTipo } from "@/components/insignia-tipo";
 import { SelloVerdad } from "@/components/banner-verdad";
 
@@ -73,9 +73,9 @@ export const Route = createFileRoute("/estudios/$slug")({
     const study = loaderData?.study;
     return pageHead({
       path: `/estudios/${study?.slug ?? ""}`,
-      title: tituloEstudio(study?.ref ?? "Estudio"),
-      description: study ? `${study.ref}. ${study.ver}` : undefined,
-      detalle: study?.passage,
+      title: study ? tituloEstudio(study) : tituloSeccion("Estudio"),
+      description: study ? descripcionEstudio(study) : undefined,
+      exact: true,
       index: !study || estudioTienePack(study.slug),
       image: loaderData?.v2?.og ? loaderData.v2.og : study ? `/og/aulas/${study.slug}.jpg` : undefined,
       imageWidth: 1200,
@@ -108,7 +108,7 @@ function StudyPage() {
       casa="estudio"
     >
       <ArticleJsonLd
-        headline={tituloEstudio(study.ref)}
+        headline={tituloEstudio(study)}
         path={`/estudios/${study.slug}`}
         published={fechas?.published}
         modified={fechas?.modified}

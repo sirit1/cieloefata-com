@@ -54,6 +54,18 @@ function libroCanon(ref: string): { libro: string; cap: number } | null {
   return { libro, cap: p.cap };
 }
 
+/** Piezas en el orden en que /pasajes las pinta: libro por libro, de Génesis a Apocalipsis. */
+export function enlacesPasajes(): { name: string; path: string }[] {
+  const mapa = indicePorPasaje();
+  const out: { name: string; path: string }[] = [];
+  for (const libro of LIBROS_CANON) {
+    const lista = mapa.get(libro);
+    if (!lista) continue;
+    for (const p of lista) out.push({ name: `${p.titulo} · ${p.ref}`, path: p.href });
+  }
+  return out;
+}
+
 export function indicePorPasaje(): Map<string, Pieza[]> {
   const mapa = new Map<string, Pieza[]>();
   const add = (ref: string, p: Omit<Pieza, "cap" | "ref">) => {

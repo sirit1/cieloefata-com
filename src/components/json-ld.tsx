@@ -2,6 +2,7 @@ import { AMAZON_AUTHOR } from "@/lib/amazon";
 import { fichas, obraBySlug, obras, tapaPath, type Obra } from "@/lib/content";
 import { amazonDp } from "@/lib/amazon";
 import { SERIE_NOMBRE } from "@/lib/serie";
+import { breadcrumbLd, coleccionLd, type EnlaceLd } from "@/lib/datos-estructurados";
 import {
   PERSONA_AUTOR,
   SITE_NAME,
@@ -196,6 +197,7 @@ export function CorpusJsonLd() {
         "@context": "https://schema.org",
         "@type": "ItemList",
         name: "Libros · Editorial Cielo Efata",
+        url: canonicalUrl("/obras"),
         itemListOrder: "https://schema.org/ItemListOrderAscending",
         numberOfItems: obras.length + fichas.length,
         itemListElement: [
@@ -225,6 +227,24 @@ export function CorpusJsonLd() {
       }}
     />
   );
+}
+
+export function BreadcrumbJsonLd({ items }: { items: EnlaceLd[] }) {
+  return <JsonLdScript data={breadcrumbLd(items)} />;
+}
+
+export function ColeccionJsonLd({
+  name,
+  path,
+  description,
+  items,
+}: {
+  name: string;
+  path: string;
+  description: string;
+  items: EnlaceLd[];
+}) {
+  return <JsonLdScript data={coleccionLd({ name, path, description, items })} />;
 }
 
 /** FAQPage: solo con las preguntas y respuestas que la página muestra. */

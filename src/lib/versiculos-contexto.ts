@@ -174,9 +174,9 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
     ref: "Filipenses 4:13",
     capitulo: "Filipenses 4",
     lengua: "griego",
-    titulo: "¿Qué significa Filipenses 4:13? Contexto, griego y uso correcto",
+    titulo: "¿Qué significa Filipenses 4:13? Contentarse en Cristo",
     description:
-      "«Todo lo puedo en Cristo» lo escribió un preso que aprendió a contentarse. El griego, los Strong y el uso correcto de Filipenses 4:13 con V.E.R.D.A.D.",
+      "Filipenses 4:13 da fuerza para contentarse en la escasez y en la abundancia, no para cualquier meta. Cielo Efata lo estudia con el método V.E.R.D.A.D.",
     texto: "Todo lo puedo en Cristo que me fortalece.",
     usoSuelto:
       "Se lleva tatuado o se recita antes del partido, del examen o de la venta, como si dijera: «con Cristo puedo lograr cualquier meta que me proponga».",
