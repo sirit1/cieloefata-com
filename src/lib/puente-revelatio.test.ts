@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
+import { PARACLITO } from "./paraclito.ts";
 import { parseRef } from "./leer.ts";
 import { urlPuenteRevelatio, versiculoCompanero } from "./puente-revelatio.ts";
+import { studies } from "./studies.ts";
 
 function q(href: string | null) {
   assert.ok(href, "faltó la URL del puente");
@@ -188,6 +191,39 @@ describe("puente a RevelatiO", () => {
     assert.equal(p.get("casa"), "1");
     assert.equal(p.get("vuelta"), "/cuaderno");
     assert.equal(urlPuenteRevelatio({ ref: "no es una cita", desde: "/cuaderno" }), null);
+  });
+
+  it("cada estudio abre en RevelatiO el mismo pasaje", () => {
+    for (const study of studies) {
+      const href = urlPuenteRevelatio({ ref: study.ref, desde: `/estudios/${study.slug}` });
+      const p = q(href);
+      const cita = parseRef(study.ref);
+      assert.ok(cita, study.slug);
+      assert.equal(p.get("libro"), cita.slug, study.slug);
+      assert.equal(p.get("cap"), String(cita.cap), study.slug);
+      assert.equal(p.get("estudio"), study.slug);
+      assert.equal(p.get("vuelta"), `/estudios/${study.slug}`);
+    }
+    const aula = readFileSync(new URL("../routes/estudios/$slug.tsx", import.meta.url), "utf8");
+    assert.equal(aula.includes("<LeerCapitulo"), true);
+    assert.equal(aula.includes("CierreAula"), true);
+    const trinidad = readFileSync(new URL("../routes/estudios/un-solo-dios-tres-personas.tsx", import.meta.url), "utf8");
+    assert.equal(trinidad.includes('ref="Deuteronomio 6:4"'), true);
+    assert.equal(trinidad.includes('ref="Mateo 28:19"'), true);
+    assert.equal(trinidad.includes("Leer el capítulo y preguntar") || trinidad.includes("preguntar en RevelatiO"), true);
+    const paraclito = readFileSync(new URL("../routes/obras/el-paraclito-eterno.tsx", import.meta.url), "utf8");
+    assert.equal(paraclito.includes("Leer el capítulo y preguntar en RevelatiO"), true);
+    const juan = q(urlPuenteRevelatio({ ref: PARACLITO.pasaje, desde: `/obras/${PARACLITO.slug}` }));
+    assert.equal(juan.get("libro"), "juan");
+    assert.equal(juan.get("cap"), "14");
+    const deut = q(urlPuenteRevelatio({ ref: "Deuteronomio 6:4", desde: "/estudios/un-solo-dios-tres-personas" }));
+    assert.equal(deut.get("libro"), "deuteronomio");
+    assert.equal(deut.get("cap"), "6");
+    assert.equal(deut.get("vs"), "4");
+    const mateo = q(urlPuenteRevelatio({ ref: "Mateo 28:19", desde: "/estudios/un-solo-dios-tres-personas" }));
+    assert.equal(mateo.get("libro"), "mateo");
+    assert.equal(mateo.get("cap"), "28");
+    assert.equal(mateo.get("vs"), "19");
   });
 
   it("el cuaderno vuelve al cuaderno con la cita, no al inicio", () => {

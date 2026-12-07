@@ -22,8 +22,38 @@ export function tituloObra(title: string) {
   return `${title} — libro de Alejandro Sirit | ${SITE_NAME}`;
 }
 
-export function tituloEstudio(pasaje: string) {
-  return `${pasaje} — Estudio bíblico | ${SITE_NAME}`;
+/** Título de un estudio: el nombre del aula, el pasaje y la marca. */
+export function tituloEstudio(study: { title: string; ref: string }) {
+  return `${study.title} · ${study.ref} | ${SITE_NAME}`;
+}
+
+/**
+ * Qué responde el estudio y para quién. Sale del aula ya escrita
+ * (conclusión, entorno o decisión). No es el versículo pegado.
+ */
+const PROMESA_ESTUDIO: Record<string, string> = {
+  "2-pedro-1": "siete eslabones, y la fe que no añade se vuelve estéril, para el creyente",
+  "filipenses-2": "el himno humilla al yo antes de exaltarlo, para la iglesia de Filipos",
+  "santiago-1": "oír y no hacer es engaño de sí, no un retraso, para quien solo escucha",
+  "marcos-7": "Jesús abre el oído; el sordo no es el agente, para quien recita Éfata",
+  "apocalipsis-5": "el Cordero inmolado toma el rollo, para quien llora porque nadie es digno",
+  "1-corintios-12-14": "un solo Espíritu reparte los dones al cuerpo, no al escenario",
+  "galatas-5": "el fruto es del Espíritu y no un cartel de virtudes, para quien se mide",
+  "2-corintios-12": "la gracia basta y el aguijón permanece, para quien ruega que se quite",
+  "viajes-de-pablo": "el Espíritu envía y el reino entra con tribulación, no con un mapa fácil",
+  "1-corintios-1-2": "la cruz no se adorna para convencer, para quien mide el brillo del púlpito",
+  "teologia-de-la-cruz": "la cruz es locura o poder, y nadie se jacta, para el que se gloria",
+  "teologia-de-la-gloria": "la gloria que se adelanta es teatro, para quien ya se corona sin cruz",
+  "romanos-8-17": "herederos si padecemos con Cristo, para quien se dice hijo sin la cruz",
+};
+
+const CIERRE_ESTUDIO = "Método V.E.R.D.A.D. Enlace al capítulo en RevelatiO.";
+
+/** Descripción de estudio: pasaje, promesa, método y puente a RevelatiO. Unas 155 letras. */
+export function descripcionEstudio(study: { slug: string; ref: string }) {
+  const promesa = PROMESA_ESTUDIO[study.slug];
+  if (!promesa) throw new Error(`Falta la promesa SEO de ${study.slug}`);
+  return `Estudio de ${study.ref}: ${promesa}. ${CIERRE_ESTUDIO}`;
 }
 
 export function tituloTratado(title: string, tipo: "estudio" | "tratado" = "tratado") {
@@ -46,7 +76,7 @@ export function frasesCompletas(text: string): string[] {
     if (c !== "." && c !== "!" && c !== "?") continue;
     const after = t[i + 1];
     if (after !== undefined && after !== " ") continue;
-    const word = (t.slice(start, i).match(/(\S+)$/)?.[1] ?? "").replace(/^[«"(\[]+/, "");
+    const word = (t.slice(start, i).match(/(\S+)$/)?.[1] ?? "").replace(/^[«"([]+/, "");
     if (word.length <= 2 || ABBR.test(word)) continue;
     const sentence = t.slice(start, i + 1).trim();
     if (sentence) out.push(sentence);
