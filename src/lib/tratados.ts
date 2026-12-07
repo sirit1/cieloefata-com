@@ -14,7 +14,9 @@ export type Tratado = {
    * (faltan el gemelo inglés y los audios ES/EN). Aprobada por Alejandro Sirit el
    * 18-oct-2026 para «Este mismo Jesús» y «No juzguéis», y el 9-nov-2026 para
    * «El yugo desigual en esta era», que se publica sin el gemelo inglés ni el audio, y el
-   * 10-nov-2026 para «La crianza de los hijos en estos tiempos de redes sociales», con su guía.
+   * 10-nov-2026 para «La crianza de los hijos en estos tiempos de redes sociales», con su guía,
+   * y el 7-dic-2026 para «El saqueo perpetuo de la Escritura y la fortaleza de las Cinco Solas»,
+   * en castellano, sin gemelo inglés ni audio.
    * No se usa en otra obra sin su aprobación expresa. Al llegar el pack: `pack: true`
    * y se quita este campo.
    */
@@ -208,6 +210,17 @@ export const tratados: Tratado[] = [
     title: "La crianza de los hijos en estos tiempos de redes sociales",
     blurb:
       "Deuteronomio 6 escribe la Palabra en los postes de la casa, y hoy la puerta de la casa cabe en el bolsillo del hijo, encendida y abierta a toda hora. El tratado expone lo que la Escritura manda a los padres y promete a los hijos: el padre y la madre forman al hijo en la Palabra dentro de la casa, y las redes no son un cuarto aparte, moralmente indiferente, sino un yugo de atención, de identidad y de compañía que disputa el altar del hogar.",
+    pack: false,
+    soloEs: true,
+  },
+  {
+    slug: "el-saqueo-perpetuo-de-la-escritura",
+    n: "17",
+    kicker: "Escritura · Cinco Solas",
+    ref: "Isaías 8:20",
+    title: "El saqueo perpetuo de la Escritura y la fortaleza de las Cinco Solas",
+    blurb:
+      "Isaías 8:20 devuelve el criterio a la ley y al testimonio, no a un lema de casa ni a un permiso para añadir lo que Dios no dijo. Las Cinco Solas son la fortaleza con que la fe bíblica resiste el saqueo de la Escritura.",
     pack: false,
     soloEs: true,
   },

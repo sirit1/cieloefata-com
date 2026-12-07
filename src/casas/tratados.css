@@ -314,6 +314,7 @@ body:has(.casa-tratados) {
 }
 
 .casa-tratados .obra-v2 .vers,
+.casa-tratados .obra-v2 i.escriptura,
 .casa-tratados .obra-v2 blockquote {
   font-style: italic;
   font-weight: 500;
@@ -330,6 +331,7 @@ body:has(.casa-tratados) {
 
 /* La voz de Dios o de Jesús: cursiva y negrita, nunca en rojo. */
 .casa-tratados .obra-v2 .voz,
+.casa-tratados .obra-v2 i.escriptura.dios,
 .casa-tratados .voz-dios {
   font-style: italic;
   font-weight: 700;

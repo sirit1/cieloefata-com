@@ -123,6 +123,8 @@ export const FECHAS_SOLO_ES: Record<string, string> = {
   "el-yugo-desigual-en-esta-era": "2026-11-09",
   // Alejandro aprobó publicarlo con su guía el 10-nov-2026, aún sin gemelo inglés ni audio.
   "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales": "2026-11-10",
+  // Publicado en castellano el 7-dic-2026, sin gemelo inglés ni audio.
+  "el-saqueo-perpetuo-de-la-escritura": "2026-12-07",
 };
 
 export function fechasArticulo(opts: {

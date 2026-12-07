@@ -71,6 +71,10 @@ describe("calendario editorial", () => {
       { published: "2026-11-10", modified: "2026-11-10" },
     );
     assert.deepEqual(
+      fechasArticulo({ clase: "tratado", slug: "el-saqueo-perpetuo-de-la-escritura", pack: false, n: "17" }),
+      { published: "2026-12-07", modified: "2026-12-07" },
+    );
+    assert.deepEqual(
       fechasArticulo({ clase: "tratado", slug: "juan-1", pack: false, n: "15" }),
       { published: "2026-10-01", modified: "2026-10-01" },
     );

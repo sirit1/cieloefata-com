@@ -158,6 +158,15 @@ export const TRATADOS_INDICE: IndiceTratado[] = [
     "blurb": "Deuteronomio 6 escribe la Palabra en los postes de la casa, y hoy la puerta de la casa cabe en el bolsillo del hijo, encendida y abierta a toda hora. El tratado expone lo que la Escritura manda a los padres y promete a los hijos: el padre y la madre forman al hijo en la Palabra dentro de la casa, y las redes no son un cuarto aparte, moralmente indiferente, sino un yugo de atención, de identidad y de compañía que disputa el altar del hogar.",
     "pack": false,
     "soloEs": true
+  },
+  {
+    "slug": "el-saqueo-perpetuo-de-la-escritura",
+    "n": "17",
+    "title": "El saqueo perpetuo de la Escritura y la fortaleza de las Cinco Solas",
+    "ref": "Isaías 8:20",
+    "blurb": "Isaías 8:20 devuelve el criterio a la ley y al testimonio, no a un lema de casa ni a un permiso para añadir lo que Dios no dijo. Las Cinco Solas son la fortaleza con que la fe bíblica resiste el saqueo de la Escritura.",
+    "pack": false,
+    "soloEs": true
   }
 ];
 

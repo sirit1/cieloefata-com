@@ -209,17 +209,19 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/este-mismo-jesus`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/el-yugo-desigual-en-esta-era`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales`), true);
+  assert.equal(locs.has(`${SITE_ORIGIN}/tratados/el-saqueo-perpetuo-de-la-escritura`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/juan-1`), false);
   assert.equal(locs.has(`${SITE_ORIGIN}/`), true);
   assert.equal(ESTUDIOS_DRIVE.length, 13);
   assert.equal(TRATADOS_DRIVE.length, 14);
-  assert.equal(tratados.length, 18);
-  // Solo las cuatro excepciones aprobadas se publican sin pack.
+  assert.equal(tratados.length, 19);
+  // Solo las excepciones aprobadas se publican sin pack.
   assert.deepEqual(tratados.filter((t) => t.soloEs).map((t) => t.slug), [
     "este-mismo-jesus",
     "no-juzgueis",
     "el-yugo-desigual-en-esta-era",
     "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales",
+    "el-saqueo-perpetuo-de-la-escritura",
   ]);
   assert.ok(locs.has(`${SITE_ORIGIN}/articulos`));
   for (const a of articulos) {
@@ -396,6 +398,36 @@ test("los estudios no atribuyen el texto bíblico a la RV 1909 ni al dominio pú
   const colofon = readFileSync(new URL("./colofon.ts", import.meta.url), "utf8");
   if (/1909/.test(colofon)) hallazgos.push("colofon.ts:1909");
   assert.deepEqual(hallazgos, []);
+});
+
+test("el saqueo perpetuo conserva la Escritura marcada y los enlaces de Para oír", async () => {
+  const { default: obra } = await import("./libros/v2/el-saqueo-perpetuo-de-la-escritura.ts");
+  assert.equal(obra.slug, "el-saqueo-perpetuo-de-la-escritura");
+  assert.equal(obra.portada, "/tratados-v2/el-saqueo-perpetuo-de-la-escritura/portada.jpg");
+  assert.equal(obra.og, "/tratados-v2/el-saqueo-perpetuo-de-la-escritura/og.jpg");
+  assert.equal(obra.html.includes('<i class="escriptura">'), true);
+  assert.equal(obra.html.includes('<i class="escriptura dios">'), true);
+  assert.equal((obra.html.match(/<i class="escriptura">/g) ?? []).length, 54);
+  assert.equal((obra.html.match(/<i class="escriptura dios">/g) ?? []).length, 16);
+  assert.equal(obra.html.includes("Utilizado con permiso"), false);
+  assert.equal(obra.html.includes("Mapa teológico"), false);
+  assert.equal(obra.html.includes("mapa-teologico"), false);
+  assert.equal(obra.html.includes("Para oír"), true);
+  const urls = [
+    "https://revelatio.app/episodios/el-saqueo-perpetuo-de-la-escritura",
+    "https://revelatio.app/episodios/autoayuda-o-saqueo-de-la-biblia",
+    "https://revelatio.app/episodios/sola-scriptura-frente-al-esoterismo-moderno",
+    "https://revelatio.app/episodios/la-exclusividad-de-cristo-como-unico-mediador",
+    "https://revelatio.app/episodios/panico-profetico-versus-escatologia-biblica",
+  ];
+  let pos = -1;
+  for (const url of urls) {
+    const i = obra.html.indexOf(`href="${url}"`);
+    assert.ok(i > pos, url);
+    pos = i;
+  }
+  assert.equal(obra.html.includes("revelatio.app/episodios/"), true);
+  assert.equal((obra.html.match(/revelatio\.app\/episodios\/[a-z0-9-]+/g) ?? []).filter((u, i, a) => a.indexOf(u) === i).length, 5);
 });
 
 test("ningún texto del sitio antepone «Dr.» al nombre de Alejandro Sirit", () => {

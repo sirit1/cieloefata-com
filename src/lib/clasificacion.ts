@@ -51,6 +51,7 @@ export const CLASIFICACION: Record<string, { tipo: Tipo; dudoso?: boolean }> = {
   "no-juzgueis": { tipo: "estudio" },
   "el-yugo-desigual-en-esta-era": { tipo: "tratado" },
   "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales": { tipo: "tratado" },
+  "el-saqueo-perpetuo-de-la-escritura": { tipo: "tratado" },
 };
 
 /** Tipo de una obra; si no está clasificada, se respeta la sección donde vive. */
@@ -66,6 +67,7 @@ export const TRATADOS_CASA: { slug: string; href: string }[] = [
   { slug: "este-mismo-jesus", href: "/tratados/este-mismo-jesus" },
   { slug: "el-yugo-desigual-en-esta-era", href: "/tratados/el-yugo-desigual-en-esta-era" },
   { slug: "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales", href: "/tratados/la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales" },
+  { slug: "el-saqueo-perpetuo-de-la-escritura", href: "/tratados/el-saqueo-perpetuo-de-la-escritura" },
   { slug: "el-paraclito-eterno", href: "/obras/el-paraclito-eterno" },
 ];
 
