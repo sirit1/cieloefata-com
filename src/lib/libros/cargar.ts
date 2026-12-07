@@ -9,6 +9,7 @@ const cargadores: Record<string, () => Promise<{ parrafos: readonly string[] }>>
   "buscad-primeramente": () => import("./buscad-primeramente.ts"),
   "el-crisol-de-lo-oido": () => import("./el-crisol-de-lo-oido.ts"),
   "el-pensamiento-que-no-era-tuyo": () => import("./el-pensamiento-que-no-era-tuyo.ts"),
+  "el-saqueo-perpetuo-de-la-escritura": () => import("./el-saqueo-perpetuo-de-la-escritura.ts"),
   "el-texto-manda": () => import("./el-texto-manda.ts"),
   "el-yugo-desigual-en-esta-era": () => import("./el-yugo-desigual-en-esta-era.ts"),
   "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales": () => import("./la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales.ts"),

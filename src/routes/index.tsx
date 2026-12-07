@@ -196,7 +196,7 @@ function Home() {
       <section id="casas" className="border-b border-rule/30 px-4 py-14" aria-label="Tratados, estudios, libros y escuela">
         <div className="muestras mx-auto max-w-6xl">
           <Link to="/tratados" className="muestra muestra-tratados">
-            <img src="/tratados-v2/la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales/portada.jpg" alt="" width={120} height={180} />
+            <img src="/tratados-v2/el-saqueo-perpetuo-de-la-escritura/portada.jpg" alt="" width={120} height={180} />
             <b>Tratados</b>
             <span>{PUERTAS[1].linea}</span>
           </Link>

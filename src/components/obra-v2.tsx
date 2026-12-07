@@ -4,13 +4,16 @@ import type { ObraV2 } from "@/lib/libros/v2/tipo";
 export function ObraV2Cuerpo({ obra, tipo }: { obra: ObraV2; tipo: "Tratado" | "Estudio" }) {
   const d = obra.descargas;
   const hayGuia = Boolean(obra.guiaHtml.trim());
+  const hayDescarga = Boolean(d.obra_epub || d.obra_pdf || d.guia_epub || d.guia_pdf);
   return (
     <div className="mt-10">
+      {obra.portada || hayDescarga ? (
       <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
         {obra.portada ? (
           <img src={obra.portada} alt={`Portada: ${obra.titulo}`} width={600} height={960}
             className="w-48 shrink-0 rounded shadow-lg" loading="eager" />
         ) : null}
+        {hayDescarga ? (
         <div className="font-sans text-sm">
           <p className="tracking-widest text-gold uppercase">Descargar gratis</p>
           {hayGuia ? (
@@ -41,7 +44,9 @@ export function ObraV2Cuerpo({ obra, tipo }: { obra: ObraV2; tipo: "Tratado" | "
           ) : null}
           {hayGuia ? <p className="mt-3"><a className="text-link underline" href="#guia">Leer la guía aquí</a></p> : null}
         </div>
+        ) : null}
       </div>
+      ) : null}
       <article className="obra-v2 mt-10" dangerouslySetInnerHTML={{ __html: obra.html }} />
       {hayGuia ? <section id="guia" className="mt-16 border-t border-rule pt-10">
         <p className="font-sans text-xs tracking-[0.2em] text-gold uppercase">Guía de estudio</p>
