@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 19 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 19. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -26,11 +30,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Estamos en el templo de Jerusalén, durante la fiesta de los Tabernáculos, unos meses antes de la crucifixión. El Señor ha tenido una discusión larga y tensa con los dirigentes judíos. Ellos dicen: nuestro padre es Abraham. Él responde que, si fueran hijos de Abraham, harían las obras de Abraham. Ellos lo acusan de tener demonio. Y entonces el Señor dice algo que los deja sin palabras. Escucha."
-],
-[
-"q",
-"«Abraham vuestro padre se gozó de que había de ver mi día; y lo vio, y se gozó. Entonces le dijeron los judíos: Aún no tienes cincuenta años, ¿y has visto a Abraham? Jesús les dijo: De cierto, de cierto os digo: Antes que Abraham fuese, yo soy. Tomaron entonces piedras para arrojárselas; pero Jesús se escondió y salió del templo; y atravesando por en medio de ellos, se fue.» Así dice Juan, capítulo ocho, versículos cincuenta y seis al cincuenta y nueve."
+"Estamos en el templo de Jerusalén, durante la fiesta de los Tabernáculos, unos meses antes de la crucifixión. El Señor ha tenido una discusión larga y tensa con los dirigentes judíos. Ellos dicen: nuestro padre es Abraham. Él responde que, si fueran hijos de Abraham, harían las obras de Abraham. Ellos lo acusan de tener demonio. Y entonces el Señor dice algo que los deja sin palabras. Abraham vuestro padre se gozó de que había de ver mi día; y lo vio, y se gozó. Entonces le dijeron los judíos: Aún no tienes cincuenta años, ¿y has visto a Abraham? Jesús les dijo: De cierto, de cierto os digo: Antes que Abraham fuese, yo soy. Tomaron entonces piedras para arrojárselas; pero Jesús se escondió y salió del templo; y atravesando por en medio de ellos, se fue. Juan 8:56-59."
 ],
 [
 "p",
@@ -38,7 +38,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Fíjate en la gramática, porque aquí la gramática es teología. El Señor no dice antes que Abraham fuese, yo era. Eso habría significado que existía antes que Abraham, lo cual ya sería extraordinario. Dice: yo soy. En griego, egṓ eimí. Egṓ, ge mil cuatrocientos setenta y tres, es el pronombre yo; y eimí, ge mil quinientos diez, es el verbo ser, que el diccionario de Strong explica como yo existo, y añade que se usa solo cuando es enfático. En griego, el pronombre yo no hace falta, porque el verbo ya indica la persona; cuando se pone, es para dar énfasis. Y fíjate en el contraste de los verbos: Abraham fuese, un verbo que indica llegar a existir, empezar a ser; y yo soy, el presente eterno de quien no empezó nunca a ser."
+"en la gramática, porque aquí la gramática es teología. El Señor no dice antes que Abraham fuese, yo era. Eso habría significado que existía antes que Abraham, lo cual ya sería extraordinario. Dice: yo soy. En griego, egṓ eimí. Egṓ[1], es el pronombre yo; y eimí[2], es el verbo ser, que en la concordancia de Strong se glosa como yo existo, y añade que se usa solo cuando es enfático. En griego, el pronombre yo no hace falta, porque el verbo ya indica la persona; cuando se pone, es para dar énfasis. Y fíjate en el contraste de los verbos: Abraham fuese, un verbo que indica llegar a existir, empezar a ser; y yo soy, el presente eterno de quien no empezó nunca a ser."
 ],
 [
 "p",
@@ -47,6 +47,10 @@ const bloques: ["h" | "p" | "q", string][] = [
 [
 "p",
 "Y los judíos lo entendieron perfectamente. Tomaron entonces piedras para arrojárselas. La ley de Moisés mandaba apedrear al blasfemo. Si Jesús no era Dios, ellos tenían razón: era un blasfemo. Pero si era Dios, ellos estaban a punto de apedrear al YO SOY que había hablado a Moisés. No hay término medio. Por eso el Señor no puede ser considerado solamente un buen maestro o un gran profeta. Un hombre que dice estas cosas, o es Dios, o no es bueno."
+],
+[
+"p",
+"Los «yo soy» del cuarto Evangelio no son eslogans de consuelo. Son pretensiones que o bien se adoran o se apedrean. Yo soy el pan de vida; la luz del mundo; la puerta; el buen pastor; la resurrección y la vida; el camino, la verdad y la vida; la vid verdadera. Cada uno exige la deidad y la humanidad a la vez: pan que se da en carne; pastor que muere por las ovejas; resurrección que llora ante la tumba de Lázaro y luego llama. La dogmática de la persona no flota sobre estos textos: se alimenta de ellos. Negar que sea Dios convierte los «yo soy» en blasfemia suya o en locura; negar que sea hombre convierte la cruz en teatro. La Escritura no nos deja ese lujo. El indicativo —quién es— precede al imperativo —sígueme—. Nadie imita con provecho a un Cristo que primero no ha confesado."
 ],
 [
 "h",
@@ -58,11 +62,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primero, los títulos. El Nuevo Testamento llama Dios a Jesucristo de manera directa en varios pasajes. El evangelio de Juan comienza diciendo que el Verbo era Dios, como estudiamos en el día ocho. Y termina con la confesión de Tomás. Escucha."
-],
-[
-"q",
-"«Entonces Tomás respondió y le dijo: ¡Señor mío, y Dios mío!» Así dice Juan, capítulo veinte, versículo veintiocho."
+"Primero, los títulos. El Nuevo Testamento llama Dios a Jesucristo de manera directa en varios pasajes. El evangelio de Juan comienza diciendo que el Verbo era Dios, como estudiamos en el día ocho. Y termina con la confesión de Tomás. Entonces Tomás respondió y le dijo: ¡Señor mío, y Dios mío! Juan 20:28."
 ],
 [
 "p",
@@ -70,7 +70,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y hay un pasaje en el que el texto recibido, que sigue esta escuela, es especialmente claro. En primera de Timoteo tres, dieciséis, nuestra Reina-Valera dice: e indiscutiblemente, grande es el misterio de la piedad: Dios fue manifestado en carne. Así lee el Textus Receptus, tanto en la edición de Estienne de mil quinientos cincuenta como en la de Scrivener de mil ochocientos noventa y cuatro, con la palabra theós, ge dos mil trescientos dieciséis, Dios; y así lee también la gran mayoría de los manuscritos griegos. Muchas ediciones críticas modernas leen, en cambio, el que fue manifestado en carne. Como aprendimos en el día cuatro, esta escuela sigue el texto que la iglesia recibió y leyó durante siglos, y que sostiene la gran mayoría de los manuscritos griegos posteriores. Pero conviene añadir algo con honestidad: aun en la otra lectura, el que fue manifestado en carne es alguien que existía antes de la carne, y la deidad de Cristo no depende de un solo versículo, sino del testimonio de toda la Escritura."
+"Y hay un pasaje en el que el texto recibido, que sigue esta escuela, es especialmente claro. En primera de Timoteo tres, dieciséis, nuestra Reina-Valera dice: e indiscutiblemente, grande es el misterio de la piedad: Dios fue manifestado en carne. Así lee el Textus Receptus, tanto en la edición de Estienne de mil quinientos cincuenta como en la de Scrivener de mil ochocientos noventa y cuatro, con la palabra theós[3], Dios; y así lee también la gran mayoría de los manuscritos griegos. Muchas ediciones críticas modernas leen, en cambio, el que fue manifestado en carne. Como aprendimos en el día cuatro, esta escuela sigue el texto que la iglesia recibió y leyó durante siglos, y que sostiene la gran mayoría de los manuscritos griegos posteriores. Pero conviene añadir algo con honestidad: aun en la otra lectura, el que fue manifestado en carne es alguien que existía antes de la carne, y la deidad de Cristo no depende de un solo versículo, sino del testimonio de toda la Escritura."
 ],
 [
 "p",
@@ -78,11 +78,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Tercero, las obras. Cristo hace lo que solo Dios puede hacer. Escucha a Pablo en Colosenses."
+"Tercero, las obras. Cristo hace lo que solo Dios puede hacer. a Pablo en Colosenses."
 ],
 [
 "q",
-"«El es la imagen del Dios invisible, el primogénito de toda creación. Porque en él fueron creadas todas las cosas, las que hay en los cielos y las que hay en la tierra, visibles e invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fue creado por medio de él y para él. Y él es antes de todas las cosas, y todas las cosas en él subsisten;» Así dice Colosenses, capítulo uno, versículos quince al diecisiete."
+"«El es la imagen del Dios invisible, el primogénito de toda creación. Porque en él fueron creadas todas las cosas, las que hay en los cielos y las que hay en la tierra, visibles e invisibles; sean tronos, sean dominios, sean principados, sean potestades; todo fue creado por medio de él y para él. Y él es antes de todas las cosas, y todas las cosas en él subsisten;» Colosenses 1:15-17."
 ],
 [
 "p",
@@ -90,11 +90,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y Cristo perdona pecados. Escucha la escena del paralítico bajado por el techo en Capernaúm."
+"Y Cristo perdona pecados. la escena del paralítico bajado por el techo en Capernaúm."
 ],
 [
 "q",
-"«Al ver Jesús la fe de ellos, dijo al paralítico: Hijo, tus pecados te son perdonados. Estaban allí sentados algunos de los escribas, los cuales cavilaban en sus corazones: ¿Por qué habla éste así? Blasfemias dice. ¿Quién puede perdonar pecados, sino sólo Dios?» Así dice Marcos, capítulo dos, versículos cinco al siete."
+"«Al ver Jesús la fe de ellos, dijo al paralítico: Hijo, tus pecados te son perdonados. Estaban allí sentados algunos de los escribas, los cuales cavilaban en sus corazones: ¿Por qué habla éste así? Blasfemias dice. ¿Quién puede perdonar pecados, sino sólo Dios?» Marcos 2:5-7."
 ],
 [
 "p",
@@ -106,11 +106,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque en él habita corporalmente toda la plenitud de la Deidad,» Así dice Colosenses, capítulo dos, versículo nueve."
+"«Porque en él habita corporalmente toda la plenitud de la Deidad,» Colosenses 2:9."
 ],
 [
 "p",
-"En él habita corporalmente toda la plenitud de la Deidad. Deidad es theótēs, ge dos mil trescientos veinte, que el diccionario de Strong explica como divinidad, en sentido abstracto: la naturaleza divina misma, todo lo que hace que Dios sea Dios. Fíjate en las tres palabras: toda, plenitud, corporalmente. No una parte de la deidad, ni un reflejo de ella, sino toda su plenitud; y no de manera simbólica, sino corporalmente, en un cuerpo humano. Pablo escribía contra maestros que decían que la plenitud de Dios se repartía entre muchos seres intermedios. Su respuesta es: no busquéis la plenitud en otra parte; toda está en Cristo, y vosotros estáis completos en él."
+"En él habita corporalmente toda la plenitud de la Deidad. Deidad es theótēs[4], que en la concordancia de Strong se glosa como divinidad, en sentido abstracto: la naturaleza divina misma, todo lo que hace que Dios sea Dios. en las tres palabras: toda, plenitud, corporalmente. No una parte de la deidad, ni un reflejo de ella, sino toda su plenitud; y no de manera simbólica, sino corporalmente, en un cuerpo humano. Pablo escribía contra maestros que decían que la plenitud de Dios se repartía entre muchos seres intermedios. Su respuesta es: no busquéis la plenitud en otra parte; toda está en Cristo, y vosotros estáis completos en él."
 ],
 [
 "p",
@@ -118,11 +118,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«el cual, siendo el resplandor de su gloria, y la imagen misma de su sustancia, y quien sustenta todas las cosas con la palabra de su poder, habiendo efectuado la purificación de nuestros pecados por medio de sí mismo, se sentó a la diestra de la Majestad en las alturas,» Así dice Hebreos, capítulo uno, versículo tres."
+"«el cual, siendo el resplandor de su gloria, y la imagen misma de su sustancia, y quien sustenta todas las cosas con la palabra de su poder, habiendo efectuado la purificación de nuestros pecados por medio de sí mismo, se sentó a la diestra de la Majestad en las alturas,» Hebreos 1:3."
 ],
 [
 "p",
-"El resplandor de su gloria, y la imagen misma de su sustancia. Imagen misma es charaktḗr, ge cinco mil cuatrocientos ochenta y uno, que Strong explica como la herramienta del grabador, y por extensión la figura grabada, la marca exacta que deja un sello. Y sustancia es hypóstasis, ge cinco mil doscientos ochenta y siete, la realidad que está debajo, la esencia. El Hijo es la impresión exacta del ser de Dios, como la figura de la moneda corresponde exactamente al troquel que la acuñó. Y el resplandor no existe sin la luz, ni la luz sin su resplandor: nunca hubo un tiempo en que el Padre estuviera sin su Hijo. Y fíjate en que, en el mismo versículo, el que sustenta todas las cosas con la palabra de su poder es el que efectuó la purificación de nuestros pecados. El Creador del universo es el Redentor del pecador."
+"El resplandor de su gloria, y la imagen misma de su sustancia. Imagen misma es charaktḗr[5], que Strong glosa como la herramienta del grabador, y por extensión la figura grabada, la marca exacta que deja un sello. Y sustancia es hypóstasis[6], la realidad que está debajo, la esencia. El Hijo es la impresión exacta del ser de Dios, como la figura de la moneda corresponde exactamente al troquel que la acuñó. Y el resplandor no existe sin la luz, ni la luz sin su resplandor: nunca hubo un tiempo en que el Padre estuviera sin su Hijo. Y fíjate en que, en el mismo versículo, el que sustenta todas las cosas con la palabra de su poder es el que efectuó la purificación de nuestros pecados. El Creador del universo es el Redentor del pecador."
 ],
 [
 "p",
@@ -130,7 +130,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz.» Así dice Isaías, capítulo nueve, versículo seis."
+"«Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz» Isaías 9:6."
 ],
 [
 "p",
@@ -146,15 +146,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Pero la Biblia es igualmente clara en que Cristo es verdadero hombre. No un ser divino disfrazado de hombre, ni un hombre aparente, sino un hombre real, con cuerpo y alma humanos. Juan, que comenzó su evangelio con el Verbo que era Dios, dice en el mismo capítulo: y aquel Verbo fue hecho carne. Carne es sárx, ge cuatro mil quinientos sesenta y uno, que Strong explica como la carne, el cuerpo, y por extensión la naturaleza humana con su debilidad. Juan no dice que el Verbo tomó la apariencia de un cuerpo, sino que fue hecho carne."
+"Pero la Biblia es igualmente clara en que Cristo es verdadero hombre. No un ser divino disfrazado de hombre, ni un hombre aparente, sino un hombre real, con cuerpo y alma humanos. Juan, que comenzó su evangelio con el Verbo que era Dios, dice en el mismo capítulo: y aquel Verbo fue hecho carne. Carne es sárx[7], que Strong glosa como la carne, el cuerpo, y por extensión la naturaleza humana con su debilidad. Juan no dice que el Verbo tomó la apariencia de un cuerpo, sino que fue hecho carne."
 ],
 [
 "p",
-"Y los evangelios muestran su humanidad en cada página. Nació de una mujer, como vimos en Gálatas cuatro. Creció. Escucha a Lucas."
+"Y los evangelios muestran su humanidad en cada página. Nació de una mujer, como vimos en Gálatas cuatro. Creció. a Lucas."
 ],
 [
 "q",
-"«Y Jesús crecía en sabiduría y en estatura, y en gracia para con Dios y los hombres.» Así dice Lucas, capítulo dos, versículo cincuenta y dos."
+"«Y Jesús crecía en sabiduría y en estatura, y en gracia para con Dios y los hombres» Lucas 2:52."
 ],
 [
 "p",
@@ -162,11 +162,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"¿Por qué es tan importante su humanidad? La carta a los Hebreos lo explica. Escucha."
-],
-[
-"q",
-"«Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por medio de la muerte al que tenía el imperio de la muerte, esto es, al diablo,» Así dice Hebreos, capítulo dos, versículo catorce."
+"¿Por qué es tan importante su humanidad? La carta a los Hebreos lo explica. Así que, por cuanto los hijos participaron de carne y sangre, él también participó de lo mismo, para destruir por medio de la muerte al que tenía el imperio de la muerte, esto es, al diablo, Hebreos 2:14."
 ],
 [
 "p",
@@ -174,23 +170,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque no tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino uno que fue tentado en todo según nuestra semejanza, pero sin pecado.» Así dice Hebreos, capítulo cuatro, versículo quince."
+"«Porque no tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino uno que fue tentado en todo según nuestra semejanza, pero sin pecado» Hebreos 4:15."
 ],
 [
 "p",
-"No tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino uno que fue tentado en todo según nuestra semejanza, pero sin pecado. Fíjate en las dos verdades. Fue tentado en todo: conoce desde dentro la lucha humana. Pero sin pecado: nunca cedió. Su humanidad es completa, pero sin la corrupción que el pecado introdujo en la nuestra. Él es lo que el hombre debía ser."
+"No tenemos un sumo sacerdote que no pueda compadecerse de nuestras debilidades, sino uno que fue tentado en todo según nuestra semejanza, pero sin pecado. en las dos verdades. Fue tentado en todo: conoce desde dentro la lucha humana. Pero sin pecado: nunca cedió. Su humanidad es completa, pero sin la corrupción que el pecado introdujo en la nuestra. Él es lo que el hombre debía ser."
 ],
 [
 "p",
-"Y la misma carta explica por qué esa humanidad era necesaria. Escucha."
-],
-[
-"q",
-"«Por lo cual debía ser en todo semejante a sus hermanos, para venir a ser misericordioso y fiel sumo sacerdote en lo que a Dios se refiere, para expiar los pecados del pueblo. Pues en cuanto él mismo padeció siendo tentado, es poderoso para socorrer a los que son tentados.» Así dice Hebreos, capítulo dos, versículos diecisiete al dieciocho."
+"Y la misma carta explica por qué esa humanidad era necesaria. Por lo cual debía ser en todo semejante a sus hermanos, para venir a ser misericordioso y fiel sumo sacerdote en lo que a Dios se refiere, para expiar los pecados del pueblo. Pues en cuanto él mismo padeció siendo tentado, es poderoso para socorrer a los que son tentados. Hebreos 2:17-18."
 ],
 [
 "p",
-"Debía ser en todo semejante a sus hermanos. Fíjate en el verbo debía: no era un detalle opcional. Para ser sumo sacerdote de los hombres, tenía que ser hombre; para expiar los pecados del pueblo, tenía que representar al pueblo. Y el resultado es doble: misericordioso y fiel. Misericordioso, porque conoce por experiencia nuestra debilidad; fiel, porque nunca falló donde nosotros fallamos. Pues en cuanto él mismo padeció siendo tentado, es poderoso para socorrer a los que son tentados. Cuando estés en tentación, no oras a un Dios lejano que no entiende, sino a un hermano mayor que pasó por el mismo camino y salió vencedor."
+"Debía ser en todo semejante a sus hermanos. en el verbo debía: no era un detalle opcional. Para ser sumo sacerdote de los hombres, tenía que ser hombre; para expiar los pecados del pueblo, tenía que representar al pueblo. Y el resultado es doble: misericordioso y fiel. Misericordioso, porque conoce por experiencia nuestra debilidad; fiel, porque nunca falló donde nosotros fallamos. Pues en cuanto él mismo padeció siendo tentado, es poderoso para socorrer a los que son tentados. Cuando estés en tentación, no oras a un Dios lejano que no entiende, sino a un hermano mayor que pasó por el mismo camino y salió vencedor."
 ],
 [
 "p",
@@ -198,11 +190,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y aquel Verbo fue hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad.» Así dice Juan, capítulo uno, versículo catorce."
+"«Y aquel Verbo fue hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad» Juan 1:14."
 ],
 [
 "p",
-"Fíjate en el verbo: aquel Verbo fue hecho carne. No dice que el Verbo se transformó en carne, dejando de ser Verbo, ni que se disfrazó de carne, aparentando ser hombre. Dice que fue hecho carne: tomó una naturaleza humana verdadera, sin dejar de ser lo que era. Y habitó entre nosotros. Habitar es skēnóō, ge cuatro mil seiscientos treinta y siete, que Strong explica como poner la tienda, acampar, y especialmente residir como Dios residió en el tabernáculo. Es la palabra del desierto. Así como la gloria de Dios llenó el tabernáculo en Éxodo cuarenta, la gloria de Dios plantó su tienda en la carne de Jesús. Por eso Juan añade: y vimos su gloria, gloria como del unigénito del Padre. Los discípulos no vieron una nube sobre una tienda de pieles; vieron la gloria de Dios en el rostro de un hombre de Nazaret, lleno de gracia y de verdad. El tabernáculo era la sombra; Cristo es el cuerpo, como aprendimos en el día quince."
+"en el verbo: aquel Verbo fue hecho carne. No dice que el Verbo se transformó en carne, dejando de ser Verbo, ni que se disfrazó de carne, aparentando ser hombre. Dice que fue hecho carne: tomó una naturaleza humana verdadera, sin dejar de ser lo que era. Y habitó entre nosotros. Habitar es skēnóō[8], que Strong glosa como poner la tienda, acampar, y especialmente residir como Dios residió en el tabernáculo. Es la palabra del desierto. Así como la gloria de Dios llenó el tabernáculo en Éxodo cuarenta, la gloria de Dios plantó su tienda en la carne de Jesús. Por eso Juan añade: y vimos su gloria, gloria como del unigénito del Padre. Los discípulos no vieron una nube sobre una tienda de pieles; vieron la gloria de Dios en el rostro de un hombre de Nazaret, lleno de gracia y de verdad. El tabernáculo era la sombra; Cristo es el cuerpo, como aprendimos en el día quince."
 ],
 [
 "h",
@@ -210,23 +202,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"¿Cómo llegó el Hijo eterno a ser hombre? La Escritura responde: por medio de un nacimiento milagroso, concebido por el Espíritu Santo en el seno de una virgen. Siete siglos antes, Isaías lo había anunciado al rey Acaz. Escucha."
-],
-[
-"q",
-"«Por tanto, el Señor mismo os dará señal: He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel.» Así dice Isaías, capítulo siete, versículo catorce."
+"¿Cómo llegó el Hijo eterno a ser hombre? La Escritura responde: por medio de un nacimiento milagroso, concebido por el Espíritu Santo en el seno de una virgen. Siete siglos antes, Isaías lo había anunciado al rey Acaz. Por tanto, el Señor mismo os dará señal: He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel. Isaías 7:14."
 ],
 [
 "p",
-"He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel. La palabra hebrea es almáh, hache cinco mil novecientos cincuenta y nueve, que Strong explica como una muchacha, una joven en edad de casarse, con la idea de recato o reserva. En el uso del Antiguo Testamento, se refiere a doncellas solteras, como Rebeca antes de su matrimonio. Y cuando los traductores judíos de la Septuaginta tradujeron este versículo, dos siglos antes de Cristo, usaron la palabra griega parthénos, ge tres mil novecientos treinta y tres, que Strong explica como doncella, virgen. Ellos entendieron que Isaías hablaba de una virgen. Y Mateo, guiado por el Espíritu Santo, confirma ese sentido. Escucha."
+"He aquí que la virgen concebirá, y dará a luz un hijo, y llamará su nombre Emanuel. La palabra hebrea es almáh[9], que Strong glosa como una muchacha, una joven en edad de casarse, con la idea de recato o reserva. En el uso del Antiguo Testamento, se refiere a doncellas solteras, como Rebeca antes de su matrimonio. Y cuando los traductores judíos de la Septuaginta tradujeron este versículo, dos siglos antes de Cristo, usaron la palabra griega parthénos[10], que Strong glosa como doncella, virgen. Ellos entendieron que Isaías hablaba de una virgen. Y Mateo, guiado por el Espíritu Santo, confirma ese sentido. Escucha."
 ],
 [
 "q",
-"«Y pensando él en esto, he aquí un ángel del Señor le apareció en sueños y le dijo: José, hijo de David, no temas recibir a María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es. Y dará a luz un hijo, y llamarás su nombre JESÚS, porque él salvará a su pueblo de sus pecados. Todo esto aconteció para que se cumpliese lo dicho por el Señor por medio del profeta, cuando dijo: He aquí, una virgen concebirá y dará a luz un hijo, Y llamarás su nombre Emanuel, que traducido es: Dios con nosotros.» Así dice Mateo, capítulo uno, versículos veinte al veintitrés."
+"«Y pensando él en esto, he aquí un ángel del Señor le apareció en sueños y le dijo: José, hijo de David, no temas recibir a María tu mujer, porque lo que en ella es engendrado, del Espíritu Santo es. Y dará a luz un hijo, y llamarás su nombre JESÚS, porque él salvará a su pueblo de sus pecados. Todo esto aconteció para que se cumpliese lo dicho por el Señor por medio del profeta, cuando dijo: He aquí, una virgen concebirá y dará a luz un hijo, Y llamarás su nombre Emanuel, que traducido es: Dios con nosotros» Mateo 1:20-23."
 ],
 [
 "p",
-"Lo que en ella es engendrado, del Espíritu Santo es. Y llamarás su nombre Jesús, porque él salvará a su pueblo de sus pecados. Emanuel, que traducido es: Dios con nosotros. Fíjate en los dos nombres: Jesús, que significa Jehová salva; y Emanuel, Dios con nosotros. En los dos nombres está la persona y la obra de Cristo: es Dios con nosotros, y viene a salvarnos."
+"Lo que en ella es engendrado, del Espíritu Santo es. Y llamarás su nombre Jesús, porque él salvará a su pueblo de sus pecados. Emanuel, que traducido es: Dios con nosotros. en los dos nombres: Jesús, que significa Jehová salva; y Emanuel, Dios con nosotros. En los dos nombres está la persona y la obra de Cristo: es Dios con nosotros, y viene a salvarnos."
 ],
 [
 "p",
@@ -242,15 +230,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús, el cual, siendo en forma de Dios, no estimó el ser igual a Dios como cosa a que aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz.» Así dice Filipenses, capítulo dos, versículos cinco al ocho."
+"«Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús, el cual, siendo en forma de Dios, no estimó el ser igual a Dios como cosa a que aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz» Filipenses 2:5-8."
 ],
 [
 "p",
-"Fíjate en el movimiento: el pasaje desciende como una escalera, desde la gloria hasta la cruz. Siendo en forma de Dios. Forma es morphḗ, ge tres mil cuatrocientos cuarenta y cuatro, que Strong explica como forma, y en sentido figurado naturaleza. No se refiere a una apariencia exterior, sino a la naturaleza esencial. Cristo existía en la naturaleza misma de Dios. No estimó el ser igual a Dios como cosa a que aferrarse. Aferrarse traduce harpagmós, ge setecientos veinticinco, que Strong explica literalmente como botín, algo arrebatado. Es decir, Cristo no consideró su igualdad con Dios como un botín que debía retener a toda costa para su propio provecho."
+"en el movimiento: el pasaje desciende como una escalera, desde la gloria hasta la cruz. Siendo en forma de Dios. Forma es morphḗ[11], que Strong glosa como forma, y en sentido figurado naturaleza. No se refiere a una apariencia exterior, sino a la naturaleza esencial. Cristo existía en la naturaleza misma de Dios. No estimó el ser igual a Dios como cosa a que aferrarse. Aferrarse traduce harpagmós[12], que Strong explica literalmente como botín, algo arrebatado. Es decir, Cristo no consideró su igualdad con Dios como un botín que debía retener a toda costa para su propio provecho."
 ],
 [
 "p",
-"Sino que se despojó a sí mismo. Despojarse es kenóō, ge dos mil setecientos cincuenta y ocho, que Strong explica como vaciar, y en sentido figurado rebajar. ¿De qué se vació? Aquí debemos ser muy cuidadosos, porque algunos han dicho que se vació de su deidad, o de sus atributos divinos, y eso contradice todo lo que la Escritura enseña. Fíjate en cómo explica Pablo mismo el despojarse: tomando forma de siervo, hecho semejante a los hombres. Cristo se despojó no restando su deidad, sino añadiendo nuestra humanidad. No dejó de ser lo que era; tomó lo que no era. Se despojó de la gloria visible y de los privilegios que le correspondían, para vivir como siervo."
+"Sino que se despojó a sí mismo. Despojarse es kenóō[13], que Strong glosa como vaciar, y en sentido figurado rebajar. ¿De qué se vació? Aquí debemos ser muy cuidadosos, porque algunos han dicho que se vació de su deidad, o de sus atributos divinos, y eso contradice todo lo que la Escritura enseña. en cómo explica Pablo mismo el despojarse: tomando forma de siervo, hecho semejante a los hombres. Cristo se despojó no restando su deidad, sino añadiendo nuestra humanidad. No dejó de ser lo que era; tomó lo que no era. Se despojó de la gloria visible y de los privilegios que le correspondían, para vivir como siervo."
 ],
 [
 "p",
@@ -258,11 +246,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y la escalera sigue bajando: y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz. Condición es sjḗma, ge cuatro mil novecientos setenta y seis, que Strong explica como figura, la apariencia o condición exterior. Desde la forma de Dios hasta la forma de siervo; desde la condición de hombre hasta la muerte; y desde la muerte hasta la muerte más vergonzosa, la de cruz, reservada para esclavos y criminales. Y entonces la escalera sube. Escucha."
+"Y la escalera sigue bajando: y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz. Condición es sjḗma[14], que Strong glosa como figura, la apariencia o condición exterior. Desde la forma de Dios hasta la forma de siervo; desde la condición de hombre hasta la muerte; y desde la muerte hasta la muerte más vergonzosa, la de cruz, reservada para esclavos y criminales. Y entonces la escalera sube. Escucha."
 ],
 [
 "q",
-"«Por lo cual Dios también le exaltó hasta lo sumo, y le dio un nombre que es sobre todo nombre, para que en el nombre de Jesús se doble toda rodilla de los que están en los cielos, y en la tierra, y debajo de la tierra; y toda lengua confiese que Jesucristo es el Señor, para gloria de Dios Padre.» Así dice Filipenses, capítulo dos, versículos nueve al once."
+"«Por lo cual Dios también le exaltó hasta lo sumo, y le dio un nombre que es sobre todo nombre, para que en el nombre de Jesús se doble toda rodilla de los que están en los cielos, y en la tierra, y debajo de la tierra; y toda lengua confiese que Jesucristo es el Señor, para gloria de Dios Padre» Filipenses 2:9-11."
 ],
 [
 "p",
@@ -294,7 +282,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«En esto conoced el Espíritu de Dios: Todo espíritu que confiesa que Jesucristo ha venido en carne, es de Dios; y todo espíritu que no confiesa que Jesucristo ha venido en carne, no es de Dios; y este es el espíritu del anticristo, el cual vosotros habéis oído que viene, y que ahora ya está en el mundo.» Así dice primera de Juan, capítulo cuatro, versículos dos al tres."
+"«En esto conoced el Espíritu de Dios: Todo espíritu que confiesa que Jesucristo ha venido en carne, es de Dios; y todo espíritu que no confiesa que Jesucristo ha venido en carne, no es de Dios; y este es el espíritu del anticristo, el cual vosotros habéis oído que viene, y que ahora ya está en el mundo» 1 Juan 4:2-3."
 ],
 [
 "p",
@@ -326,7 +314,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Yo y el Padre uno somos. Entonces los judíos volvieron a tomar piedras para apedrearle. Jesús les respondió: Muchas buenas obras os he mostrado de mi Padre; ¿por cuál de ellas me apedreáis? Le respondieron los judíos, diciendo: Por buena obra no te apedreamos, sino por la blasfemia; porque tú, siendo hombre, te haces Dios.» Así dice Juan, capítulo diez, versículos treinta al treinta y tres."
+"«Yo y el Padre uno somos. Entonces los judíos volvieron a tomar piedras para apedrearle. Jesús les respondió: Muchas buenas obras os he mostrado de mi Padre; ¿por cuál de ellas me apedreáis? Le respondieron los judíos, diciendo: Por buena obra no te apedreamos, sino por la blasfemia; porque tú, siendo hombre, te haces Dios» Juan 10:30-33."
 ],
 [
 "p",
@@ -346,7 +334,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y una nota de honestidad textual, que muestra por qué esta escuela confía en el texto recibido sin esconder nada. En Juan uno, dieciocho, el texto recibido, en las ediciones de Estienne y de Scrivener, lee: el unigénito Hijo, que está en el seno del Padre, él le ha dado a conocer. Algunas ediciones críticas modernas leen allí el unigénito Dios. Es decir, en este versículo la lectura crítica sería, en apariencia, más fuerte a favor de la deidad de Cristo que la nuestra. Y sin embargo seguimos el texto recibido, porque no escogemos las lecturas según nos convengan, sino según el texto que la iglesia recibió. La deidad de Cristo no depende de una variante; la sostiene toda la Escritura. Y fíjate en la palabra final del versículo: le ha dado a conocer es exēgéomai, ge mil ochocientos treinta y cuatro, explicar, desplegar, de donde viene nuestra palabra exégesis. Cristo es la exégesis del Padre: el que quiera saber cómo es Dios, que mire a Jesús."
+"Y una nota de honestidad textual, que muestra por qué esta escuela confía en el texto recibido sin esconder nada. En Juan uno, dieciocho, el texto recibido, en las ediciones de Estienne y de Scrivener, lee: el unigénito Hijo, que está en el seno del Padre, él le ha dado a conocer. Algunas ediciones críticas modernas leen allí el unigénito Dios. Es decir, en este versículo la lectura crítica sería, en apariencia, más fuerte a favor de la deidad de Cristo que la nuestra. Y sin embargo seguimos el texto recibido, porque no escogemos las lecturas según nos convengan, sino según el texto que la iglesia recibió. La deidad de Cristo no depende de una variante; la sostiene toda la Escritura. Y fíjate en la palabra final del versículo: le ha dado a conocer es exēgéomai[15], explicar, desplegar, de donde viene nuestra palabra exégesis. Cristo es la exégesis del Padre: el que quiera saber cómo es Dios, que mire a Jesús."
 ],
 [
 "h",
@@ -358,7 +346,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Habéis oído que yo os he dicho: Voy, y vengo a vosotros. Si me amarais, os habríais regocijado, porque he dicho que voy al Padre; porque el Padre mayor es que yo.» Así dice Juan, capítulo catorce, versículo veintiocho."
+"«Habéis oído que yo os he dicho: Voy, y vengo a vosotros. Si me amarais, os habríais regocijado, porque he dicho que voy al Padre; porque el Padre mayor es que yo» Juan 14:28."
 ],
 [
 "p",
@@ -369,7 +357,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 "Es decir, el Padre mayor es que yo habla de la condición del Hijo en su humillación, no de su naturaleza. El mismo evangelio de Juan registra que el Señor dijo: yo y el Padre uno somos. Y los judíos tomaron piedras otra vez, porque, como dijeron, tú, siendo hombre, te haces Dios. Las dos frases no se contradicen: según su naturaleza divina, el Hijo es igual al Padre; según su naturaleza humana y su oficio de siervo, se sujetó voluntariamente al Padre. Esta es la analogía de la fe en acción: un pasaje aislado no puede dejar de lado una doctrina establecida por muchos pasajes."
 ],
 [
-"p",
+"h",
 "Octava parte. ¿Por qué Dios y hombre?"
 ],
 [
@@ -378,11 +366,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre,» Así dice primera de Timoteo, capítulo dos, versículo cinco."
+"«Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre,» 1 Timoteo 2:5."
 ],
 [
 "p",
-"Hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre. Mediador es mesítēs, ge tres mil trescientos dieciséis, que Strong explica como un intermediario, un mensajero entre dos partes, y por implicación un reconciliador, un intercesor. Un mediador debe poder representar a las dos partes. Para representarnos ante Dios, tenía que ser hombre: un hombre había pecado, y un hombre debía obedecer, sufrir y morir en lugar de los hombres. Para representar a Dios ante nosotros, y para que su sacrificio tuviera un valor infinito, capaz de cubrir los pecados de una multitud que nadie puede contar, tenía que ser Dios. Un simple hombre no podría cargar con el peso de la ira de Dios contra el pecado del mundo, ni vencer a la muerte. Solo Dios puede salvar; solo un hombre podía morir. Por eso el Salvador es Dios y hombre."
+"Hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre. Mediador es mesítēs[16], que Strong glosa como un intermediario, un mensajero entre dos partes, y por implicación un reconciliador, un intercesor. Un mediador debe poder representar a las dos partes. Para representarnos ante Dios, tenía que ser hombre: un hombre había pecado, y un hombre debía obedecer, sufrir y morir en lugar de los hombres. Para representar a Dios ante nosotros, y para que su sacrificio tuviera un valor infinito, capaz de cubrir los pecados de una multitud que nadie puede contar, tenía que ser Dios. Un simple hombre no podría cargar con el peso de la ira de Dios contra el pecado del mundo, ni vencer a la muerte. Solo Dios puede salvar; solo un hombre podía morir. Por eso el Salvador es Dios y hombre."
 ],
 [
 "p",
@@ -438,7 +426,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Cuando le vi, caí como muerto a sus pies. Y él puso su diestra sobre mí, diciéndome: No temas; yo soy el primero y el último; y el que vivo, y estuve muerto; mas he aquí que vivo por los siglos de los siglos, amén. Y tengo las llaves de la muerte y del Hades.» Así dice Apocalipsis, capítulo uno, versículos diecisiete al dieciocho."
+"«Cuando le vi, caí como muerto a sus pies. Y él puso su diestra sobre mí, diciéndome: No temas; yo soy el primero y el último; y el que vivo, y estuve muerto; mas he aquí que vivo por los siglos de los siglos, amén. Y tengo las llaves de la muerte y del Hades» Apocalipsis 1:17-18."
 ],
 [
 "p",
@@ -458,7 +446,55 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso"
+"Filipenses 2 sin vaciar la deidad"
+],
+[
+"q",
+"«el cual, siendo en forma de Dios, no estimó el ser igual a Dios como cosa a que aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; Filipenses 2:6-7. El despojo no es dejar de ser Dios; es añadir la forma de siervo, la obediencia hasta la cruz. La persona una actúa en dos naturalezas. Por eso puede decir «el Padre mayor es que yo» según la economía de su humillación, sin dejar de ser el «yo soy» anterior a Abraham. El distingo evita dos fosos: el de un Jesús solo admirable, y el de un dios que solo aparentó hacerse hombre.»"
+],
+[
+"h",
+"Una persona, dos naturalezas, según la Escritura"
+],
+[
+"p",
+"Antes del imperativo de imitarle, el indicativo de quién es. Jesús les dijo: De cierto, de cierto os digo: Antes que Abraham fuese, yo soy. Juan 8:58. El «yo soy» no es un modo de hablar: es la pretensión que recoge piedras. Verdadero Dios: el Verbo era Dios; en Él habita corporalmente toda la plenitud de la Deidad; Tomás confiesa «Señor mío y Dios mío». Verdadero hombre: nacido de mujer, cansado junto al pozo, dormido en la barca, hambriento, sediento, llorando, padeciendo, muerto, sepultado. Una sola persona: no dos hijos, no un hombre habitado por un huésped divino que se retira en la cruz. El mediador es uno: Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre, 1 Timoteo 2:5. Las distinciones no nos las impone un partido: nos las exige el texto, para no negar ni la zarza ni el pesebre, ni la cruz ni el «yo soy»."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"El mediador y el trono"
+],
+[
+"p",
+"Hebreos no nos deja un Cristo a mitad de camino. El Hijo es el resplandor de la gloria y la imagen misma de la sustancia del Padre, y también participa de carne y sangre. Puede compadecerse y puede salvar perpetuamente. La persona de Cristo es, por tanto, el lugar donde la doctrina de Dios (día dieciocho) y la obra de Cristo (día veintiuno) se encuentran. Hoy confesamos quién es; pronto veremos qué hizo. Separar las dos cosas es el camino corto hacia un ejemplo moral o hacia una idea sin cruz."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: en el rostro de Jesucristo."
+],
+[
+"p",
+"Convicción de pecado: haber querido un Cristo menos Dios o menos hombre."
+],
+[
+"p",
+"Arrepentimiento y conversión: confesar al mediador único."
+],
+[
+"p",
+"Mantenerse firme: adorar y obedecer al que es, antes que Abraham."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -546,7 +582,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -566,67 +602,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué no se puede decir que Jesús fue solamente un buen maestro?"
+"Primera pregunta. ¿Por qué no se puede decir que Jesús fue solamente un buen maestro? Pausa para responder. Respuesta: porque afirmó ser Dios, diciendo antes que Abraham fuese, yo soy; un hombre que dice esto, o es Dios, o no es bueno."
 ],
 [
 "p",
-"Respuesta: porque afirmó ser Dios, diciendo antes que Abraham fuese, yo soy; un hombre que dice esto, o es Dios, o no es bueno."
+"Segunda pregunta. ¿Qué muestra la escena del paralítico en Capernaúm sobre la deidad de Cristo? Pausa para responder. Respuesta: que Cristo perdona pecados, lo cual solo Dios puede hacer, y lo confirmó sanando al paralítico."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué muestra la escena del paralítico en Capernaúm sobre la deidad de Cristo?"
+"Tercera pregunta. ¿Qué diferencia hay entre la adoración que rechazan los ángeles y los apóstoles y la que recibe Cristo? Pausa para responder. Respuesta: los ángeles y los apóstoles rechazan la adoración porque son criaturas; Cristo la recibe y nunca la rechaza, porque es Dios."
 ],
 [
 "p",
-"Respuesta: que Cristo perdona pecados, lo cual solo Dios puede hacer, y lo confirmó sanando al paralítico."
+"Cuarta pregunta. ¿Qué significan los nombres Jesús y Emanuel? Pausa para responder. Respuesta: Jesús, Jehová salva; Emanuel, Dios con nosotros."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué diferencia hay entre la adoración que rechazan los ángeles y los apóstoles y la que recibe Cristo?"
+"Quinta pregunta. ¿Qué dos comparaciones usa Pearlman para la encarnación? Pausa para responder. Respuesta: el agua de Caná, que dejó de ser agua, para mostrar lo que la encarnación no es; y el rey que vive como mendigo sin dejar de ser rey, para mostrar, aunque imperfectamente, lo que sí es."
 ],
 [
 "p",
-"Respuesta: los ángeles y los apóstoles rechazan la adoración porque son criaturas; Cristo la recibe y nunca la rechaza, porque es Dios."
+"Sexta pregunta. ¿Qué pasaje de Isaías cita Pablo en Filipenses dos, diez y once, y qué demuestra? Pausa para responder. Respuesta: Isaías cuarenta y cinco, a mí se doblará toda rodilla; demuestra que lo que Isaías dice de Jehová, Pablo lo aplica a Jesús."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué significan los nombres Jesús y Emanuel?"
+"Séptima pregunta. ¿Qué es la unión hipostática? Pausa para responder. Respuesta: la unión de las dos naturalezas, divina y humana, en una sola persona, Jesucristo."
 ],
 [
 "p",
-"Respuesta: Jesús, Jehová salva; Emanuel, Dios con nosotros."
-],
-[
-"p",
-"Quinta pregunta. ¿Qué dos comparaciones usa Pearlman para la encarnación?"
-],
-[
-"p",
-"Respuesta: el agua de Caná, que dejó de ser agua, para mostrar lo que la encarnación no es; y el rey que vive como mendigo sin dejar de ser rey, para mostrar, aunque imperfectamente, lo que sí es."
-],
-[
-"p",
-"Sexta pregunta. ¿Qué pasaje de Isaías cita Pablo en Filipenses dos, diez y once, y qué demuestra?"
-],
-[
-"p",
-"Respuesta: Isaías cuarenta y cinco, a mí se doblará toda rodilla; demuestra que lo que Isaías dice de Jehová, Pablo lo aplica a Jesús."
-],
-[
-"p",
-"Séptima pregunta. ¿Qué es la unión hipostática?"
-],
-[
-"p",
-"Respuesta: la unión de las dos naturalezas, divina y humana, en una sola persona, Jesucristo."
-],
-[
-"p",
-"Octava pregunta. ¿Qué enseña la expresión Jesucristo hombre en primera de Timoteo dos, cinco, escrita después de la ascensión?"
-],
-[
-"p",
-"Respuesta: que Cristo no dejó de ser hombre al subir al cielo; sigue siendo hombre glorificado para siempre, nuestro hermano y sumo sacerdote."
+"Octava pregunta. ¿Qué enseña la expresión Jesucristo hombre en primera de Timoteo dos, cinco, escrita después de la ascensión? Pausa para responder. Respuesta: que Cristo no dejó de ser hombre al subir al cielo; sigue siendo hombre glorificado para siempre, nuestro hermano y sumo sacerdote."
 ],
 [
 "p",
@@ -642,7 +646,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús, el cual, siendo en forma de Dios, no estimó el ser igual a Dios como cosa a que aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz.» Así dice Filipenses, capítulo dos, versículos cinco al ocho."
+"«Haya, pues, en vosotros este sentir que hubo también en Cristo Jesús, el cual, siendo en forma de Dios, no estimó el ser igual a Dios como cosa a que aferrarse, sino que se despojó a sí mismo, tomando forma de siervo, hecho semejante a los hombres; y estando en la condición de hombre, se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz» Filipenses 2:5-8."
 ],
 [
 "p",
@@ -674,11 +678,83 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre,» Así dice primera de Timoteo, capítulo dos, versículo cinco."
+"«Porque hay un solo Dios, y un solo mediador entre Dios y los hombres, Jesucristo hombre,» 1 Timoteo 2:5."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego Egṓ, G1473."
+],
+[
+"p",
+"[2] Griego eimí, G1510."
+],
+[
+"p",
+"[3] Griego theós, G2316."
+],
+[
+"p",
+"[4] Griego theótēs, G2320."
+],
+[
+"p",
+"[5] Griego charaktḗr, G5481."
+],
+[
+"p",
+"[6] Griego hypóstasis, G5287."
+],
+[
+"p",
+"[7] Griego sárx, G4561."
+],
+[
+"p",
+"[8] Griego skēnóō, G4637."
+],
+[
+"p",
+"[9] Hebreo almáh, H5959."
+],
+[
+"p",
+"[10] Griego parthénos, G3933."
+],
+[
+"p",
+"[11] Griego morphḗ, G3444."
+],
+[
+"p",
+"[12] Griego harpagmós, G725."
+],
+[
+"p",
+"[13] Griego kenóō, G2758."
+],
+[
+"p",
+"[14] Griego sjḗma, G4976."
+],
+[
+"p",
+"[15] Griego exēgéomai, G1834."
+],
+[
+"p",
+"[16] Griego mesítēs, G3316."
 ]
 ];
 export default bloques;

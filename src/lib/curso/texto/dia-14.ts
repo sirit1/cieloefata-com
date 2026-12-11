@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 14 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 14. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -26,19 +30,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Cuarenta años después de salir de Egipto, en las llanuras de Moab, Moisés da a Israel las leyes que debían regir la vida del pueblo en la tierra prometida. Y entre ellas hay una sobre el rey. Israel todavía no tenía rey, y no lo tendría durante siglos. Pero Dios, que conoce el fin desde el principio, ya preveía el día en que el pueblo pediría uno. Y estableció lo que ese rey debía hacer en cuanto se sentara en el trono. Escucha."
-],
-[
-"q",
-"«Y cuando se siente sobre el trono de su reino, entonces escribirá para sí en un libro una copia de esta ley, del original que está al cuidado de los sacerdotes levitas; y lo tendrá consigo, y leerá en él todos los días de su vida, para que aprenda a temer a Jehová su Dios, para guardar todas las palabras de esta ley y estos estatutos, para ponerlos por obra; para que no se eleve su corazón sobre sus hermanos, ni se aparte del mandamiento a diestra ni a siniestra; a fin de que prolongue sus días en su reino, él y sus hijos, en medio de Israel.» Así dice Deuteronomio, capítulo diecisiete, versículos dieciocho al veinte."
+"Cuarenta años después de salir de Egipto, en las llanuras de Moab, Moisés da a Israel las leyes que debían regir la vida del pueblo en la tierra prometida. Y entre ellas hay una sobre el rey. Israel todavía no tenía rey, y no lo tendría durante siglos. Pero Dios, que conoce el fin desde el principio, ya preveía el día en que el pueblo pediría uno. Y estableció lo que ese rey debía hacer en cuanto se sentara en el trono. Y cuando se siente sobre el trono de su reino, entonces escribirá para sí en un libro una copia de esta ley, del original que está al cuidado de los sacerdotes levitas; y lo tendrá consigo, y leerá en él todos los días de su vida, para que aprenda a temer a Jehová su Dios, para guardar todas las palabras de esta ley y estos estatutos, para ponerlos por obra; para que no se eleve su corazón sobre sus hermanos, ni se aparte del mandamiento a diestra ni a siniestra; a fin de que prolongue sus días en su reino, él y sus hijos, en medio de Israel. Deuteronomio 17:18-20."
 ],
 [
 "p",
-"Fíjate en el orden. Lo primero que el rey debía hacer al subir al trono no era organizar su ejército, ni nombrar ministros, ni construir un palacio. Era escribir para sí en un libro una copia de esta ley. Copia es mishneh, hache cuatro mil novecientos treinta y dos, que el diccionario de Strong explica como repetición, duplicado, copia de un documento. Hay un dato curioso aquí: cuando los traductores judíos de Alejandría tradujeron este versículo al griego, en la Septuaginta, usaron la expresión deuteronómion, segunda ley, y de ahí viene el nombre que damos a todo este libro, Deuteronomio."
+"en el orden. Lo primero que el rey debía hacer al subir al trono no era organizar su ejército, ni nombrar ministros, ni construir un palacio. Era escribir para sí en un libro una copia de esta ley. Copia es mishneh[1], que en la concordancia de Strong se glosa como repetición, duplicado, copia de un documento. Hay un dato curioso aquí: cuando los traductores judíos de Alejandría tradujeron este versículo al griego, en la Septuaginta, usaron la expresión deuteronómion, segunda ley, y de ahí viene el nombre que damos a todo este libro, Deuteronomio."
 ],
 [
 "p",
-"Y el rey debía hacer esa copia con su propia mano. ¿Por qué? Porque copiar obliga a leer despacio, palabra por palabra. El que copia un texto lo conoce de un modo distinto que el que solo lo hojea. Después, debía tenerla consigo, y leer en ella todos los días de su vida. Leer es qará, hache siete mil ciento veintiuno, que significa llamar, proclamar, y también leer en voz alta. En el mundo antiguo, la lectura se hacía normalmente en voz alta, aun cuando uno leía solo."
+"Y el rey debía hacer esa copia con su propia mano. ¿Por qué? Porque copiar obliga a leer despacio, palabra por palabra. El que copia un texto lo conoce de un modo distinto que el que solo lo hojea. Después, debía tenerla consigo, y leer en ella todos los días de su vida. Leer es qará[2], que significa llamar, proclamar, y también leer en voz alta. En el mundo antiguo, la lectura se hacía normalmente en voz alta, aun cuando uno leía solo."
 ],
 [
 "p",
@@ -58,15 +58,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Moisés ha muerto. El pueblo está a orillas del Jordán, frente a la tierra prometida, y el nuevo jefe es Josué, el que había sido su servidor durante cuarenta años. Josué tiene por delante una tarea enorme: cruzar un río crecido, conquistar ciudades amuralladas, repartir la tierra entre doce tribus. Y en ese momento Dios le habla. Escucha."
-],
-[
-"q",
-"«Solamente esfuérzate y sé muy valiente, para cuidar de hacer conforme a toda la ley que mi siervo Moisés te mandó; no te apartes de ella ni a diestra ni a siniestra, para que seas prosperado en todas las cosas que emprendas. Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él, para que guardes y hagas conforme a todo lo que en él está escrito; porque entonces harás prosperar tu camino, y todo te saldrá bien. Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.» Así dice Josué, capítulo uno, versículos siete al nueve."
+"Moisés ha muerto. El pueblo está a orillas del Jordán, frente a la tierra prometida, y el nuevo jefe es Josué, el que había sido su servidor durante cuarenta años. Josué tiene por delante una tarea enorme: cruzar un río crecido, conquistar ciudades amuralladas, repartir la tierra entre doce tribus. Y en ese momento Dios le habla. Solamente esfuérzate y sé muy valiente, para cuidar de hacer conforme a toda la ley que mi siervo Moisés te mandó; no te apartes de ella ni a diestra ni a siniestra, para que seas prosperado en todas las cosas que emprendas. Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él, para que guardes y hagas conforme a todo lo que en él está escrito; porque entonces harás prosperar tu camino, y todo te saldrá bien. Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas. Josué 1:7-9."
 ],
 [
 "p",
-"Fíjate en que Dios no le da a Josué primero un plan militar. Le da un libro. Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él. Meditar es hagá, hache mil ochocientos noventa y siete, que el diccionario de Strong explica como murmurar, y por implicación ponderar, reflexionar. Es la misma palabra que se usa para el gemido de la paloma y para el gruñido del león sobre su presa. La meditación bíblica, en el sentido hebreo, no es dejar la mente en blanco; es repetir la palabra en voz baja, una y otra vez, rumiándola, masticándola, hasta que penetra en el corazón. Por eso el texto dice que el libro no debía apartarse de su boca: la meditación se hacía hablando el texto en voz baja."
+"en que Dios no le da a Josué primero un plan militar. Le da un libro. Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él. Meditar es hagá[3], que en la concordancia de Strong se glosa como murmurar, y por implicación ponderar, reflexionar. Es la misma palabra que se usa para el gemido de la paloma y para el gruñido del león sobre su presa. La meditación bíblica, en el sentido hebreo, no es dejar la mente en blanco; es repetir la palabra en voz baja, una y otra vez, rumiándola, masticándola, hasta que penetra en el corazón. Por eso el texto dice que el libro no debía apartarse de su boca: la meditación se hacía hablando el texto en voz baja."
 ],
 [
 "p",
@@ -78,11 +74,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El profeta Jeremías usa la misma imagen del árbol, y la pone en contraste con su opuesto, para que entendamos de dónde viene la fuerza del que medita. Escucha."
-],
-[
-"q",
-"«Bendito el varón que confía en Jehová, y cuya confianza es Jehová. Porque será como el árbol plantado junto a las aguas, que junto a la corriente echará sus raíces, y no verá cuando viene el calor, sino que su hoja estará verde; y en el año de sequía no se fatigará, ni dejará de dar fruto.» Así dice Jeremías, capítulo diecisiete, versículos siete al ocho."
+"El profeta Jeremías usa la misma imagen del árbol, y la pone en contraste con su opuesto, para que entendamos de dónde viene la fuerza del que medita. Bendito el varón que confía en Jehová, y cuya confianza es Jehová. Porque será como el árbol plantado junto a las aguas, que junto a la corriente echará sus raíces, y no verá cuando viene el calor, sino que su hoja estará verde; y en el año de sequía no se fatigará, ni dejará de dar fruto. Jeremías 17:7-8."
 ],
 [
 "p",
@@ -94,15 +86,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Esta misma enseñanza aparece en el primer salmo, que es como la puerta de entrada de todo el libro de los Salmos. Escucha."
-],
-[
-"q",
-"«Bienaventurado el varón que no anduvo en consejo de malos, Ni estuvo en camino de pecadores, Ni en silla de escarnecedores se ha sentado; Sino que en la ley de Jehová está su delicia, Y en su ley medita de día y de noche. Será como árbol plantado junto a corrientes de aguas, Que da su fruto en su tiempo, Y su hoja no cae; Y todo lo que hace, prosperará.» Así dice Salmos, capítulo uno, versículos uno al tres."
+"Esta misma enseñanza aparece en el primer salmo, que es como la puerta de entrada de todo el libro de los Salmos. Bienaventurado el varón que no anduvo en consejo de malos, Ni estuvo en camino de pecadores, Ni en silla de escarnecedores se ha sentado; Sino que en la ley de Jehová está su delicia, Y en su ley medita de día y de noche. Será como árbol plantado junto a corrientes de aguas, Que da su fruto en su tiempo, Y su hoja no cae; Y todo lo que hace, prosperará. Salmos 1:1-3."
 ],
 [
 "p",
-"En la ley de Jehová está su delicia, y en su ley medita de día y de noche. Delicia es jéfets, hache dos mil seiscientos cincuenta y seis, que Strong explica como placer, deseo, algo valioso. Y medita es otra vez hagá, el mismo verbo de Josué. El varón bienaventurado no lee la Biblia por obligación, sino por placer; y como la ama, vuelve a ella de día y de noche. Y el resultado es que será como árbol plantado junto a corrientes de aguas. Fíjate en la imagen: un árbol no se alimenta de un aguacero ocasional, sino de raíces que beben continuamente de una corriente. Así es el creyente que lee cada día."
+"En la ley de Jehová está su delicia, y en su ley medita de día y de noche. Delicia es jéfets[4], que Strong glosa como placer, deseo, algo valioso. Y medita es otra vez hagá, el mismo verbo de Josué. El varón bienaventurado no lee la Biblia por obligación, sino por placer; y como la ama, vuelve a ella de día y de noche. Y el resultado es que será como árbol plantado junto a corrientes de aguas. en la imagen: un árbol no se alimenta de un aguacero ocasional, sino de raíces que beben continuamente de una corriente. Así es el creyente que lee cada día."
 ],
 [
 "h",
@@ -110,27 +98,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos al desierto, al mes segundo después de salir de Egipto. El pueblo murmura porque no tiene pan, y Dios responde con un milagro que duró cuarenta años. Escucha."
-],
-[
-"q",
-"«Y Jehová dijo a Moisés: He aquí yo os haré llover pan del cielo; y el pueblo saldrá, y recogerá diariamente la porción de un día, para que yo lo pruebe si anda en mi ley, o no.» Así dice Éxodo, capítulo dieciséis, versículo cuatro."
+"Ahora vamos al desierto, al mes segundo después de salir de Egipto. El pueblo murmura porque no tiene pan, y Dios responde con un milagro que duró cuarenta años. Y Jehová dijo a Moisés: He aquí yo os haré llover pan del cielo; y el pueblo saldrá, y recogerá diariamente la porción de un día, para que yo lo pruebe si anda en mi ley, o no. Éxodo 16:4."
 ],
 [
 "p",
-"Fíjate en la frase: recogerá diariamente la porción de un día. Dios no les dio el pan de un mes en una sola entrega. Se lo dio cada día. Y añadió: para que yo lo pruebe si anda en mi ley, o no. La forma en que Dios alimentaba al pueblo era, en sí misma, una prueba de su obediencia y de su dependencia. Escucha lo que pasó cuando apareció el pan."
+"en la frase: recogerá diariamente la porción de un día. Dios no les dio el pan de un mes en una sola entrega. Se lo dio cada día. Y añadió: para que yo lo pruebe si anda en mi ley, o no. La forma en que Dios alimentaba al pueblo era, en sí misma, una prueba de su obediencia y de su dependencia. lo que pasó cuando apareció el pan."
 ],
 [
 "q",
-"«Y cuando el rocío cesó de descender, he aquí sobre la faz del desierto una cosa menuda, redonda, menuda como una escarcha sobre la tierra. Y viéndolo los hijos de Israel, se dijeron unos a otros: ¿Qué es esto? porque no sabían qué era. Entonces Moisés les dijo: Es el pan que Jehová os da para comer.» Así dice Éxodo, capítulo dieciséis, versículos catorce al quince."
+"«Y cuando el rocío cesó de descender, he aquí sobre la faz del desierto una cosa menuda, redonda, menuda como una escarcha sobre la tierra. Y viéndolo los hijos de Israel, se dijeron unos a otros: ¿Qué es esto? porque no sabían qué era. Entonces Moisés les dijo: Es el pan que Jehová os da para comer» Éxodo 16:14-15."
 ],
 [
 "p",
-"Y viéndolo los hijos de Israel, se dijeron unos a otros: ¿Qué es esto? En hebreo, man hu. Y de ahí viene el nombre maná, man, hache cuatro mil cuatrocientos setenta y ocho, que Strong explica literalmente como un qué es, por la pregunta que hicieron al verlo. Y ahora escucha las instrucciones, y lo que hicieron algunos que no obedecieron."
+"Y viéndolo los hijos de Israel, se dijeron unos a otros: ¿Qué es esto? En hebreo, man hu. Y de ahí viene el nombre maná, man[5], que Strong explica literalmente como un qué es, por la pregunta que hicieron al verlo. Y ahora escucha las instrucciones, y lo que hicieron algunos que no obedecieron."
 ],
 [
 "q",
-"«Y les dijo Moisés: Ninguno deje nada de ello para mañana. Mas ellos no obedecieron a Moisés, sino que algunos dejaron de ello para otro día, y crió gusanos, y hedió; y se enojó contra ellos Moisés. Y lo recogían cada mañana, cada uno según lo que había de comer; y luego que el sol calentaba, se derretía.» Así dice Éxodo, capítulo dieciséis, versículos diecinueve al veintiuno."
+"«Y les dijo Moisés: Ninguno deje nada de ello para mañana. Mas ellos no obedecieron a Moisés, sino que algunos dejaron de ello para otro día, y crió gusanos, y hedió; y se enojó contra ellos Moisés. Y lo recogían cada mañana, cada uno según lo que había de comer; y luego que el sol calentaba, se derretía» Éxodo 16:19-21."
 ],
 [
 "p",
@@ -138,11 +122,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El Señor Jesucristo mismo, cuando fue tentado en el desierto, citó el pasaje de Deuteronomio que explica el sentido de este milagro. Escucha."
-],
-[
-"q",
-"«Él respondió y dijo: Escrito está: No sólo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios.» Así dice Mateo, capítulo cuatro, versículo cuatro."
+"El Señor Jesucristo mismo, cuando fue tentado en el desierto, citó el pasaje de Deuteronomio que explica el sentido de este milagro. Él respondió y dijo: Escrito está: No sólo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios. Mateo 4:4."
 ],
 [
 "p",
@@ -166,15 +146,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El maná, además, apuntaba más allá de sí mismo. Cuando el Señor Jesús alimentó a cinco mil en Galilea, la multitud lo buscó al día siguiente, y le recordó el milagro del desierto: nuestros padres comieron el maná. Escucha la respuesta del Señor."
+"El maná, además, apuntaba más allá de sí mismo. Cuando el Señor Jesús alimentó a cinco mil en Galilea, la multitud lo buscó al día siguiente, y le recordó el milagro del desierto: nuestros padres comieron el maná. la respuesta del Señor."
 ],
 [
 "q",
-"«Y Jesús les dijo: De cierto, de cierto os digo: No os dio Moisés el pan del cielo, mas mi Padre os da el verdadero pan del cielo. Porque el pan de Dios es aquel que descendió del cielo y da vida al mundo. Le dijeron: Señor, danos siempre este pan. Jesús les dijo: Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás.» Así dice Juan, capítulo seis, versículos treinta y dos al treinta y cinco."
+"«Y Jesús les dijo: De cierto, de cierto os digo: No os dio Moisés el pan del cielo, mas mi Padre os da el verdadero pan del cielo. Porque el pan de Dios es aquel que descendió del cielo y da vida al mundo. Le dijeron: Señor, danos siempre este pan. Jesús les dijo: Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre; y el que en mí cree, no tendrá sed jamás» Juan 6:32-35."
 ],
 [
 "p",
-"Yo soy el pan de vida. Pan es ártos, ge setecientos cuarenta, el pan común de cada mesa. El maná era un pan verdadero, pero pasajero: los que lo comieron murieron en el desierto, dice el Señor poco después. Cristo es el pan que da vida eterna. Y aquí hay una lección decisiva para el lector de la Biblia: no leemos la Escritura para coleccionar información sobre el pan, sino para comer el pan. Las Escrituras dan testimonio de Cristo, y el que lee sin venir a él se parece a los que comieron el maná y siguieron murmurando. Por eso, cada mañana, cuando abras tu Biblia, la pregunta no es solo qué dice el texto, sino también: Señor, ¿qué me muestras hoy de ti?"
+"Yo soy el pan de vida. Pan es ártos[6], el pan común de cada mesa. El maná era un pan verdadero, pero pasajero: los que lo comieron murieron en el desierto, dice el Señor poco después. Cristo es el pan que da vida eterna. Y aquí hay una lección decisiva para el lector de la Biblia: no leemos la Escritura para coleccionar información sobre el pan, sino para comer el pan. Las Escrituras dan testimonio de Cristo, y el que lee sin venir a él se parece a los que comieron el maná y siguieron murmurando. Por eso, cada mañana, cuando abras tu Biblia, la pregunta no es solo qué dice el texto, sino también: Señor, ¿qué me muestras hoy de ti?"
 ],
 [
 "h",
@@ -186,7 +166,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¡Oh, cuánto amo yo tu ley! Todo el día es ella mi meditación.» Así dice Salmos, capítulo ciento diecinueve, versículo noventa y siete."
+"«¡Oh, cuánto amo yo tu ley! Todo el día es ella mi meditación» Salmos 119:97."
 ],
 [
 "p",
@@ -194,11 +174,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Me anticipé al alba, y clamé; Esperé en tu palabra. Se anticiparon mis ojos a las vigilias de la noche, Para meditar en tus mandatos.» Así dice Salmos, capítulo ciento diecinueve, versículos ciento cuarenta y siete al ciento cuarenta y ocho."
+"«Me anticipé al alba, y clamé; Esperé en tu palabra. Se anticiparon mis ojos a las vigilias de la noche, Para meditar en tus mandatos» Salmos 119:147-148."
 ],
 [
 "p",
-"Me anticipé al alba, y clamé. Anticiparse es qadám, hache seis mil novecientos veintitrés, que Strong explica como adelantarse, ir delante, apresurarse. El salmista se levantaba antes que el sol. Y por la noche, sus ojos se anticipaban a las vigilias, es decir, se despertaba antes de cada turno de la guardia nocturna para meditar en los mandatos de Dios. Su lectura tenía dos momentos: el alba y la noche. Y entre los dos, todo el día era su meditación."
+"Me anticipé al alba, y clamé. Anticiparse es qadám[7], que Strong glosa como adelantarse, ir delante, apresurarse. El salmista se levantaba antes que el sol. Y por la noche, sus ojos se anticipaban a las vigilias, es decir, se despertaba antes de cada turno de la guardia nocturna para meditar en los mandatos de Dios. Su lectura tenía dos momentos: el alba y la noche. Y entre los dos, todo el día era su meditación."
 ],
 [
 "p",
@@ -206,11 +186,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Fueron halladas tus palabras, y yo las comí; y tu palabra me fue por gozo y por alegría de mi corazón; porque tu nombre se invocó sobre mí, oh Jehová Dios de los ejércitos.» Así dice Jeremías, capítulo quince, versículo dieciséis."
+"«Fueron halladas tus palabras, y yo las comí; y tu palabra me fue por gozo y por alegría de mi corazón; porque tu nombre se invocó sobre mí, oh Jehová Dios de los ejércitos» Jeremías 15:16."
 ],
 [
 "p",
-"Fueron halladas tus palabras, y yo las comí. Comer es akál, hache trescientos noventa y ocho, el verbo común para comer. La palabra de Dios no es solo para ser leída, sino para ser comida, asimilada, hecha parte de uno mismo. Y Job, en medio de su aflicción, dijo algo parecido: guardé las palabras de su boca más que mi comida. Fíjate en la comparación: Job consideraba la palabra de Dios más necesaria que el pan."
+"Fueron halladas tus palabras, y yo las comí. Comer es akál[8], el verbo común para comer. La palabra de Dios no es solo para ser leída, sino para ser comida, asimilada, hecha parte de uno mismo. Y Job, en medio de su aflicción, dijo algo parecido: guardé las palabras de su boca más que mi comida. en la comparación: Job consideraba la palabra de Dios más necesaria que el pan."
 ],
 [
 "p",
@@ -218,11 +198,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Me dijo: Hijo de hombre, come lo que hallas; come este rollo, y ve y habla a la casa de Israel. Y abrí mi boca, y me hizo comer aquel rollo. Y me dijo: Hijo de hombre, alimenta tu vientre, y llena tus entrañas de este rollo que yo te doy. Y lo comí, y fue en mi boca dulce como miel.» Así dice Ezequiel, capítulo tres, versículos uno al tres."
+"«Me dijo: Hijo de hombre, come lo que hallas; come este rollo, y ve y habla a la casa de Israel. Y abrí mi boca, y me hizo comer aquel rollo. Y me dijo: Hijo de hombre, alimenta tu vientre, y llena tus entrañas de este rollo que yo te doy. Y lo comí, y fue en mi boca dulce como miel» Ezequiel 3:1-3."
 ],
 [
 "p",
-"Come este rollo, y ve y habla a la casa de Israel. Fíjate en el orden: primero comer, después hablar. El profeta no podía entregar al pueblo una palabra que no hubiera entrado antes en sus propias entrañas. Y el rollo, que estaba escrito por delante y por detrás con lamentaciones y ayes, según el capítulo anterior, fue en su boca dulce como miel. La palabra de Dios es dulce aun cuando anuncia juicio, porque es la voz de Dios. Siglos después, el apóstol Juan recibió una visión semejante en Apocalipsis diez: el librito fue dulce en su boca, pero amargo en su vientre. La palabra es dulce de recibir, y a veces amarga de digerir, porque nos confronta y nos manda anunciar cosas difíciles. El lector diario conoce las dos experiencias."
+"Come este rollo, y ve y habla a la casa de Israel. en el orden: primero comer, después hablar. El profeta no podía entregar al pueblo una palabra que no hubiera entrado antes en sus propias entrañas. Y el rollo, que estaba escrito por delante y por detrás con lamentaciones y ayes, según el capítulo anterior, fue en su boca dulce como miel. La palabra de Dios es dulce aun cuando anuncia juicio, porque es la voz de Dios. Siglos después, el apóstol Juan recibió una visión semejante en Apocalipsis diez: el librito fue dulce en su boca, pero amargo en su vientre. La palabra es dulce de recibir, y a veces amarga de digerir, porque nos confronta y nos manda anunciar cosas difíciles. El lector diario conoce las dos experiencias."
 ],
 [
 "h",
@@ -234,11 +214,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Entre tanto que voy, ocúpate en la lectura, la exhortación y la enseñanza.» Así dice primera de Timoteo, capítulo cuatro, versículo trece."
+"«Entre tanto que voy, ocúpate en la lectura, la exhortación y la enseñanza» 1 Timoteo 4:13."
 ],
 [
 "p",
-"Entre tanto que voy, ocúpate en la lectura, la exhortación y la enseñanza. Ocúpate es proséjō, ge cuatro mil trescientos treinta y siete, que el diccionario de Strong explica como aplicar la mente, prestar atención, dedicarse. Y lectura es anágnōsis, ge trescientos veinte, el acto de leer. En este versículo, Pablo se refiere en primer lugar a la lectura pública de la Escritura en la reunión de la iglesia, que se seguía de la exhortación y la enseñanza. Pero es evidente que nadie puede leer bien en público lo que no ha leído primero en privado. Y unos versículos después, Pablo añade: ocúpate en estas cosas; permanece en ellas, para que tu aprovechamiento sea manifiesto a todos. Ten cuidado de ti mismo y de la doctrina; persiste en ello."
+"Entre tanto que voy, ocúpate en la lectura, la exhortación y la enseñanza. Ocúpate es proséjō[9], que en la concordancia de Strong se glosa como aplicar la mente, prestar atención, dedicarse. Y lectura es anágnōsis[10], el acto de leer. En este versículo, Pablo se refiere en primer lugar a la lectura pública de la Escritura en la reunión de la iglesia, que se seguía de la exhortación y la enseñanza. Pero es evidente que nadie puede leer bien en público lo que no ha leído primero en privado. Y unos versículos después, Pablo añade: ocúpate en estas cosas; permanece en ellas, para que tu aprovechamiento sea manifiesto a todos. Ten cuidado de ti mismo y de la doctrina; persiste en ello."
 ],
 [
 "p",
@@ -246,11 +226,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Bienaventurado el que lee, y los que oyen las palabras de esta profecía, y guardan las cosas en ella escritas; porque el tiempo está cerca.» Así dice Apocalipsis, capítulo uno, versículo tres."
+"«Bienaventurado el que lee, y los que oyen las palabras de esta profecía, y guardan las cosas en ella escritas; porque el tiempo está cerca» Apocalipsis 1:3."
 ],
 [
 "p",
-"Bienaventurado el que lee, y los que oyen. El que lee es anaginṓskō, ge trescientos catorce, el verbo leer, que se forma con un prefijo que indica repetición y el verbo conocer: literalmente, volver a conocer, reconocer. Leer es volver a conocer lo que está escrito. Y fíjate en las dos figuras: el que lee, en singular, que era el lector que leía en voz alta en la iglesia; y los que oyen, en plural, la congregación. En la iglesia antigua, la mayoría de los creyentes no tenía una copia propia de la Escritura, y la recibía por el oído. Por eso Pablo dice en Romanos diez, diecisiete: así que la fe es por el oír, y el oír, por la palabra de Dios."
+"Bienaventurado el que lee, y los que oyen. El que lee es anaginṓskō[11], el verbo leer, que se forma con un prefijo que indica repetición y el verbo conocer: literalmente, volver a conocer, reconocer. Leer es volver a conocer lo que está escrito. Y fíjate en las dos figuras: el que lee, en singular, que era el lector que leía en voz alta en la iglesia; y los que oyen, en plural, la congregación. En la iglesia antigua, la mayoría de los creyentes no tenía una copia propia de la Escritura, y la recibía por el oído. Por eso Pablo dice en Romanos diez, diecisiete: así que la fe es por el oír, y el oír, por la palabra de Dios."
 ],
 [
 "p",
@@ -262,7 +242,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Cuando esta carta haya sido leída entre vosotros, haced que también se lea en la iglesia de los laodicenses, y que la de Laodicea la leáis también vosotros.» Así dice Colosenses, capítulo cuatro, versículo dieciséis."
+"«Cuando esta carta haya sido leída entre vosotros, haced que también se lea en la iglesia de los laodicenses, y que la de Laodicea la leáis también vosotros» Colosenses 4:16."
 ],
 [
 "p",
@@ -270,7 +250,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Os conjuro por el Señor, que esta carta se lea a todos los santos hermanos.» Así dice primera de Tesalonicenses, capítulo cinco, versículo veintisiete."
+"«Os conjuro por el Señor, que esta carta se lea a todos los santos hermanos» 1 Tesalonicenses 5:27."
 ],
 [
 "p",
@@ -390,7 +370,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Entonces habló Isaac a Abraham su padre, y dijo: Padre mío. Y él respondió: Heme aquí, mi hijo. Y él dijo: He aquí el fuego y la leña; mas ¿dónde está el cordero para el holocausto? Y respondió Abraham: Dios se proveerá de cordero para el holocausto, hijo mío. E iban juntos.» Así dice Génesis, capítulo veintidós, versículos siete al ocho."
+"«Entonces habló Isaac a Abraham su padre, y dijo: Padre mío. Y él respondió: Heme aquí, mi hijo. Y él dijo: He aquí el fuego y la leña; mas ¿dónde está el cordero para el holocausto? Y respondió Abraham: Dios se proveerá de cordero para el holocausto, hijo mío. E iban juntos» Génesis 22:7-8."
 ],
 [
 "p",
@@ -414,11 +394,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y estas palabras que yo te mando hoy, estarán sobre tu corazón; y las repetirás a tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes. Y las atarás como una señal en tu mano, y estarán como frontales entre tus ojos; y las escribirás en los postes de tu casa, y en tus puertas.» Así dice Deuteronomio, capítulo seis, versículos seis al nueve."
+"«Y estas palabras que yo te mando hoy, estarán sobre tu corazón; y las repetirás a tus hijos, y hablarás de ellas estando en tu casa, y andando por el camino, y al acostarte, y cuando te levantes. Y las atarás como una señal en tu mano, y estarán como frontales entre tus ojos; y las escribirás en los postes de tu casa, y en tus puertas» Deuteronomio 6:6-9."
 ],
 [
 "p",
-"Estas palabras estarán sobre tu corazón; y las repetirás a tus hijos. Repetir es shanán, hache ocho mil ciento cincuenta, que el diccionario de Strong explica como aguzar, afilar, y en sentido figurado inculcar. La imagen es la de un hombre que afila una espada pasándola una y otra vez por la piedra. Así se enseña la palabra en la familia: no con una conferencia ocasional, sino repitiéndola una y otra vez, hasta que quede grabada con filo en el corazón de los hijos. Y fíjate en los cuatro momentos: estando en tu casa, andando por el camino, al acostarte y cuando te levantes. Es decir, en todos los momentos ordinarios del día."
+"Estas palabras estarán sobre tu corazón; y las repetirás a tus hijos. Repetir es shanán[12], que en la concordancia de Strong se glosa como aguzar, afilar, y en sentido figurado inculcar. La imagen es la de un hombre que afila una espada pasándola una y otra vez por la piedra. Así se enseña la palabra en la familia: no con una conferencia ocasional, sino repitiéndola una y otra vez, hasta que quede grabada con filo en el corazón de los hijos. Y fíjate en los cuatro momentos: estando en tu casa, andando por el camino, al acostarte y cuando te levantes. Es decir, en todos los momentos ordinarios del día."
 ],
 [
 "p",
@@ -434,7 +414,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y una palabra más sobre lo que pasa después de leer. El salmista dijo: en mi corazón he guardado tus dichos, para no pecar contra ti. Y Pablo escribió a los colosenses: la palabra de Cristo more en abundancia en vosotros. More es enoikéō, ge mil setecientos setenta y cuatro, habitar, tener casa dentro. Y en abundancia es plousíōs, ge cuatro mil ciento cuarenta y seis, ricamente, copiosamente. La palabra de Cristo no debe ser una visita ocasional en tu vida, sino un habitante permanente, que vive dentro de ti con riqueza."
+"Y una palabra más sobre lo que pasa después de leer. El salmista dijo: en mi corazón he guardado tus dichos, para no pecar contra ti. Y Pablo escribió a los colosenses: la palabra de Cristo more en abundancia en vosotros. More es enoikéō[13], habitar, tener casa dentro. Y en abundancia es plousíōs[14], ricamente, copiosamente. La palabra de Cristo no debe ser una visita ocasional en tu vida, sino un habitante permanente, que vive dentro de ti con riqueza."
 ],
 [
 "p",
@@ -458,11 +438,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Mas la que cayó en buena tierra, éstos son los que con corazón bueno y recto retienen la palabra oída, y dan fruto con perseverancia.» Así dice Lucas, capítulo ocho, versículo quince."
+"«Mas la que cayó en buena tierra, éstos son los que con corazón bueno y recto retienen la palabra oída, y dan fruto con perseverancia» Lucas 8:15."
 ],
 [
 "p",
-"Retienen la palabra oída, y dan fruto con perseverancia. Perseverancia es hypomonḗ, ge cinco mil doscientos ochenta y uno, que el diccionario de Strong explica como una resistencia alegre o llena de esperanza, constancia. Fíjate en que el fruto no es inmediato. La semilla que cayó en pedregales brotó pronto, pero se secó; la buena tierra retiene, y da fruto con el tiempo. Así es la lectura de la Biblia: no siempre verás el fruto hoy, ni mañana. Pero la palabra retenida día tras día, con constancia, termina dando fruto a su tiempo, como el árbol del Salmo uno."
+"Retienen la palabra oída, y dan fruto con perseverancia. Perseverancia es hypomonḗ[15], que en la concordancia de Strong se glosa como una resistencia alegre o llena de esperanza, constancia. en que el fruto no es inmediato. La semilla que cayó en pedregales brotó pronto, pero se secó; la buena tierra retiene, y da fruto con el tiempo. Así es la lectura de la Biblia: no siempre verás el fruto hoy, ni mañana. Pero la palabra retenida día tras día, con constancia, termina dando fruto a su tiempo, como el árbol del Salmo uno."
 ],
 [
 "p",
@@ -482,7 +462,55 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso"
+"Status quaestionis. ¿Rutina o mediación?"
+],
+[
+"p",
+"Hay quien ama el plan de lectura y no ama la Palabra. Hay quien desprecia el plan y tampoco lee. La teología de la mediación sostiene ambos extremos en jaque: necesitas pan cada día, y el pan es Cristo en su Palabra; el horario sirve al hambre, no al revés. Josué 1:8 une boca, meditación y obediencia. Si falta una, el círculo se rompe."
+],
+[
+"h",
+"La boca, la noche y el día"
+],
+[
+"q",
+"«Me regocijo en tu palabra Como el que halla muchos despojos. La mentira aborrezco y abomino; Tu ley amo. Siete veces al día te alabo A causa de tus justos juicios. Salmos 119:162-164. No imponemos al alumno siete oficios litúrgicos inventados; oímos el amor que no se contenta con un trago. El maná de la mañana y la meditación nocturna de Josué 1:8 se dan la mano. La lectura de toda la Biblia en un año es una forma de ese amor, no su única forma. Lo decisivo es que la Palabra medie cada día entre Dios y el pecador que estudia.»"
+],
+[
+"h",
+"Teología de la Palabra que habita"
+],
+[
+"p",
+"El maná organiza una disciplina; no debe comerse el capítulo. Detrás del «cada día» está una teología: la Palabra media. Se oye, se medita, se guarda. Josué 1:8 no es un truco de productividad: es el mandato de que el libro de la ley no se aparte de la boca, y de meditar en él de día y de noche, para guardar y hacer. El Salmo 1 no describe un método de lectura rápida: describe al hombre cuya delicia es la ley, y que en ella medita —hagah, rumiar— hasta que se vuelve árbol plantado. Jeremías come las palabras y le son gozo. Ezequiel come el rollo. El Señor dice que no solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios. El plan de tres capítulos al día sirve a eso; no lo sustituye. Si lees y no oyes, si marcas y no guardas, si acumulas y no comes, el maná se cría de gusanos. La mediación de la Palabra es cotidiana, temprana, personal y dependiente; y su fin no es terminar el plan, sino que Cristo, el pan vivo, habite por la fe en el corazón."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que da el pan de cada día, y no un almacén de soberbia."
+],
+[
+"p",
+"Convicción de pecado: haber dejado críar el maná, o haberlo buscado en día de reposo como si Dios no bastara."
+],
+[
+"p",
+"Arrepentimiento y conversión: volver mañana temprano al libro, no como hábito vacío, sino como hambre."
+],
+[
+"p",
+"Mantenerse firme: oír, meditar, guardar; y no confundir el plan con la vida."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -570,7 +598,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -590,67 +618,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué Dios mandó al rey copiar la ley con su propia mano?"
+"Primera pregunta. ¿Por qué Dios mandó al rey copiar la ley con su propia mano? Pausa para responder. Respuesta: porque copiar obliga a leer despacio, palabra por palabra, y el que copia conoce el texto de un modo más profundo; además, debía tenerla consigo y leerla todos los días."
 ],
 [
 "p",
-"Respuesta: porque copiar obliga a leer despacio, palabra por palabra, y el que copia conoce el texto de un modo más profundo; además, debía tenerla consigo y leerla todos los días."
+"Segunda pregunta. ¿Por qué la lectura diaria era un remedio contra el orgullo del rey? Pausa para responder. Respuesta: porque al leer cada día que estaba bajo la autoridad de Dios, recordaba que era un siervo como sus hermanos, y su corazón no se elevaba sobre ellos."
 ],
 [
 "p",
-"Segunda pregunta. ¿Por qué la lectura diaria era un remedio contra el orgullo del rey?"
+"Tercera pregunta. ¿Qué clase de prosperidad promete Josué uno, ocho? Pausa para responder. Respuesta: no riquezas, sino cumplir la misión que Dios le dio y andar en su camino; la verdadera prosperidad es la obediencia a la palabra."
 ],
 [
 "p",
-"Respuesta: porque al leer cada día que estaba bajo la autoridad de Dios, recordaba que era un siervo como sus hermanos, y su corazón no se elevaba sobre ellos."
+"Cuarta pregunta. ¿Qué pasó con el maná que algunos guardaron para el día siguiente, y qué nos enseña? Pausa para responder. Respuesta: crió gusanos y hedió; nos enseña que la palabra de ayer no alimenta el alma de hoy, y que hay que recogerla cada día."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué clase de prosperidad promete Josué uno, ocho?"
+"Quinta pregunta. ¿Qué cita usó el Señor Jesús para explicar el sentido del maná? Pausa para responder. Respuesta: Deuteronomio ocho, tres: no solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios."
 ],
 [
 "p",
-"Respuesta: no riquezas, sino cumplir la misión que Dios le dio y andar en su camino; la verdadera prosperidad es la obediencia a la palabra."
+"Sexta pregunta. ¿Qué dice Ryle sobre la diferencia entre orar y leer la Biblia? Pausa para responder. Respuesta: cuando oras, tú hablas a Dios y él te escucha; cuando lees, Dios te habla a ti, y tú no debes responderle, sino escuchar."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué pasó con el maná que algunos guardaron para el día siguiente, y qué nos enseña?"
+"Séptima pregunta. ¿Cuál fue el plan personal de Ryle durante casi cuarenta años? Pausa para responder. Respuesta: comenzar el Antiguo y el Nuevo Testamento al mismo tiempo, leer cada uno hasta el final, y luego empezar de nuevo."
 ],
 [
 "p",
-"Respuesta: crió gusanos y hedió; nos enseña que la palabra de ayer no alimenta el alma de hoy, y que hay que recogerla cada día."
-],
-[
-"p",
-"Quinta pregunta. ¿Qué cita usó el Señor Jesús para explicar el sentido del maná?"
-],
-[
-"p",
-"Respuesta: Deuteronomio ocho, tres: no solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios."
-],
-[
-"p",
-"Sexta pregunta. ¿Qué dice Ryle sobre la diferencia entre orar y leer la Biblia?"
-],
-[
-"p",
-"Respuesta: cuando oras, tú hablas a Dios y él te escucha; cuando lees, Dios te habla a ti, y tú no debes responderle, sino escuchar."
-],
-[
-"p",
-"Séptima pregunta. ¿Cuál fue el plan personal de Ryle durante casi cuarenta años?"
-],
-[
-"p",
-"Respuesta: comenzar el Antiguo y el Nuevo Testamento al mismo tiempo, leer cada uno hasta el final, y luego empezar de nuevo."
-],
-[
-"p",
-"Octava pregunta. ¿Cuáles son los cinco pasos del método práctico de lectura diaria?"
-],
-[
-"p",
-"Respuesta: orar antes de leer, leer con atención, marcar dos o tres versículos, hacer las tres preguntas de observación, interpretación y aplicación, y escribir una línea en un cuaderno."
+"Octava pregunta. ¿Cuáles son los cinco pasos del método práctico de lectura diaria? Pausa para responder. Respuesta: orar antes de leer, leer con atención, marcar dos o tres versículos, hacer las tres preguntas de observación, interpretación y aplicación, y escribir una línea en un cuaderno."
 ],
 [
 "p",
@@ -666,7 +662,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Él respondió y dijo: Escrito está: No sólo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios.» Así dice Mateo, capítulo cuatro, versículo cuatro."
+"«Él respondió y dijo: Escrito está: No sólo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios» Mateo 4:4."
 ],
 [
 "p",
@@ -698,11 +694,79 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él, para que guardes y hagas conforme a todo lo que en él está escrito; porque entonces harás prosperar tu camino, y todo te saldrá bien.» Así dice Josué, capítulo uno, versículo ocho."
+"«Nunca se apartará de tu boca este libro de la ley, sino que de día y de noche meditarás en él, para que guardes y hagas conforme a todo lo que en él está escrito; porque entonces harás prosperar tu camino, y todo te saldrá bien» Josué 1:8."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Hebreo mishneh, H4932."
+],
+[
+"p",
+"[2] Hebreo qará, H7121."
+],
+[
+"p",
+"[3] Hebreo hagá, H1897."
+],
+[
+"p",
+"[4] Hebreo jéfets, H2656."
+],
+[
+"p",
+"[5] Hebreo man, H4478."
+],
+[
+"p",
+"[6] Griego ártos, G740."
+],
+[
+"p",
+"[7] Hebreo qadám, H6923."
+],
+[
+"p",
+"[8] Hebreo akál, H398."
+],
+[
+"p",
+"[9] Griego proséjō, G4337."
+],
+[
+"p",
+"[10] Griego anágnōsis, G320."
+],
+[
+"p",
+"[11] Griego anaginṓskō, G314."
+],
+[
+"p",
+"[12] Hebreo shanán, H8150."
+],
+[
+"p",
+"[13] Griego enoikéō, G1774."
+],
+[
+"p",
+"[14] Griego plousíōs, G4146."
+],
+[
+"p",
+"[15] Griego hypomonḗ, G5281."
 ]
 ];
 export default bloques;
