@@ -159,7 +159,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-18",
     "titulo": "Yo soy el que soy: la doctrina de Dios",
     "versiculo": "Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.",
-    "intro": "Ayer terminamos de rodillas, a los pies del Maestro. Y es desde allí, de rodillas, desde donde hoy comenzamos la parte más alta de toda la teología: el estudio de Dios mismo. Los teólogos la llaman teología propia, porque teología significa literalmente estudio o palabra acerca de Dios, theós, ge dos mil trescientos dieciséis, y esta es la parte que trata de Dios en sí mismo, de su ser, sus nombres y sus perfecciones.",
+    "intro": "Ayer terminamos de rodillas, a los pies del Maestro. Y es desde allí, de rodillas, desde donde hoy comenzamos la parte más alta de toda la teología: el estudio de Dios mismo. Los teólogos la llaman teología propia, porque teología significa literalmente estudio o palabra acerca de Dios, theós[1], y esta es la parte que trata de Dios en sí mismo, de su ser, sus nombres y sus perfecciones.",
     "cita": "Jeremías 9:24"
   },
   {
