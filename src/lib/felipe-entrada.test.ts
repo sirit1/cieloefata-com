@@ -6,17 +6,14 @@ import { FELIPE_ENTRADA, FELIPE_HREF } from "./felipe-entrada.ts";
 const PROHIBIDO = /inteligencia artificial|\bIA\b|chatbot|algoritmo|robot|asistente virtual/i;
 
 describe("entrada a Felipe", () => {
-  it("abre la vista previa de Felipe que ya responde, con voz, companero y la llegada desde Cielo", () => {
-    assert.equal(
-      FELIPE_HREF,
-      "https://revelatio-git-cursor-felipe-vista-previa-e0f8-sirit1s-projects.vercel.app/companero?voz=1&companero=1&desde=cielo",
-    );
+  it("abre el Felipe publicado, con la voz y la llegada desde Cielo", () => {
+    assert.equal(FELIPE_HREF, "https://revelatio.app/companero?voz=1&desde=cielo");
     const url = new URL(FELIPE_HREF);
-    assert.equal(url.pathname, "/companero");
+    assert.equal(url.origin + url.pathname, "https://revelatio.app/companero");
     assert.equal(url.searchParams.get("voz"), "1");
-    assert.equal(url.searchParams.get("companero"), "1");
     assert.equal(url.searchParams.get("desde"), "cielo");
-    assert.deepEqual([...url.searchParams.keys()].sort(), ["companero", "desde", "voz"]);
+    assert.equal(url.searchParams.get("companero"), null);
+    assert.deepEqual([...url.searchParams.keys()].sort(), ["desde", "voz"]);
     assert.equal(url.hash, "");
   });
 
