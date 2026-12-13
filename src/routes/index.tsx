@@ -2,6 +2,7 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 import { BannerPodcast } from "@/components/banner-podcast";
 import { BannerRevelatio } from "@/components/banner-revelatio";
+import { FELIPE_ENTRADA, FELIPE_HREF } from "@/lib/felipe-entrada";
 import { RegaloVerdad } from "@/components/regalo-verdad";
 import { SinopsisTapa } from "@/components/sinopsis-tapa";
 import { Refs } from "@/components/cite";
@@ -190,6 +191,22 @@ function Home() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      {/* Después de las puertas: más arriba desplazaría el buscador y los botones de la primera pantalla en tableta. */}
+      <section className="border-b border-rule/30 px-4 py-12 md:py-16" aria-labelledby="felipe-titulo">
+        <div className="mx-auto max-w-6xl">
+          <p className="kicker">{FELIPE_ENTRADA.kicker}</p>
+          <h2 id="felipe-titulo" className="seccion-titulo mt-2">
+            {FELIPE_ENTRADA.titulo}
+          </h2>
+          <p className="mt-4 max-w-[36em] text-lg leading-relaxed">{FELIPE_ENTRADA.linea}</p>
+          <p className="mt-8">
+            <a href={FELIPE_HREF} rel="noopener noreferrer" data-sin-vuelta="" className="btn btn-ink">
+              {FELIPE_ENTRADA.accion} <BtnArrow />
+            </a>
+          </p>
         </div>
       </section>
 

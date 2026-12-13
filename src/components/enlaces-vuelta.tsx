@@ -7,6 +7,8 @@ function rutaActual(): string {
 }
 
 function aplicar(a: HTMLAnchorElement, ruta: string) {
+  // La puerta de Felipe conserva voz=1 y desde=cielo. Felipe ya ofrece volver a Cielo.
+  if (a.hasAttribute("data-sin-vuelta")) return;
   const crudo = a.getAttribute("href");
   if (!crudo || !crudo.includes("revelatio.app")) return;
   const next = conVueltaCielo(crudo, ruta);
@@ -22,8 +24,8 @@ function pintar(root: ParentNode, ruta: string) {
 
 /**
  * Un solo sitio: al pintar y al pulsar, cada enlace hacia revelatio.app
- * lleva ref=cieloefata y volver=<ruta actual>. La ruta se lee en el cliente,
- * así que sigue el recorrido dentro de Cielo Efata.
+ * lleva ref=cieloefata y volver=<ruta actual>, salvo data-sin-vuelta.
+ * La ruta se lee en el cliente, así que sigue el recorrido dentro de Cielo Efata.
  */
 export function EnlacesVuelta() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
