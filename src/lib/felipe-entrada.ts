@@ -1,5 +1,10 @@
-/** Puerta de Felipe en RevelatiO, marcada para que reconozca la llegada desde Cielo Efata. */
-export const FELIPE_HREF = "https://revelatio.app/companero?voz=1&desde=cielo";
+/**
+ * Vista previa de Felipe que ya abre.
+ * En esa vista previa, /companero?voz=1 sigue en 404: hace falta companero=1.
+ * desde=cielo marca la llegada desde Cielo Efata.
+ */
+export const FELIPE_HREF =
+  "https://revelatio-git-cursor-felipe-vista-previa-e0f8-sirit1s-projects.vercel.app/companero?voz=1&companero=1&desde=cielo";
 
 export const FELIPE_ENTRADA = {
   kicker: "Compañero",
