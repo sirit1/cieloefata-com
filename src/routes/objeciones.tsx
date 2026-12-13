@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Compartir } from "@/components/compartir";
 import { Volver } from "@/components/volver";
-import { slugPregunta } from "@/lib/preguntas";
+import { rutaPregunta, slugPregunta } from "@/lib/versiculos-contexto";
 import { OBJECIONES, OBJECIONES_INTRO } from "@/lib/objeciones";
 import { pageHead, tituloSeccion } from "@/lib/seo";
 import { indiceTratado } from "@/lib/tratados-indice";
@@ -28,6 +28,9 @@ function ObjecionesPage() {
       <ul className="mt-12 divide-y divide-rule border-y border-rule">
         {OBJECIONES.map((item) => {
           const tratado = indiceTratado(item.tratadoSlug);
+          const slug = slugPregunta(item);
+          const ruta = rutaPregunta(slug);
+          const larga = ruta.startsWith("/versiculos/");
           return (
             <li key={item.tratadoSlug} id={item.tratadoSlug} className="scroll-mt-24 py-6">
               <p className="font-sans text-sm tracking-wide text-gold">{item.verse}</p>
@@ -43,14 +46,16 @@ function ObjecionesPage() {
                 </Link>
               ) : null}
               <div className="mt-4 flex flex-wrap items-center gap-2">
-                <Link
-                  to="/preguntas/$slug"
-                  params={{ slug: slugPregunta(item) }}
-                  className="chip"
-                >
-                  El versículo y la respuesta breve
-                </Link>
-                <Compartir titulo={`¿Qué significa ${item.verse}?`} ruta={`/preguntas/${slugPregunta(item)}`} />
+                {larga ? (
+                  <Link to="/versiculos/$slug" params={{ slug }} className="chip">
+                    Explicación y reflexión
+                  </Link>
+                ) : (
+                  <Link to="/preguntas/$slug" params={{ slug }} className="chip">
+                    El versículo y la respuesta breve
+                  </Link>
+                )}
+                <Compartir titulo={`¿Qué significa ${item.verse}?`} ruta={ruta} />
               </div>
             </li>
           );

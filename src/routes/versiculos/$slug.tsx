@@ -70,6 +70,16 @@ function VersiculoContextoPage() {
       <h2 className="mt-12 font-serif text-3xl">Respuesta breve</h2>
       <p className="mt-4 text-lg leading-relaxed">{v.respuesta}</p>
 
+      <h2 className="mt-12 font-serif text-3xl">Explicación</h2>
+      {v.explicacion.map((p) => (
+        <p key={p.slice(0, 48)} className="mt-4 text-lg leading-relaxed">{p}</p>
+      ))}
+
+      <h2 className="mt-12 font-serif text-3xl">Reflexión</h2>
+      {v.reflexion.map((p) => (
+        <p key={p.slice(0, 48)} className="mt-4 text-lg leading-relaxed">{p}</p>
+      ))}
+
       <section className="mt-12 border-2 border-navy bg-parchment/60 p-5 sm:p-6" aria-label="Estudio con el método V.E.R.D.A.D.">
         <p className="kicker">El método de la casa</p>
         <h2 className="mt-1 font-serif text-3xl">{v.ref}, estudiado con V.E.R.D.A.D.</h2>
@@ -162,7 +172,11 @@ function VersiculoContextoPage() {
           ))}
         </ul>
         <aside className="mt-8 border-l-4 border-gold bg-parchment/60 p-5" aria-label="Norma normans non normata">
-          <p className="font-serif text-2xl italic">Norma normans non normata</p>
+          <p className="font-serif text-2xl italic">
+            <Link to="/obras/$slug" params={{ slug: "norma-normans-non-normata" }} className="hover:text-gold">
+              Norma normans non normata
+            </Link>
+          </p>
           <p className="mt-2 leading-relaxed">
             «La norma que norma y no es normada.» La Escritura mide nuestra situación, y no al revés: no se lee para
             adaptarla a tu situación, sino para que tu situación se ponga delante del texto.

@@ -9,9 +9,38 @@ export const SITE_TITLE = "Cielo Efata — La Biblia, para ser estudiada";
 const AUTHOR_URL = `${SITE_ORIGIN}/nosotros`;
 
 export function canonicalUrl(path = "/"): string {
-  const clean = path.startsWith("/") ? path : `/${path}`;
+  const sinBusqueda = (path.split(/[?#]/)[0] || "/").trim();
+  const clean = sinBusqueda.startsWith("/") ? sinBusqueda : `/${sinBusqueda}`;
   if (clean === "/") return `${SITE_ORIGIN}/`;
   return `${SITE_ORIGIN}${clean.replace(/\/+$/, "")}`;
+}
+
+/**
+ * RevelatiO enlaza aulas con `?cita=`. Google llegó a elegir esa URL como
+ * canónica e ignoró el `rel=canonical`. El 301 deja el aviso en el fragmento,
+ * que el buscador no indexa.
+ */
+export function destinoSinCita(pathname: string, search: string): string | null {
+  const params = new URLSearchParams(search.startsWith("?") ? search.slice(1) : search);
+  if (!params.has("cita")) return null;
+  const cita = (params.get("cita") ?? "").replace(/\s+/g, " ").trim().slice(0, 120);
+  params.delete("cita");
+  const q = params.toString();
+  const path = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  const hash = cita ? `#desde=${encodeURIComponent(cita)}` : "";
+  return `${path}${q ? `?${q}` : ""}${hash}`;
+}
+
+/** Lee el aviso que el 301 guardó en `#desde=`. No interpreta otra cosa. */
+export function llegadaDeHash(hash: string): string | null {
+  const marca = "#desde=";
+  if (!hash.startsWith(marca)) return null;
+  try {
+    const texto = decodeURIComponent(hash.slice(marca.length)).replace(/\s+/g, " ").trim();
+    return texto ? texto.slice(0, 120) : null;
+  } catch {
+    return null;
+  }
 }
 
 export function tituloSeccion(nombre: string) {
@@ -32,7 +61,7 @@ export function tituloEstudio(study: { title: string; ref: string }) {
  * (conclusión, entorno o decisión). No es el versículo pegado.
  */
 const PROMESA_ESTUDIO: Record<string, string> = {
-  "2-pedro-1": "siete eslabones, y la fe que no añade se vuelve estéril, para el creyente",
+  "2-pedro-1": "añadid a vuestra fe virtud, y la fe que no añade se vuelve estéril",
   "filipenses-2": "el himno humilla al yo antes de exaltarlo, para la iglesia de Filipos",
   "santiago-1": "oír y no hacer es engaño de sí, no un retraso, para quien solo escucha",
   "marcos-7": "Jesús abre el oído; el sordo no es el agente, para quien recita Éfata",

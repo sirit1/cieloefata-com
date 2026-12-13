@@ -24,7 +24,10 @@ import {
   SITE_TITLE,
   amazonDeObra,
   camposLibro,
+  canonicalUrl,
   descripcionEstudio,
+  destinoSinCita,
+  llegadaDeHash,
   metaDescription,
   pageHead,
   tituloEstudio,
@@ -452,7 +455,7 @@ test("la ficha del estudio promete el pasaje y no pega el versículo", () => {
   const prioridad = new Map<string, string>([
     [
       "2-pedro-1",
-      "Estudio de 2 Pedro 1:1–11: siete eslabones, y la fe que no añade se vuelve estéril, para el creyente. Método V.E.R.D.A.D. Enlace al capítulo en RevelatiO.",
+      "Estudio de 2 Pedro 1:1–11: añadid a vuestra fe virtud, y la fe que no añade se vuelve estéril. Método V.E.R.D.A.D. Enlace al capítulo en RevelatiO.",
     ],
     [
       "2-corintios-12",
@@ -538,4 +541,21 @@ test("los listados llevan CollectionPage, ItemList y BreadcrumbList en www", () 
   assert.equal(migaEstudios.itemListElement[1]?.item, `${SITE_ORIGIN}/estudios`);
   assert.equal(obras.itemListElement[1]?.item, `${SITE_ORIGIN}/obras`);
   assert.equal(migaPasajes.itemListElement[1]?.item, `${SITE_ORIGIN}/pasajes`);
+});
+
+test("?cita= no es otra página: la canónica la ignora y el 301 la deja en el fragmento", () => {
+  const sucia = "/estudios/1-corintios-12-14?cita=1%20Corintios%2012";
+  assert.equal(canonicalUrl(sucia), `${SITE_ORIGIN}/estudios/1-corintios-12-14`);
+  assert.equal(
+    destinoSinCita("/estudios/1-corintios-12-14", "?cita=1%20Corintios%2012&otro=1"),
+    "/estudios/1-corintios-12-14?otro=1#desde=1%20Corintios%2012",
+  );
+  assert.equal(destinoSinCita("/estudios/2-pedro-1", ""), null);
+  assert.equal(llegadaDeHash("#desde=1%20Corintios%2012"), "1 Corintios 12");
+  assert.equal(llegadaDeHash("#otro"), null);
+  const norma = fichas.find((o) => o.slug === "norma-normans-non-normata");
+  assert.match(norma?.seoDescription ?? "", /norma que norma y no es normada/);
+  assert.match(norma?.seoTitle ?? "", /^Norma normans non normata:/);
+  assert.ok(norma?.puentes?.some((p) => p.href === "/versiculos/jeremias-29-11"));
+  assert.ok(norma?.puentes?.some((p) => p.href === "/versiculos/filipenses-4-13"));
 });

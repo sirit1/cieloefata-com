@@ -3,21 +3,13 @@
  * responde (src/lib/objeciones.ts): el versículo en Reina-Valera 1960, la respuesta breve de la casa
  * y el tratado que lo devuelve a su capítulo. No se inventa contenido nuevo.
  */
-import { OBJECIONES, type Objecion } from "@/lib/objeciones";
+import { OBJECIONES } from "@/lib/objeciones";
+import { slugPregunta } from "@/lib/versiculos-contexto";
 import versos from "@/lib/generado/versos-preguntas.json";
 
-export type VersoRvr = { v: number; t: string };
+export { slugPregunta };
 
-export function slugPregunta(o: Pick<Objecion, "verse">): string {
-  return o.verse
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .replace(/[–—]/g, "-")
-    .replace(/:/g, "-")
-    .replace(/\s+/g, "-")
-    .replace(/[^a-z0-9-]/g, "");
-}
+export type VersoRvr = { v: number; t: string };
 
 export function preguntaDe(slug: string) {
   return OBJECIONES.find((o) => slugPregunta(o) === slug);
