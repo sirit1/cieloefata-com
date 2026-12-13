@@ -25,6 +25,7 @@ const KIND: Record<Hallazgo["kind"], string> = {
   estudio: "Estudio",
   tratado: "Tratado",
   objecion: "Objeción",
+  versiculo: "Versículo",
 };
 
 function BuscarPage() {
@@ -78,6 +79,10 @@ function BuscarPage() {
             <h2 className="mt-1 font-serif text-2xl">
               {item.kind === "objecion" ? (
                 <Link to="/objeciones" hash={item.slug} className="hover:text-gold">
+                  {item.title}
+                </Link>
+              ) : item.kind === "versiculo" ? (
+                <Link to="/versiculos/$slug" params={{ slug: item.slug }} className="hover:text-gold">
                   {item.title}
                 </Link>
               ) : item.kind === "estudio" ? (

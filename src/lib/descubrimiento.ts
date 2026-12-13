@@ -1,4 +1,5 @@
 import { OBJECIONES } from "@/lib/objeciones";
+import { VERSICULOS_CONTEXTO } from "@/lib/versiculos-contexto";
 import { mismoLibro, pliegue, revelatioDeLibro } from "@/lib/libro";
 import { ESTUDIOS_INDICE } from "@/lib/estudios-indice";
 import { TRATADOS_INDICE } from "@/lib/tratados-indice";
@@ -14,7 +15,7 @@ export function tratadosDeLibro(libro: string) {
 }
 
 export type Hallazgo = {
-  kind: "estudio" | "tratado" | "objecion";
+  kind: "estudio" | "tratado" | "objecion" | "versiculo";
   slug: string;
   title: string;
   ref: string;
@@ -39,6 +40,14 @@ export function indiceBusqueda(): Hallazgo[] {
     blurb: t.blurb,
     href: `/tratados/${t.slug}`,
   }));
+  const versos: Hallazgo[] = VERSICULOS_CONTEXTO.map((v) => ({
+    kind: "versiculo",
+    slug: v.slug,
+    title: v.titulo,
+    ref: v.ref,
+    blurb: v.description,
+    href: `/versiculos/${v.slug}`,
+  }));
   const obj: Hallazgo[] = OBJECIONES.map((o) => ({
     kind: "objecion",
     slug: o.tratadoSlug,
@@ -47,7 +56,7 @@ export function indiceBusqueda(): Hallazgo[] {
     blurb: o.lead,
     href: `/objeciones#${o.tratadoSlug}`,
   }));
-  return [...estudios, ...ensay, ...obj];
+  return [...versos, ...estudios, ...ensay, ...obj];
 }
 
 export function buscarCasa(query: string, limite = 24): Hallazgo[] {

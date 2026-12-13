@@ -166,6 +166,10 @@ export type Obra = {
   sinAmazon?: boolean;
   /** «Cielo Efata nº N» en la ficha de Amazon. No se inventa si Amazon no lo pone. */
   numeroSerieAmazon?: number;
+  /** Qué significa el título, con palabras que la casa ya usa. No resume capítulos no publicados aquí. */
+  significado?: string;
+  /** Enlaces internos que salen de esa explicación. */
+  puentes?: readonly { href: string; label: string }[];
 };
 
 /** Enlace de la ficha del libro a su libro en RevelatiO, con utm_campaign = slug. */
@@ -404,8 +408,9 @@ export const obras: Obra[] = [
 
 /**
  * Ebooks ya publicados en Amazon que no entran en el orden de lectura I–IX.
- * Título, subtítulo y descripción salen de la ficha de Amazon (10 nov 2026),
- * recortados al largo de las descripciones del sitio, sin reescribirlos.
+ * El subtítulo y el `line` salen de la ficha de Amazon (10 nov 2026).
+ * En Norma normans, el title y la description dicen qué significa la frase:
+ * quien la busca no hace clic en una ficha que solo nombra el método.
  */
 export const fichas: Obra[] = [
   {
@@ -414,11 +419,17 @@ export const fichas: Obra[] = [
     slug: "norma-normans-non-normata",
     title: "Norma normans non normata",
     subtitulo: "El método V.E.R.D.A.D. para leer la Escritura",
-    seoTitle:
-      "Norma normans non normata: El método V.E.R.D.A.D. para leer la Escritura | Alejandro Sirit",
+    seoTitle: "Norma normans non normata: la Escritura norma | Alejandro Sirit",
     seoDescription:
-      "Cuando un texto puede significar cualquier cosa, deja de significar algo. Norma normans non normata presenta V.E.R.D.A.D.",
+      "«La norma que norma y no es normada»: la Escritura mide y no es medida. El libro de Alejandro Sirit presenta el método V.E.R.D.A.D.",
     line: "Cuando un texto puede significar cualquier cosa, deja de significar algo. Norma normans non normata presenta V.E.R.D.A.D.",
+    significado:
+      "La norma que norma y no es normada. La Escritura mide nuestra situación, y no al revés: no se lee para adaptarla al caso, sino para que el caso se ponga delante del texto. Este libro presenta el método V.E.R.D.A.D. para leer así. El método es el cauce, no el milagro.",
+    puentes: [
+      { href: "/verdad", label: "Qué es el método V.E.R.D.A.D." },
+      { href: "/versiculos/jeremias-29-11", label: "Jeremías 29:11, leído en su carta" },
+      { href: "/versiculos/filipenses-4-13", label: "Filipenses 4:13, leído en la cárcel" },
+    ],
     thesis: "",
     sample: "",
     ref: "",
