@@ -1,24 +1,32 @@
-/** Generado desde el txt del Día 23 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 23. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
 ],
 [
 "p",
-"En los dos últimos días hemos estudiado lo que Dios ha hecho por nosotros. El Hijo, como Cordero de Dios, consumó la obra en la cruz; el Espíritu de verdad la aplica en el corazón, convenciendo de pecado, regenerando, sellando y dando testimonio. Pero toda esa enseñanza supone una pregunta que todavía no hemos respondido con detalle: ¿quién es ese hombre por el cual el Cordero murió? ¿Qué es eso que el Cordero quita? ¿Y por qué el Espíritu tiene que convencer de pecado a un mundo que, en general, no se siente tan culpable?"
+"En los dos últimos días hemos estudiado lo que Dios ha hecho por nosotros. El Hijo, como Cordero de Dios, consumó la obra en la cruz; el Espíritu de verdad la aplica en el corazón, convenciendo de pecado, regenerando, sellando y dando testimonio. Pero toda esa enseñanza supone una pregunta que todavía no hemos respondido con detalle: ¿quién es ese hombre por el cual el Cordero murió? ¿Qué es eso que el Cordero quita? ¿Y por qué el Espíritu tiene que convencer de pecado a un mundo que, en general, no se siente tan culpable? Nadie busca un Salvador mientras cree que no necesita salvación. Por eso la doctrina de hoy no es un paréntesis sombrío, sino la puerta por la que se entra al evangelio."
 ],
 [
 "p",
-"Hoy estudiamos lo que los manuales llaman antropología bíblica y hamartiología: la doctrina del hombre y la doctrina del pecado. No te asusten las palabras; la segunda viene de hamartía, la palabra griega para pecado, que aprenderemos hoy. Y el título de la lección resume las dos doctrinas en dos palabras de Génesis dos: polvo y aliento. El hombre es polvo de la tierra, y es aliento de Dios. Es barro, y es imagen. Si olvidas que es polvo, lo idolatras; si olvidas que es aliento de Dios, lo desprecias. Y el pecado es, precisamente, el polvo que quiso ser Dios."
+"Hoy estudiamos lo que se llama antropología bíblica y hamartiología: la doctrina del hombre y la doctrina del pecado. No te asusten las palabras: la segunda viene de hamartía, pecado. Y el título de la lección resume las dos doctrinas en dos palabras de Génesis dos: polvo y aliento. El hombre es polvo de la tierra, y es aliento de Dios. Es barro, y es imagen. Si olvidas que es polvo, lo idolatras; si olvidas que es aliento de Dios, lo desprecias. Y el pecado es, precisamente, el polvo que quiso ser Dios."
 ],
 [
 "p",
-"Como siempre, no repetiremos lo que ya aprendimos. En el día nueve, en el panorama de Génesis, estudiamos las palabras imagen y semejanza, el juego de palabras entre adám y adamáh, y el relato de la caída con la primera promesa del evangelio. Hoy no volveremos a contar esa historia. La daremos por sabida, y caminaremos en otra dirección: entraremos en la casa de un alfarero, escucharemos la pregunta del Salmo ocho, aprenderemos el vocabulario hebreo y griego del pecado, y bajaremos con Pablo y con Jeremías hasta el fondo del corazón humano. Y al final, como en toda lección de esta escuela, no nos quedaremos en el diagnóstico, porque el Dios que conoce nuestra condición se acuerda de que somos polvo."
+"En el día nueve, en el panorama de Génesis, estudiamos las palabras imagen y semejanza, el juego de palabras entre adám y adamáh, y el relato de la caída con la primera promesa del evangelio. Hoy daremos esa historia por sabida y caminaremos en otra dirección: entraremos en la casa de un alfarero, escucharemos la pregunta del Salmo ocho, aprenderemos el vocabulario hebreo y griego del pecado, seguiremos el hilo de Pablo desde Adán hasta Cristo, y bajaremos con Jeremías hasta el fondo del corazón humano. Y al final no nos quedaremos en el diagnóstico, porque Dios se acuerda de que somos polvo."
 ],
 [
 "p",
-"La lección tiene diez partes. Primero, bajaremos con Jeremías a la casa del alfarero. Segundo, preguntaremos con David: ¿qué es el hombre? Tercero, veremos de qué está hecho el hombre: polvo, aliento y alma viviente. Cuarto, recordaremos lo que significa la imagen de Dios y lo que queda de ella después de la caída. Quinto, oiremos a Salomón decir: Dios hizo al hombre recto, pero ellos buscaron muchas perversiones. Sexto, aprenderemos las tres palabras hebreas del pecado y la palabra griega que significa errar el blanco. Séptimo, veremos que el pecado es universal y que entró por un hombre. Octavo, bajaremos al corazón. Noveno, veremos la paga del pecado. Y décimo, volveremos a la casa del alfarero para ver lo que Dios hace con el barro echado a perder."
+"Cuando el diagnóstico del pecado se vuelve superficial, el remedio también se vuelve superficial: se ofrece una mejora o un consejo, cuando el pecador necesita perdón, una justicia que no tiene y un corazón nuevo. Y cuando el diagnóstico olvida que el hombre fue creado a imagen de Dios, se cae en el desprecio del ser humano que Dios mismo formó. La Escritura sostiene a la vez la grandeza del origen y la hondura de la caída."
+],
+[
+"p",
+"La lección tiene diez partes: la casa del alfarero; la pregunta del Salmo ocho; el polvo, el aliento y el alma viviente; la imagen herida; el hombre hecho recto que buscó perversiones; las palabras del pecado; el pecado que entró por un hombre; el corazón; la paga del pecado; y la compasión del alfarero que se acuerda de que somos polvo. Antes del repaso añadiremos las distinciones doctorales: cómo se imputa la culpa de Adán, cómo se hereda la corrupción, y qué puede y qué no puede hacer la gracia con un corazón muerto."
 ],
 [
 "h",
@@ -26,47 +34,55 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Estamos en Jerusalén, unos seiscientos años antes de Cristo. El reino de Judá se acerca a su fin. Durante décadas, el profeta Jeremías ha llamado al pueblo al arrepentimiento, y el pueblo no ha querido oír. Un día, la palabra de Jehová le da una orden extraña. Escucha."
+"Estamos en Jerusalén, unos seiscientos años antes de Cristo, cuando el reino de Judá se acerca a su fin. Un día, la palabra de Jehová da a Jeremías una orden extraña. Escucha."
 ],
 [
 "q",
-"«Palabra de Jehová que vino a Jeremías, diciendo: Levántate y vete a casa del alfarero, y allí te haré oír mis palabras. Y descendí a casa del alfarero, y he aquí que él trabajaba sobre la rueda. Y la vasija de barro que él hacía se echó a perder en su mano; y volvió y la hizo otra vasija, según le pareció mejor hacerla. Entonces vino a mí palabra de Jehová, diciendo: ¿No podré yo hacer de vosotros como este alfarero, oh casa de Israel? dice Jehová. He aquí que como el barro en la mano del alfarero, así sois vosotros en mi mano, oh casa de Israel.» Así dice Jeremías, capítulo dieciocho, versículos uno al seis."
+"«Levántate y vete a casa del alfarero, y allí te haré oír mis palabras. Y descendí a casa del alfarero, y he aquí que él trabajaba sobre la rueda. Y la vasija de barro que él hacía se echó a perder en su mano; y volvió y la hizo otra vasija, según le pareció mejor hacerla. Entonces vino a mí palabra de Jehová, diciendo: ¿No podré yo hacer de vosotros como este alfarero, oh casa de Israel? dice Jehová. He aquí que como el barro en la mano del alfarero, así sois vosotros en mi mano, oh casa de Israel.» Jeremías 18:2-6."
 ],
 [
 "p",
-"Levántate y vete a casa del alfarero, y allí te haré oír mis palabras. Dios no le da primero un discurso; le da una escena. Jeremías desciende a uno de los talleres de la ciudad, probablemente en la parte baja, cerca del valle, donde había agua y arcilla. Y ve al alfarero trabajando sobre la rueda. Imagina el cuadro: el hombre sentado, los pies moviendo la rueda de abajo, las manos mojadas dando forma al barro que gira. Y de pronto, la vasija que estaba haciendo se echa a perder en su mano. Quizá había una piedra en la arcilla, quizá la pared se hundió. El alfarero no la tira. Vuelve a aplastarla, y la hace otra vasija, según le pareció mejor hacerla."
+"Dios no le da primero un discurso; le da una escena. Jeremías desciende a uno de los talleres de la ciudad y ve al alfarero trabajando sobre la rueda. Imagina al hombre sentado, moviendo la rueda con los pies y dando forma al barro con las manos mojadas. Y de pronto, la vasija se echa a perder en su mano. El alfarero no la tira. Vuelve a trabajarla, y la hace otra vasija, según le pareció mejor hacerla."
 ],
 [
 "p",
-"Y entonces viene la palabra: he aquí que como el barro en la mano del alfarero, así sois vosotros en mi mano, oh casa de Israel. En esta escena está todo el tema de hoy. Hay un alfarero, que es Dios. Hay un barro, que es el hombre. Hay una vasija echada a perder, que es el hombre en pecado. Y hay una mano que no abandona el barro, sino que vuelve a hacerlo. Creación, caída y redención en un taller de Jerusalén."
+"Y entonces viene la palabra: ¿No podré yo hacer de vosotros como este alfarero, oh casa de Israel? dice Jehová. He aquí que como el barro en la mano del alfarero, así sois vosotros en mi mano, oh casa de Israel. Jeremías 18:6. En esta escena está todo el tema de hoy: un alfarero, que es Dios; un barro, que es el hombre; una vasija echada a perder, que es el hombre en pecado; y una mano que no abandona el barro, sino que vuelve a hacerlo. Creación, caída y redención en un taller de Jerusalén."
 ],
 [
 "p",
-"Y fíjate en un detalle de la lengua hebrea que une esta escena con la primera página de la Biblia. La palabra alfarero, en Jeremías dieciocho, es yotsér, el participio del verbo yatsár, hache tres mil trescientos treinta y cinco, que Strong explica como moldear dando forma, especialmente como un alfarero. Es exactamente el verbo de Génesis dos, siete: entonces Jehová Dios formó al hombre del polvo de la tierra. Cuando Moisés escribió formó, usó el verbo del alfarero. El primer hombre salió de las manos de Dios como una vasija sale de las manos del que trabaja el barro. Isaías lo dice en una oración: ahora pues, Jehová, tú eres nuestro padre; nosotros barro, y tú el que nos formaste; así que obra de tus manos somos todos nosotros."
+"En los versículos siguientes, Dios anuncia que puede arrancar y destruir a una nación que hace lo malo, y que si esa nación se convierte, él se arrepentirá del mal que había pensado hacerle. La soberanía del alfarero no es capricho, sino el derecho del Creador, ejercido con justicia y con paciencia hacia el que se vuelve. Por eso la imagen del barro no invita al fatalismo, sino al arrepentimiento."
 ],
 [
 "p",
+"Un detalle del hebreo une esta escena con la primera página de la Biblia. Alfarero, en Jeremías dieciocho, es yotsér, participio del verbo yatsár[1], moldear dando forma. Es exactamente el verbo de Génesis dos, siete: entonces Jehová Dios formó al hombre del polvo de la tierra. El primer hombre salió de las manos de Dios como una vasija sale de las manos del que trabaja el barro. Isaías lo dice en una oración: Ahora pues, Jehová, tú eres nuestro padre; nosotros barro, y tú el que nos formaste; así que obra de tus manos somos todos nosotros. Isaías 64:8. Y de la misma raíz viene otra palabra que encontraremos al final del día: yétser[18], que el texto hebreo usa en el Salmo ciento tres para decir que Dios conoce nuestra condición, nuestra hechura. El alfarero conoce el barro porque él mismo lo formó."
+],
+[
+"h",
 "Segunda parte. ¿Qué es el hombre?"
 ],
 [
 "p",
-"Ahora salgamos del taller y subamos, de noche, a un campo abierto de Judá. Un pastor que llegó a ser rey levanta los ojos al cielo estrellado, sin luces de ciudad que lo opaquen, y siente su pequeñez. Escucha."
+"Salgamos ahora del taller. De noche, en un campo abierto de Judá, un pastor que llegó a ser rey levanta los ojos al cielo estrellado y siente su pequeñez."
 ],
 [
 "q",
-"«Cuando veo tus cielos, obra de tus dedos, La luna y las estrellas que tú formaste, Digo: ¿Qué es el hombre, para que tengas de él memoria, Y el hijo del hombre, para que lo visites? Le has hecho poco menor que los ángeles, Y lo coronaste de gloria y de honra. Le hiciste señorear sobre las obras de tus manos; Todo lo pusiste debajo de sus pies:» Así dice Salmos, capítulo ocho, versículos tres al seis."
+"«Cuando veo tus cielos, obra de tus dedos, La luna y las estrellas que tú formaste, Digo: ¿Qué es el hombre, para que tengas de él memoria, Y el hijo del hombre, para que lo visites? Le has hecho poco menor que los ángeles, Y lo coronaste de gloria y de honra. Le hiciste señorear sobre las obras de tus manos; Todo lo pusiste debajo de sus pies:» Salmos 8:3-6."
 ],
 [
 "p",
-"Cuando veo tus cielos, obra de tus dedos, la luna y las estrellas que tú formaste. Fíjate en la expresión obra de tus dedos. Para el salmista, el universo inmenso es una obra fina, como un bordado. Y frente a esa inmensidad, la pregunta brota sola: ¿qué es el hombre, para que tengas de él memoria, y el hijo del hombre, para que lo visites? Si las estrellas son obra de los dedos de Dios, el hombre es apenas una mota de polvo. Y sin embargo, Dios se acuerda de él y lo visita."
+"Para el salmista, el universo inmenso es obra de los dedos de Dios, una obra fina. Y frente a esa inmensidad, la pregunta brota sola. Frente a las estrellas, el hombre es apenas una mota de polvo; y sin embargo, Dios se acuerda de él y lo visita."
 ],
 [
 "p",
-"Y luego viene la segunda sorpresa: le has hecho poco menor que los ángeles, y lo coronaste de gloria y de honra. Le hiciste señorear sobre las obras de tus manos; todo lo pusiste debajo de sus pies. El mismo hombre que parece insignificante bajo las estrellas está coronado como un rey sobre la creación. El Salmo ocho sostiene las dos verdades a la vez, sin dejar caer ninguna: el hombre es pequeño, y el hombre es grande. Es pequeño porque es criatura; es grande porque Dios lo hizo para gobernar en su nombre. Toda antropología que pierde una de las dos mitades se equivoca. El orgullo moderno olvida la primera, y pone al hombre en el lugar de Dios. La desesperación moderna olvida la segunda, y trata al hombre como un animal más, o como una máquina."
+"Pero el salmo no se queda en la pequeñez: lo coronaste de gloria y de honra, y le hiciste señorear. David está leyendo Génesis uno: el hombre hecho a imagen de Dios para señorear. El mismo ser que parece nada frente a la luna es el virrey de Dios en la tierra. Toda antropología que pierde una de estas dos mitades se equivoca. Si olvida la pequeñez, pone al hombre en el lugar de Dios, y ese fue el primer pecado. Si olvida la corona, trata al hombre como un animal más desarrollado o como una máquina que produce y consume, y ese desprecio también es pecado, porque desprecia la obra del alfarero."
 ],
 [
 "p",
-"Pero hay más. La carta a los Hebreos cita este salmo en el capítulo dos, y hace una observación que debemos aprender a hacer cuando leemos el Antiguo Testamento. Dice: todo lo sujetaste bajo sus pies; pero todavía no vemos que todas las cosas le sean sujetas. Es decir, el Salmo ocho describe lo que el hombre debía ser, y la realidad no se le parece. El hombre que debía gobernar la creación es gobernado por sus pasiones, por el miedo y por la muerte. ¿Entonces el salmo era falso? No. Hebreos continúa: pero vemos a aquel que fue hecho un poco menor que los ángeles, a Jesús, coronado de gloria y de honra, a causa del padecimiento de la muerte. El Salmo ocho se cumple en Cristo, el verdadero hombre, y en los que están unidos a él. Así, la pregunta ¿qué es el hombre? tiene una respuesta final: el hombre es lo que vemos en Jesús."
+"Job repite la pregunta en medio del dolor: ¿Qué es el hombre, para que lo engrandezcas, Y para que pongas sobre él tu corazón, Job 7:17. Las dos preguntas nacen del mismo misterio: un Dios infinito que se ocupa del polvo."
+],
+[
+"p",
+"La carta a los Hebreos cita este salmo en el capítulo dos y observa: Todo lo sujetaste bajo sus pies. Porque en cuanto le sujetó todas las cosas, nada dejó que no sea sujeto a él; pero todavía no vemos que todas las cosas le sean sujetas. Hebreos 2:8. El Salmo ocho describe lo que el hombre debía ser, y la realidad no se le parece. El hombre que debía gobernar la creación es gobernado por sus pasiones, por el miedo y por la muerte. ¿Entonces el salmo era falso? No. Hebreos continúa: Pero vemos a aquel que fue hecho un poco menor que los ángeles, a Jesús, coronado de gloria y de honra, a causa del padecimiento de la muerte, para que por la gracia de Dios gustase la muerte por todos. Hebreos 2:9. El Salmo ocho se cumple en Cristo, el verdadero hombre, y en los que están unidos a él. La pregunta ¿qué es el hombre? tiene una respuesta final: el hombre es lo que vemos en Jesús. Y fíjate en cómo Hebreos une la corona con la cruz: Jesús es coronado de gloria a causa del padecimiento de la muerte. La dignidad del hombre no se recupera por el esfuerzo del polvo, sino por la humillación del Hijo."
 ],
 [
 "h",
@@ -74,35 +90,39 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Volvamos a Génesis dos, siete, para mirarlo con más cuidado. Escucha otra vez."
+"Volvamos a Génesis dos, siete, para mirarlo con más cuidado."
 ],
 [
 "q",
-"«Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente.» Así dice Génesis, capítulo dos, versículo siete."
+"«Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente.» Génesis 2:7."
 ],
 [
 "p",
-"El versículo tiene tres pasos. Primero, Jehová Dios formó al hombre del polvo de la tierra. La palabra polvo es afár, hache seis mil ochenta y tres, que Strong explica como polvo, en cuanto pulverizado o gris, y de allí también barro, tierra, lodo. No se dice que Dios lo hizo de oro, ni de luz, sino de polvo. La materia prima del hombre es la más humilde de la creación. Esto nos enseña humildad: no tenemos nada de qué gloriarnos en nuestro origen material. Y nos enseña también que el cuerpo no es despreciable: Dios mismo lo formó con sus manos, como un alfarero. La Biblia no conoce el desprecio del cuerpo que enseñaban algunos filósofos griegos, para quienes el cuerpo era la cárcel del alma. El cuerpo es obra de Dios, y un día resucitará, como estudiamos en el día diez."
+"El versículo tiene tres pasos. Primero, Jehová Dios formó al hombre del polvo de la tierra. La palabra polvo es afár[2], polvo, y de allí también tierra o lodo. No se dice que Dios lo hizo de oro ni de luz, sino de polvo, la materia más humilde. Esto nos enseña humildad, y nos enseña también que el cuerpo no es despreciable: Dios mismo lo formó con sus manos, como un alfarero. La Biblia no desprecia el cuerpo: es obra de Dios, y un día resucitará, como estudiamos en el día diez. Pablo dice que el cuerpo es para el Señor, y el Señor para el cuerpo."
 ],
 [
 "p",
-"Segundo, sopló en su nariz aliento de vida. La palabra aliento es neshamáh, hache cinco mil trescientos noventa y siete, que Strong explica como un soplo, el aliento vital, y también inspiración divina e intelecto. Fíjate en la imagen: Dios se inclina sobre la figura de barro y le sopla en la nariz. Ningún animal recibe en Génesis una descripción así. Los animales son creados por la palabra: produzca la tierra. El hombre recibe el soplo de Dios en persona. Elihú lo diría en Job: el espíritu de Dios me hizo, y el soplo del Omnipotente me dio vida. Y ayer aprendimos la palabra rúaj, viento, aliento, espíritu. Las dos palabras, neshamáh y rúaj, aparecen juntas en varios pasajes. El hombre vive porque Dios ha soplado en él."
+"Segundo, sopló en su nariz aliento de vida. La palabra aliento es neshamáh[3], el soplo vital. Dios se inclina sobre la figura de barro y le sopla en la nariz. Ningún animal recibe en Génesis una descripción así: los animales son creados por la palabra, produzca la tierra; el hombre recibe el soplo de Dios. Isaías pone juntas las dos palabras, neshamáh y rúaj, cuando dice que Dios da aliento al pueblo que mora sobre la tierra, y espíritu a los que por ella andan. El hombre vive porque Dios ha soplado en él."
 ],
 [
 "p",
-"Tercero, y fue el hombre un ser viviente. La expresión hebrea es néfesh jayyáh, alma viviente, como traducía la Reina Valera antigua. Néfesh, hache cinco mil trescientos quince, es una palabra que Strong explica como una criatura que respira, la vitalidad, y que se usa de manera muy amplia. A veces significa la vida, a veces la persona entera, a veces el alma, a veces el deseo. Aquí, el hombre no recibe una néfesh como quien recibe un objeto; llega a ser una néfesh, un ser viviente completo. Y conviene notar, con honestidad, que la misma expresión, néfesh jayyáh, se usa en Génesis uno para los animales, que nuestra Biblia llama seres vivientes. Lo que distingue al hombre no es ser néfesh, sino el modo de su creación: el soplo directo de Dios y la imagen de Dios. La Escritura no piensa en el hombre como un alma metida en un cuerpo, ni como un cuerpo que produce un alma, sino como una unidad viva de polvo y aliento."
+"Tercero, y fue el hombre un ser viviente. La expresión hebrea es néfesh jayyáh, alma viviente. Néfesh[4], según Strong, es una criatura que respira, la vitalidad, y se usa de manera muy amplia. Aquí, el hombre no recibe una néfesh como quien recibe un objeto; llega a ser una néfesh, un ser viviente completo. Y conviene notar que la misma expresión, néfesh jayyáh, se usa en Génesis uno para los animales, que nuestra Biblia llama seres vivientes. Lo que distingue al hombre no es ser néfesh, sino el modo de su creación: el soplo directo de Dios y la imagen de Dios. La Escritura no piensa en el hombre como un alma metida en un cuerpo, ni como un cuerpo que produce un alma, sino como una unidad viva de polvo y aliento."
 ],
 [
 "p",
-"Y sin embargo, la misma Escritura enseña que esa unidad puede separarse, y que se separa en la muerte. Escucha a Salomón al final de Eclesiastés, describiendo la vejez y la muerte."
+"Pablo cita este versículo en primera de Corintios quince para distinguir a Adán de Cristo: Así también está escrito: Fue hecho el primer hombre Adán alma viviente; el postrer Adán, espíritu vivificante. 1 Corintios 15:45. El primer hombre recibió vida; el postrer Adán, que es el Señor, da vida. Y unos versículos después Pablo añade: El primer hombre es de la tierra, terrenal; el segundo hombre, que es el Señor, es del cielo. 1 Corintios 15:47. El polvo de Génesis dos es el punto de partida de una historia que termina en la resurrección, cuando los que han llevado la imagen del terrenal llevarán también la imagen del celestial."
+],
+[
+"p",
+"Y sin embargo, esa unidad se separa en la muerte. Escucha a Salomón al final de Eclesiastés."
 ],
 [
 "q",
-"«y el polvo vuelva a la tierra, como era, y el espíritu vuelva a Dios que lo dio.» Así dice Eclesiastés, capítulo doce, versículo siete."
+"«y el polvo vuelva a la tierra, como era, y el espíritu vuelva a Dios que lo dio.» Eclesiastés 12:7."
 ],
 [
 "p",
-"El polvo vuelva a la tierra, como era, y el espíritu vuelva a Dios que lo dio. Génesis dos, siete, al revés. Lo que Dios unió en la creación, el pecado lo separa en la muerte: el polvo, a la tierra; el espíritu, a Dios. Y el Señor Jesús lo confirma: no temáis a los que matan el cuerpo, mas el alma no pueden matar; temed más bien a aquel que puede destruir el alma y el cuerpo en el infierno. El hombre tiene una dimensión que la muerte del cuerpo no destruye. Los teólogos han discutido si el hombre tiene dos partes, cuerpo y alma, o tres, cuerpo, alma y espíritu; Pearlman, por ejemplo, defiende la segunda opinión. No resolveremos hoy esa discusión, que estudiaremos en el módulo nueve. Lo que todos los creyentes fieles a la Escritura afirman es esto: el hombre es una criatura de Dios, con un cuerpo formado del polvo y una vida interior que vino del soplo de Dios, y que existe después de la muerte."
+"Génesis dos, siete, al revés. Lo que Dios unió en la creación, el pecado lo separa en la muerte: el polvo, a la tierra; el espíritu, a Dios. Y el Señor Jesús lo confirma: Y no temáis a los que matan el cuerpo, mas el alma no pueden matar; temed más bien a aquel que puede destruir el alma y el cuerpo en el infierno. Mateo 10:28. Lo que la Escritura afirma con claridad es que el hombre, formado del polvo y vivificado por el soplo de Dios, conserva después de la muerte una existencia personal. La promesa del Señor al ladrón en la cruz, hoy estarás conmigo en el paraíso, muestra que la persona no deja de existir cuando el cuerpo muere."
 ],
 [
 "h",
@@ -110,31 +130,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En el día nueve estudiamos que el hombre fue creado a imagen de Dios, con las palabras tsélem y demút, y que eso significa que el hombre es representante de Dios en la tierra, capaz de comunión con él, con razón y conciencia moral. Hoy debemos hacer la pregunta siguiente: ¿qué quedó de esa imagen después de la caída?"
+"En el día nueve estudiamos que el hombre fue creado a imagen de Dios, con las palabras tsélem y demút. Hoy debemos hacer la pregunta siguiente: ¿qué quedó de esa imagen después de la caída?"
 ],
 [
 "p",
-"La Escritura responde en dos tiempos. Primero, la imagen no se perdió por completo. Después del diluvio, cuando la tierra ya estaba llena de pecado, Dios dijo a Noé: el que derramare sangre de hombre, por el hombre su sangre será derramada; porque a imagen de Dios es hecho el hombre. Y Santiago, en el Nuevo Testamento, reprende a los que con la lengua bendicen a Dios y maldicen a los hombres, que están hechos a la semejanza de Dios. Aun el hombre caído, aun el enemigo, aun el criminal, lleva todavía la imagen de Dios. Por eso todo ser humano merece respeto, desde el niño en el vientre hasta el anciano que ya no recuerda su nombre."
+"Recordemos el texto fundacional. Entonces dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza; y señoree en los peces del mar, en las aves de los cielos, en las bestias, en toda la tierra, y en todo animal que se arrastra sobre la tierra. Y creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó. Génesis 1:26-27. La imagen se da al varón y a la mujer por igual, y va unida a una tarea: señorear. Ser imagen de Dios es ser criatura, no dios, pero criatura puesta por Dios para representarlo. Y la imagen no es una parte del hombre, como si solo la tuviera el alma; es el hombre entero en su relación con Dios y con la creación."
 ],
 [
 "p",
-"Pearlman tiene una ilustración que ayuda a entender esto. Dice que el hombre, aun en su estado de degeneración, es testigo de su noble origen, porque una bestia no puede degenerarse. Sería absurdo que alguien le rogara a un tigre: compórtate como un tigre. Siempre fue y siempre será un tigre. Pero cuando decimos a alguien: compórtate como un hombre, esa frase tiene sentido, porque el hombre sabe que ha caído de su lugar, y sabe, por bajo que haya caído, cuál debería haber sido su conducta. La vergüenza misma es una prueba de la imagen. Solo el que fue hecho para la gloria puede avergonzarse."
+"La Escritura responde a la pregunta de lo que quedó en dos tiempos. Primero, la imagen no se perdió por completo. Después del diluvio, Dios dijo a Noé: El que derramare sangre de hombre, por el hombre su sangre será derramada; porque a imagen de Dios es hecho el hombre. Génesis 9:6. Y Santiago, en el Nuevo Testamento, reprende a los que con la lengua bendicen a Dios y maldicen a los hombres, que están hechos a la semejanza de Dios. Santiago 3:9. Aun el hombre caído lleva todavía la imagen de Dios. Por eso todo ser humano merece respeto."
 ],
 [
 "p",
-"Pero en segundo lugar, la imagen quedó gravemente dañada. Pearlman lo dice así: el hombre no perdió por completo la imagen divina, pero aunque no se ha perdido por completo, la imagen divina en el hombre ha sido gravemente dañada. Y hay un versículo de Génesis cinco que el lector apresurado no advierte. Dice que Adán engendró un hijo a su semejanza, conforme a su imagen, y llamó su nombre Set. Adán había sido creado a imagen de Dios; Set fue engendrado a imagen de Adán, es decir, de un Adán caído. La imagen se transmite, pero se transmite herida. Es como un espejo roto: todavía refleja, pero refleja deformado."
+"Una ilustración antigua ayuda a entenderlo: el hombre, aun caído, es testigo de su noble origen, porque una bestia no puede degenerarse. A un tigre nadie le pide que se comporte como tigre; pero cuando decimos a alguien: compórtate como un hombre, esa frase tiene sentido, porque el hombre sabe que ha caído de su lugar. La vergüenza misma es una prueba de la imagen. Solo el que fue hecho para la gloria puede avergonzarse."
 ],
 [
 "p",
-"¿Y cómo se restaura? Pablo responde en Colosenses tres. Escucha."
+"Pero, en segundo lugar, la imagen quedó gravemente dañada. Después de repetir que Dios creó al hombre a su semejanza, el capítulo dice: Y vivió Adán ciento treinta años, y engendró un hijo a su semejanza, conforme a su imagen, y llamó su nombre Set. Génesis 5:3. Adán había sido creado a imagen de Dios; Set fue engendrado a semejanza de Adán, conforme a la imagen de Adán, es decir, de un Adán caído y mortal. El texto no dice que la imagen de Dios desapareciera, pues Génesis nueve la afirmará; pero muestra que se transmite por una línea que ya lleva la marca de la caída. Es como un espejo roto: todavía refleja, pero refleja deformado."
+],
+[
+"p",
+"¿Y cómo se restaura? Pablo responde en Colosenses tres."
 ],
 [
 "q",
-"«No mintáis los unos a los otros, habiéndoos despojado del viejo hombre con sus hechos, y revestido del nuevo, el cual conforme a la imagen del que lo creó se va renovando hasta el conocimiento pleno,» Así dice Colosenses, capítulo tres, versículos nueve al diez."
+"«No mintáis los unos a los otros, habiéndoos despojado del viejo hombre con sus hechos, y revestido del nuevo, el cual conforme a la imagen del que lo creó se va renovando hasta el conocimiento pleno,» Colosenses 3:9-10."
 ],
 [
 "p",
-"Revestido del nuevo hombre, el cual conforme a la imagen del que lo creó se va renovando hasta el conocimiento pleno. La palabra imagen es eikṓn, ge mil quinientos cuatro, que Strong explica como una semejanza, una estatua, una representación. Y Pablo llama a Cristo la imagen del Dios invisible. La restauración de la imagen no es un esfuerzo humano por volver a ser como Adán antes de la caída; es la obra de Dios de hacernos semejantes a Cristo. Por eso la pregunta del Salmo ocho, ¿qué es el hombre?, se responde mirando a Cristo; y la pregunta ¿qué llegará a ser el hombre redimido?, también."
+"La restauración de la imagen es obra de Dios, y es progresiva: se va renovando. Y Pablo nos dice en otra carta quién es esa imagen en su plenitud: El es la imagen del Dios invisible, el primogénito de toda creación. Colosenses 1:15. Cristo es la imagen de Dios sin mancha. Por eso la meta de la salvación no es volver simplemente al punto de partida de Adán, sino ser conformados a Cristo: Porque a los que antes conoció, también los predestinó para que fuesen hechos conformes a la imagen de su Hijo, para que él sea el primogénito entre muchos hermanos. Romanos 8:29."
 ],
 [
 "h",
@@ -142,31 +166,39 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Si el hombre salió recto de las manos del alfarero, ¿de dónde vino el pecado? Salomón, después de buscar con su sabiduría la razón de todas las cosas, resume su investigación en una sola frase. Escucha."
+"Si el hombre salió recto de las manos del alfarero, ¿de dónde vino el pecado? Algunos culpan a la materia, como si el cuerpo fuera malo por ser polvo; otros, a Dios, como si hubiera hecho al hombre defectuoso. Salomón responde en una frase que desmonta las dos salidas. Escucha."
 ],
 [
 "q",
-"«He aquí, solamente esto he hallado: que Dios hizo al hombre recto, pero ellos buscaron muchas perversiones.» Así dice Eclesiastés, capítulo siete, versículo veintinueve."
+"«He aquí, solamente esto he hallado: que Dios hizo al hombre recto, pero ellos buscaron muchas perversiones.» Eclesiastés 7:29."
 ],
 [
 "p",
-"He aquí, solamente esto he hallado: que Dios hizo al hombre recto, pero ellos buscaron muchas perversiones. Fíjate en los dos sujetos de la frase. Dios hizo; ellos buscaron. El pecado no salió de las manos del alfarero; salió de la voluntad de la vasija. Dios no es autor del pecado. El hombre fue creado recto, capaz de obedecer, con todo lo necesario para vivir en comunión con su Creador. Y el hombre, por su propia elección, buscó otro camino. La palabra perversiones sugiere invenciones, artificios: el hombre se volvió un inventor de maneras de alejarse de Dios."
+"Fíjate en los dos sujetos de la frase. Dios hizo; ellos buscaron. El pecado no salió de las manos del alfarero; salió de la voluntad de la vasija. Dios no es autor del pecado. El hombre fue creado recto, con todo lo necesario para vivir en comunión con su Creador, y por su propia elección buscó otro camino. La palabra hebrea traducida perversiones, jishshabón, designa invenciones, artificios. El hombre recto se volvió un inventor de maneras de alejarse de Dios."
 ],
 [
 "p",
-"En el día nueve recorrimos el relato de Génesis tres. Hoy solo quiero que escuches una pregunta de ese capítulo, porque es la primera pregunta que Dios hace en la Biblia, y es la pregunta que hace a todo pecador. Escucha."
+"Santiago dice lo mismo desde el otro lado: Cuando alguno es tentado, no diga que es tentado de parte de Dios; porque Dios no puede ser tentado por el mal, ni él tienta a nadie; sino que cada uno es tentado, cuando de su propia concupiscencia es atraído y seducido. Entonces la concupiscencia, después que ha concebido, da a luz el pecado; y el pecado, siendo consumado, da a luz la muerte. Santiago 1:13-15."
+],
+[
+"p",
+"Del relato de Génesis tres, que recorrimos en el día nueve, escucha hoy una sola pregunta: la primera que Dios hace en la Biblia, y la que hace a todo pecador."
 ],
 [
 "q",
-"«Y oyeron la voz de Jehová Dios que se paseaba en el huerto, al aire del día; y el hombre y su mujer se escondieron de la presencia de Jehová Dios entre los árboles del huerto. Mas Jehová Dios llamó al hombre, y le dijo: ¿Dónde estás tú? Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y me escondí.» Así dice Génesis, capítulo tres, versículos ocho al diez."
+"«Y oyeron la voz de Jehová Dios que se paseaba en el huerto, al aire del día; y el hombre y su mujer se escondieron de la presencia de Jehová Dios entre los árboles del huerto. Mas Jehová Dios llamó al hombre, y le dijo: ¿Dónde estás tú? Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y me escondí.» Génesis 3:8-10."
 ],
 [
 "p",
-"¿Dónde estás tú? Dios no pregunta porque ignore la respuesta. Pregunta como un padre que sabe dónde se esconde el hijo, y quiere que el hijo salga. Y la respuesta de Adán contiene, en pocas palabras, la anatomía del pecado: oí tu voz, y tuve miedo, porque estaba desnudo; y me escondí. Antes, la voz de Dios era la alegría del huerto; ahora produce miedo. Antes, la desnudez era inocencia; ahora es vergüenza. Antes, el hombre caminaba con Dios; ahora se esconde entre los árboles. El pecado no solo quebrantó una ley; rompió una comunión. Y desde ese día, toda la historia humana es la historia de hombres escondidos entre los árboles, y de un Dios que pregunta: ¿dónde estás tú?"
+"¿Dónde estás tú? Génesis 3:9. Dios no pregunta porque ignore la respuesta, sino como un padre que quiere que el hijo salga de su escondite. La respuesta de Adán contiene la anatomía del pecado: oí tu voz, y tuve miedo, porque estaba desnudo; y me escondí. Antes, la voz de Dios era la alegría del huerto; ahora produce miedo. Antes, la desnudez era inocencia; ahora es vergüenza. Antes, el hombre caminaba con Dios; ahora se esconde entre los árboles. El pecado no solo quebrantó una ley; rompió una comunión. Desde ese día, la historia humana es la de hombres escondidos y de un Dios que pregunta: ¿dónde estás tú?"
 ],
 [
 "p",
-"Pearlman, al explicar la naturaleza del pecado, dice que el pecador que deliberadamente quebranta un mandamiento escoge su propia voluntad antes que la de Dios, se convierte en ley para sí mismo, y por lo tanto hace un dios de sí mismo. Y añade una frase que debemos recordar después de la lección del día veintiuno: sobre la cruz del Hijo de Dios podrían haberse escrito estas palabras: el pecado lo hizo. El pecado, en su raíz, es querer ser Dios. Por eso la serpiente prometió: seréis como Dios. El polvo quiso ocupar el lugar del alfarero."
+"Cuando Dios pregunta a Adán, este culpa a la mujer, y de paso a Dios: La mujer que me diste por compañera me dio del árbol, y yo comí. Génesis 3:12. Cuando Dios pregunta a la mujer, ella culpa a la serpiente. Nadie dice: yo pequé. Trasladar la culpa es señal de que el corazón caído no quiere comparecer ante Dios."
+],
+[
+"p",
+"Quien quebranta deliberadamente un mandamiento escoge su propia voluntad antes que la de Dios y se hace ley para sí mismo, es decir, un dios de sí mismo. El pecado, en su raíz, es querer ser Dios. Por eso la serpiente prometió: seréis como Dios, sabiendo el bien y el mal. Génesis 3:5. El polvo quiso ocupar el lugar del alfarero. Y la serpiente no ofreció algo malo en apariencia, sino ser como Dios: el pecado más profundo suele presentarse como una promesa de grandeza sin Dios."
 ],
 [
 "h",
@@ -174,59 +206,59 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a hacer un ejercicio de estudio bíblico que todo alumno de esta escuela debe aprender. La Escritura no usa una sola palabra para el pecado, sino muchas, y cada una ilumina un aspecto distinto. Si lees solo en español, verás pecado, iniquidad, rebelión, maldad, transgresión, y te parecerán sinónimos. Pero en el original hay matices que conviene conocer. Escucha cómo Dios mismo se describe a Moisés en el monte Sinaí."
+"La Escritura no usa una sola palabra para el pecado, sino muchas, y cada una ilumina un aspecto distinto. En español, pecado, iniquidad, rebelión, maldad y transgresión parecen sinónimos; en el original hay matices que conviene conocer, comprobándolos en el uso de cada pasaje. Escucha cómo Dios mismo se describe a Moisés en el monte Sinaí."
 ],
 [
 "q",
-"«Y pasando Jehová por delante de él, proclamó: ¡Jehová! ¡Jehová! fuerte, misericordioso y piadoso; tardo para la ira, y grande en misericordia y verdad; que guarda misericordia a millares, que perdona la iniquidad, la rebelión y el pecado, y que de ningún modo tendrá por inocente al malvado; que visita la iniquidad de los padres sobre los hijos y sobre los hijos de los hijos, hasta la tercera y cuarta generación.» Así dice Éxodo, capítulo treinta y cuatro, versículos seis al siete."
+"«Y pasando Jehová por delante de él, proclamó: ¡Jehová! ¡Jehová! fuerte, misericordioso y piadoso; tardo para la ira, y grande en misericordia y verdad; que guarda misericordia a millares, que perdona la iniquidad, la rebelión y el pecado, y que de ningún modo tendrá por inocente al malvado; que visita la iniquidad de los padres sobre los hijos y sobre los hijos de los hijos, hasta la tercera y cuarta generación.» Éxodo 34:6-7."
 ],
 [
 "p",
-"Que perdona la iniquidad, la rebelión y el pecado. Aquí están las tres grandes palabras hebreas del pecado, juntas en una sola frase de la boca de Dios. Y aparecen otra vez juntas, como vimos en el día veintiuno, en la confesión de Aarón sobre el macho cabrío: todas las iniquidades de los hijos de Israel, todas sus rebeliones y todos sus pecados. Vamos a aprenderlas una por una."
+"Aquí están las tres grandes palabras hebreas del pecado, juntas en una sola frase de la boca de Dios. Y aparecen otra vez juntas en la confesión de Aarón sobre el macho cabrío del día de la expiación."
 ],
 [
 "p",
-"La primera es el verbo jatá, hache dos mil trescientos noventa y ocho, que Strong explica en su sentido propio como errar, fallar el blanco, y de allí, en sentido figurado, pecar. Hay un versículo en el libro de los Jueces que muestra el sentido original de esta palabra mejor que cualquier diccionario. Escucha."
+"La primera es el verbo jatá[6], que Strong explica como errar, fallar el blanco, y de allí, pecar. Su sustantivo es jattát, pecado. Un versículo de Jueces muestra el sentido original de esta palabra mejor que cualquier diccionario."
 ],
 [
 "q",
-"«De toda aquella gente había setecientos hombres escogidos, que eran zurdos, todos los cuales tiraban una piedra con la honda a un cabello, y no erraban.» Así dice Jueces, capítulo veinte, versículo dieciséis."
+"«De toda aquella gente había setecientos hombres escogidos, que eran zurdos, todos los cuales tiraban una piedra con la honda a un cabello, y no erraban.» Jueces 20:16."
 ],
 [
 "p",
-"Setecientos hombres escogidos, zurdos, que tiraban una piedra con la honda a un cabello, y no erraban. Y no erraban es, en hebreo, el verbo jatá con una negación: no pecaban, podríamos decir, si tradujéramos mecánicamente. Esos hombres no fallaban el blanco. Pecar, en este primer sentido, es apuntar a algo y no alcanzarlo: Dios puso un blanco, que es su gloria y su ley, y el hombre no llega. Y la palabra griega del Nuevo Testamento tiene el mismo sentido: el verbo hamartánō, ge doscientos sesenta y cuatro, que Strong explica como fallar el blanco, y así no participar del premio, y en sentido figurado errar, especialmente en lo moral; y el sustantivo hamartía, ge doscientos sesenta y seis, pecado. Por eso Pablo dice en Romanos tres: todos pecaron, y están destituidos de la gloria de Dios. El blanco era la gloria de Dios, y todos hemos quedado cortos."
+"Y no erraban es, en hebreo, el verbo jatá con una negación: esos hombres no fallaban el blanco. Pecar, en este primer sentido, es apuntar a algo y no alcanzarlo: Dios puso un blanco, que es su gloria y su ley, y el hombre no llega. Y la palabra griega del Nuevo Testamento tiene el mismo sentido: el verbo hamartánō[7], que Strong explica como fallar el blanco, y en sentido figurado errar, especialmente en lo moral; y el sustantivo hamartía[8], pecado. Por eso Pablo dice en Romanos tres: por cuanto todos pecaron, y están destituidos de la gloria de Dios, Romanos 3:23. El blanco era la gloria de Dios, y todos hemos quedado cortos. Pecaron está en aoristo: Pablo mira la historia entera de la humanidad como una sola caída del blanco."
 ],
 [
 "p",
-"Pero cuidado con una conclusión equivocada. Algunos dicen: entonces el pecado es solo un error de puntería, una falla, una imperfección, como el que lo intenta y no le sale. Y por eso la Escritura no se queda con una sola palabra. La segunda es avón, hache cinco mil setecientos setenta y uno, que Strong explica como perversidad, es decir, mal moral. Viene de un verbo que significa torcer, encorvar. La iniquidad no es solo no llegar al blanco; es estar torcido por dentro. Es la palabra que describe la culpa que queda pegada al pecador y que se carga sobre él. Es el pecado como deformación de la vasija."
+"Pero cuidado con una conclusión equivocada. Algunos concluyen que el pecado es solo un error de puntería, una imperfección. Por eso la Escritura no se queda con una sola palabra. La segunda es avón[9], perversidad, de un verbo que significa torcer. La iniquidad no es solo no llegar al blanco; es estar torcido por dentro. También designa la culpa que queda sobre el pecador. Es el pecado como deformación de la vasija."
 ],
 [
 "p",
-"Y la tercera es pésha, hache seis mil quinientos ochenta y ocho, que Strong explica como una revuelta, nacional, moral o religiosa. Es la palabra que se usa cuando un pueblo vasallo se rebela contra su rey. Nuestra Biblia la traduce rebelión o transgresión. El pecado no es solo una falla de puntería, ni solo una deformación interior; es un acto de rebeldía contra el Rey legítimo. Juan lo dice en el Nuevo Testamento con otra palabra: el pecado es infracción de la ley, anomía, ge cuatrocientos cincuenta y ocho, que Strong explica como ilegalidad, violación de la ley."
+"Y la tercera es pésha[10], una revuelta o rebelión. Es la palabra de la rebelión de un vasallo contra su rey; nuestra Biblia la traduce rebelión o transgresión. El pecado no es solo una falla de puntería, ni solo una deformación interior; es un acto de rebeldía contra el Rey legítimo. Juan lo dice en el Nuevo Testamento con otra palabra: Todo aquel que comete pecado, infringe también la ley; pues el pecado es infracción de la ley. 1 Juan 3:4. La palabra griega es anomía[11], ilegalidad."
 ],
 [
 "p",
-"Fíjate cómo las tres palabras se completan. Jatá: no llego a donde Dios me mandó. Avón: estoy torcido por dentro. Pésha: me rebelo contra el Rey. El pecado es una falla, una deformación y una rebelión. Si solo conoces la primera palabra, pensarás que el pecado es una debilidad que merece comprensión. Si conoces las tres, entenderás por qué hizo falta un Cordero."
+"Las tres palabras se completan. Jatá: no llego a donde Dios me mandó. Avón: estoy torcido por dentro. Pésha: me rebelo contra el Rey. El pecado es una falla, una deformación y una rebelión. Quien solo conoce la primera pensará que el pecado es una debilidad; quien conoce las tres entenderá por qué hizo falta un Cordero."
 ],
 [
 "p",
-"El Nuevo Testamento añade otras imágenes, y Pearlman las reúne en su capítulo sobre la naturaleza del pecado. Una es la deuda: el Señor nos enseñó a orar perdónanos nuestras deudas, y la palabra es opheílēma, ge tres mil setecientos ochenta y tres, que Strong explica como algo que se debe, y en sentido moral una falta. Pearlman comenta que el hombre le debe a Dios el guardar sus mandamientos, que todo pecado cometido equivale a una deuda contraída, y que, incapaz de pagarla, su única esperanza es el perdón. Otra es la desobediencia, parakoḗ, ge tres mil ochocientos setenta y seis, que Strong explica como falta de atención, y por implicación desobediencia; Pearlman observa que la palabra significa literalmente oír mal, escuchar con descuido. Y fíjate qué lección hay aquí para un estudiante de la Biblia: el pecado comienza muchas veces con una manera descuidada de oír la palabra de Dios. Por eso el Señor advirtió: mirad, pues, cómo oís."
+"El Nuevo Testamento añade otras imágenes. Una es la deuda: perdónanos nuestras deudas, y la palabra es opheílēma[12], algo que se debe. Todo pecado es una deuda contraída con Dios, y quien no puede pagarla solo puede esperar el perdón. Otra es la desobediencia, parakoḗ[13], falta de atención y, por implicación, desobediencia. La palabra significa literalmente oír mal, escuchar con descuido, y Pablo la usa para la desobediencia de Adán en Romanos cinco. El pecado comienza muchas veces con una manera descuidada de oír la palabra de Dios. La serpiente empezó preguntando: ¿conque Dios os ha dicho? Por eso el Señor advirtió: mirad, pues, cómo oís."
 ],
 [
 "p",
-"Y la Escritura nos enseña que el pecado no está solo en lo que hacemos. Está también en lo que dejamos de hacer: al que sabe hacer lo bueno, y no lo hace, le es pecado, dice Santiago. Y está en lo que pensamos y deseamos: el Señor dijo en el sermón del monte que cualquiera que mira a una mujer para codiciarla, ya adulteró con ella en su corazón. Hay pecados de acción, pecados de omisión y pecados del corazón. Si pensamos solo en los primeros, quizá nos creamos buenos; si escuchamos al Señor, ninguno quedará en pie."
+"Y la Escritura nos enseña que el pecado no está solo en lo que hacemos. Está también en lo que dejamos de hacer: y al que sabe hacer lo bueno, y no lo hace, le es pecado. Santiago 4:17. Y está en lo que pensamos y deseamos: el Señor dijo en el sermón del monte que cualquiera que mira a una mujer para codiciarla, ya adulteró con ella en su corazón. Mateo 5:28. Hay pecados de acción, de omisión y del corazón; si miramos solo los primeros, quizá nos creamos buenos."
 ],
 [
 "p",
-"Y ahora escucha el Salmo treinta y dos, donde David, después de su pecado con Betsabé y de la reprensión del profeta Natán, usa las tres palabras para cantar el perdón."
+"Y en el Salmo treinta y dos, David, después de su pecado y de la reprensión de Natán, usa las tres palabras para cantar el perdón."
 ],
 [
 "q",
-"«Bienaventurado aquel cuya transgresión ha sido perdonada, y cubierto su pecado. Bienaventurado el hombre a quien Jehová no culpa de iniquidad, Y en cuyo espíritu no hay engaño.» Así dice Salmos, capítulo treinta y dos, versículos uno al dos."
+"«Bienaventurado aquel cuya transgresión ha sido perdonada, y cubierto su pecado. Bienaventurado el hombre a quien Jehová no culpa de iniquidad, Y en cuyo espíritu no hay engaño.» Salmos 32:1-2."
 ],
 [
 "p",
-"Bienaventurado aquel cuya transgresión ha sido perdonada, y cubierto su pecado. Bienaventurado el hombre a quien Jehová no culpa de iniquidad. Pésha, jatá y avón otra vez, las tres. Y fíjate en los verbos. Perdonada traduce el verbo nasá, hache cinco mil trescientos setenta y cinco, que Strong explica como levantar, alzar, cargar. Es el mismo verbo de Levítico dieciséis: el macho cabrío llevará sobre sí todas las iniquidades. Y es el mismo de Éxodo treinta y cuatro: que perdona, literalmente que carga, la iniquidad. Ser perdonado, en hebreo, es que otro levante y cargue tu pecado. Cubierto traduce kasáh, hache tres mil seiscientos ochenta, que Strong explica como cubrir, para vestir o para ocultar. Y no culpa es literalmente no cuenta, no pone en la cuenta. Pasado mañana veremos que Pablo cita precisamente este salmo en Romanos cuatro para explicar la justificación por la fe."
+"Pésha, jattát y avón otra vez, las tres. Y fíjate en los verbos. Perdonada traduce el verbo nasá[14], levantar, cargar. Es el verbo de Levítico dieciséis, donde el macho cabrío llevará sobre sí todas las iniquidades, y de Éxodo treinta y cuatro, que perdona, literalmente que carga, la iniquidad. Ser perdonado, en hebreo, es que otro levante y cargue tu pecado. Cubierto traduce kasáh[15], cubrir. Y no culpa es, literalmente en hebreo, no cuenta: el verbo es jasháv, pensar, estimar, contar, el mismo verbo de Génesis quince, seis, donde Dios le contó a Abraham su fe por justicia. Así, el Salmo treinta y dos ya une el perdón con una cuenta divina: la transgresión cargada por otro, el pecado cubierto, la iniquidad que no se pone en la cuenta. Mañana veremos que Pablo cita precisamente este salmo en Romanos cuatro para explicar la justificación por la fe."
 ],
 [
 "h",
@@ -234,55 +266,63 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Hasta aquí hemos visto qué es el pecado. Ahora debemos preguntar cuán extendido está. Escucha a Pablo, que en Romanos tres reúne varios salmos y profetas para presentar ante el tribunal de Dios a toda la humanidad."
+"Ahora debemos preguntar cuán extendido está el pecado. En Romanos tres, Pablo reúne salmos y profetas para presentar a toda la humanidad ante el tribunal de Dios."
 ],
 [
 "q",
-"«Como está escrito: No hay justo, ni aun uno; No hay quien entienda. No hay quien busque a Dios. Todos se desviaron, a una se hicieron inútiles; No hay quien haga lo bueno, no hay ni siquiera uno.» Así dice Romanos, capítulo tres, versículos diez al doce."
+"«Como está escrito: No hay justo, ni aun uno; No hay quien entienda. No hay quien busque a Dios. Todos se desviaron, a una se hicieron inútiles; No hay quien haga lo bueno, no hay ni siquiera uno.» Romanos 3:10-12."
 ],
 [
 "p",
-"No hay justo, ni aun uno. Fíjate en la insistencia: ni aun uno; no hay quien entienda; no hay quien busque a Dios; todos se desviaron; no hay quien haga lo bueno, no hay ni siquiera uno. Pablo no está diciendo que no existan personas amables, generosas o valientes. Está diciendo que nadie, por sí mismo, busca a Dios y hace lo bueno delante de Dios con un corazón puro. Ha probado en los capítulos uno y dos que los gentiles, sin la ley escrita, son culpables, porque habiendo conocido a Dios, no le glorificaron como a Dios, ni le dieron gracias; y que los judíos, con la ley, también son culpables, porque no la guardan. Y concluye: para que toda boca se cierre y todo el mundo quede bajo el juicio de Dios."
+"Fíjate en la insistencia de las negaciones, repetidas hasta el no hay ni siquiera uno. Pablo no niega que existan personas amables o generosas; dice que nadie, por sí mismo, busca a Dios y hace lo bueno delante de él con un corazón puro. Ha probado que los gentiles, sin la ley escrita, son culpables, y que los judíos, con la ley, también lo son, porque no la guardan. Y concluye: para que toda boca se cierre y todo el mundo quede bajo el juicio de Dios; Romanos 3:19. Esa cadena de citas es el testimonio de las Escrituras de Israel contra su propio pueblo y contra todos."
 ],
 [
 "p",
-"Vale la pena detenerse un momento en la descripción que Pablo hace en el capítulo uno, porque muestra cómo avanza el pecado en una vida y en una cultura. Escucha."
+"Detengámonos en Romanos uno, porque muestra cómo avanza el pecado en una vida y en una cultura."
 ],
 [
 "q",
-"«Pues habiendo conocido a Dios, no le glorificaron como a Dios, ni le dieron gracias, sino que se envanecieron en sus razonamientos, y su necio corazón fue entenebrecido. Profesando ser sabios, se hicieron necios, y cambiaron la gloria del Dios incorruptible en semejanza de imagen de hombre corruptible, de aves, de cuadrúpedos y de reptiles.» Así dice Romanos, capítulo uno, versículos veintiuno al veintitrés."
+"«Pues habiendo conocido a Dios, no le glorificaron como a Dios, ni le dieron gracias, sino que se envanecieron en sus razonamientos, y su necio corazón fue entenebrecido. Profesando ser sabios, se hicieron necios, y cambiaron la gloria del Dios incorruptible en semejanza de imagen de hombre corruptible, de aves, de cuadrúpedos y de reptiles.» Romanos 1:21-23."
 ],
 [
 "p",
-"Fíjate en los escalones de la caída. Primero, habiendo conocido a Dios, no le glorificaron como a Dios: el pecado comienza negando a Dios el lugar que le corresponde. Segundo, ni le dieron gracias: la ingratitud es la primera señal visible del corazón que se aleja. Tercero, se envanecieron en sus razonamientos, y su necio corazón fue entenebrecido: la mente que rechaza la luz no se queda neutral, se oscurece. Cuarto, profesando ser sabios, se hicieron necios: el hombre que se aleja de Dios suele creerse más sabio que nunca. Y quinto, cambiaron la gloria del Dios incorruptible en semejanza de imagen de hombre corruptible: el que no adora a Dios termina adorando otra cosa. El hombre fue hecho para adorar; si no adora al Creador, adora a las criaturas. Y Pablo dice tres veces en el capítulo que Dios los entregó a lo que habían escogido. El juicio más terrible no es que Dios nos quite lo que deseamos, sino que nos entregue a ello."
+"Observa los escalones de la caída. El pecado comienza negando a Dios la gloria que le corresponde; la ingratitud es la primera señal visible del corazón que se aleja; la mente que rechaza la luz no se queda neutral, se oscurece; el hombre que se aleja de Dios suele creerse más sabio que nunca; y el que no adora al Creador termina adorando a las criaturas, porque el hombre fue hecho para adorar. Y Pablo dice tres veces en el capítulo que Dios los entregó a lo que habían escogido. El juicio más terrible no es que Dios nos quite lo que deseamos, sino que nos entregue a ello."
 ],
 [
 "p",
-"¿Por qué es universal el pecado? Pablo responde en el capítulo cinco. Escucha."
+"¿Por qué es universal el pecado? Pablo responde en el capítulo cinco."
 ],
 [
 "q",
-"«Por tanto, como el pecado entró en el mundo por un hombre, y por el pecado la muerte, así la muerte pasó a todos los hombres, por cuanto todos pecaron.» Así dice Romanos, capítulo cinco, versículo doce."
+"«Por tanto, como el pecado entró en el mundo por un hombre, y por el pecado la muerte, así la muerte pasó a todos los hombres, por cuanto todos pecaron.» Romanos 5:12."
 ],
 [
 "p",
-"Como el pecado entró en el mundo por un hombre, y por el pecado la muerte, así la muerte pasó a todos los hombres, por cuanto todos pecaron. El pecado no es una suma de casualidades individuales, como si cada ser humano, por mala suerte, hubiera tropezado por su cuenta. Entró por un hombre, Adán, que actuaba como cabeza y representante de toda la humanidad. Y por eso Pablo puede decir, en el versículo diecinueve, que por la desobediencia de un hombre los muchos fueron constituidos pecadores. Pearlman lo explica así: el efecto de la caída estaba tan arraigado en la naturaleza del hombre, que Adán, el padre de la raza, transmitió a sus descendientes una tendencia o inclinación a pecar; esta desventaja espiritual y moral bajo la cual todos los hombres nacen se conoce con el nombre de pecado original, y los actos de pecado que siguen se llaman pecado actual."
+"El pecado no es una suma de tropiezos individuales. Entró por un hombre, Adán, y por el pecado entró la muerte, tal como Dios lo había anunciado en el huerto. Y Pablo sigue, unos versículos después, con una prueba que conviene mirar despacio: No obstante, reinó la muerte desde Adán hasta Moisés, aun en los que no pecaron a la manera de la transgresión de Adán, el cual es figura del que había de venir. Romanos 5:14. Antes de Moisés no había una ley escrita con una amenaza expresa como la que recibió Adán; y sin embargo, la muerte reinó, incluso sobre quienes no desobedecieron un mandamiento como él. Si la muerte es la paga del pecado, la culpa de Adán alcanzó a todos."
 ],
 [
 "p",
-"David lo confesó en el Salmo cincuenta y uno, con palabras que nadie que se conozca a sí mismo puede rechazar. Escucha."
+"Dos versículos resumen el argumento. Así que, como por la transgresión de uno vino la condenación a todos los hombres, de la misma manera por la justicia de uno vino a todos los hombres la justificación de vida. Porque así como por la desobediencia de un hombre los muchos fueron constituidos pecadores, así también por la obediencia de uno, los muchos serán constituidos justos. Romanos 5:18-19. Fíjate en el verbo constituidos: los muchos no solo imitan a Adán; son constituidos pecadores por su desobediencia. El mismo verbo se usa para los que serán constituidos justos por la obediencia de Cristo. Adán actuaba como cabeza y representante de toda la humanidad, y Cristo actúa como cabeza de los suyos."
+],
+[
+"p",
+"Y Pablo vuelve a decirlo en primera de Corintios quince, ahora mirando a la resurrección: Porque por cuanto la muerte entró por un hombre, también por un hombre la resurrección de los muertos. Porque así como en Adán todos mueren, también en Cristo todos serán vivificados. 1 Corintios 15:21-22. Hay dos humanidades, cada una con su cabeza."
+],
+[
+"p",
+"La teología cristiana ha llamado pecado original a esta condición heredada de Adán, que incluye la condenación que vino a todos por la transgresión de uno y la naturaleza torcida con que todos nacemos. David confiesa esa naturaleza torcida en el Salmo cincuenta y uno. Escucha."
 ],
 [
 "q",
-"«Ten piedad de mí, oh Dios, conforme a tu misericordia; Conforme a la multitud de tus piedades borra mis rebeliones. Lávame más y más de mi maldad, Y límpiame de mi pecado. Porque yo reconozco mis rebeliones, Y mi pecado está siempre delante de mí. Contra ti, contra ti solo he pecado, Y he hecho lo malo delante de tus ojos; Para que seas reconocido justo en tu palabra, Y tenido por puro en tu juicio. He aquí, en maldad he sido formado, Y en pecado me concibió mi madre.» Así dice Salmos, capítulo cincuenta y uno, versículos uno al cinco."
+"«Ten piedad de mí, oh Dios, conforme a tu misericordia; Conforme a la multitud de tus piedades borra mis rebeliones. Lávame más y más de mi maldad, Y límpiame de mi pecado. Porque yo reconozco mis rebeliones, Y mi pecado está siempre delante de mí. Contra ti, contra ti solo he pecado, Y he hecho lo malo delante de tus ojos; Para que seas reconocido justo en tu palabra, Y tenido por puro en tu juicio. He aquí, en maldad he sido formado, Y en pecado me concibió mi madre.» Salmos 51:1-5."
 ],
 [
 "p",
-"He aquí, en maldad he sido formado, y en pecado me concibió mi madre. David no está acusando a su madre, ni diciendo que la concepción sea pecado. Está diciendo que su pecado con Betsabé no fue un accidente aislado en una vida limpia, sino la flor de una raíz que estaba en él desde el principio. Fíjate otra vez en las tres palabras: borra mis rebeliones, lávame de mi maldad, límpiame de mi pecado. Y fíjate en la frase más honda del salmo: contra ti, contra ti solo he pecado. David había pecado contra Betsabé, contra Urías, contra su familia y contra su pueblo. Pero entiende que todo pecado es, en último término, un pecado contra Dios. Esa es la diferencia entre el remordimiento y el arrepentimiento: el remordimiento lamenta el daño; el arrepentimiento ve el rostro de Dios ofendido."
+"David no acusa a su madre ni dice que la concepción sea pecado; dice que su pecado no fue un accidente en una vida limpia, sino la flor de una raíz que estaba en él desde el principio. Fíjate en la frase más honda: contra ti, contra ti solo he pecado. Había pecado contra Betsabé, contra Urías y contra su pueblo, pero entiende que todo pecado es, en último término, contra Dios. Esa es la diferencia entre el remordimiento y el arrepentimiento: el remordimiento lamenta el daño; el arrepentimiento ve el rostro de Dios ofendido."
 ],
 [
 "p",
-"¿Es esto injusto? Muchos preguntan por qué deberíamos cargar con las consecuencias del pecado de Adán. Pablo no evita la pregunta; responde con el paralelo de Romanos cinco: así también por la obediencia de uno, los muchos serán constituidos justos. El mismo principio de representación que nos hundió en Adán es el que nos salva en Cristo. Si rechazas que un hombre pueda representarte en su caída, tendrás que rechazar también que un hombre pueda representarte en su obediencia y en su cruz. El evangelio entero descansa en que Cristo es el segundo Adán. Lo que se perdió en un huerto por un hombre, se gana en otro huerto, y en una cruz, por otro hombre."
+"Muchos preguntan si es justo cargar con las consecuencias del pecado de Adán. Pablo responde con el paralelo de Romanos cinco: así también por la obediencia de uno, los muchos serán constituidos justos. El mismo principio de representación que nos hundió en Adán es el que nos salva en Cristo. Si rechazas que un hombre pueda representarte en su caída, tendrás que rechazar también que un hombre pueda representarte en su obediencia y en su cruz. El evangelio entero descansa en que Cristo es el segundo Adán: lo que se perdió por un hombre, se gana por otro hombre."
 ],
 [
 "h",
@@ -290,39 +330,39 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora bajemos más hondo. Si el pecado es universal, ¿dónde está su raíz en cada uno de nosotros? La respuesta de la Escritura es una sola palabra hebrea: lev, hache tres mil ochocientos veinte, el corazón, que Strong explica como el corazón, y que se usa en sentido figurado de manera muy amplia para los sentimientos, la voluntad y aun el intelecto. En la Biblia, el corazón no es solo el lugar de las emociones, como en nuestra cultura; es el centro de toda la persona, donde se piensa, se decide y se ama. Escucha a Jeremías, el mismo profeta de la casa del alfarero."
+"Ahora bajemos más hondo. Si el pecado es universal, ¿dónde está su raíz en cada uno de nosotros? La respuesta de la Escritura es una palabra hebrea: lev[16], el corazón, que en sentido figurado abarca los sentimientos, la voluntad y aun el intelecto. En la Biblia, el corazón no es solo el lugar de las emociones; es el centro de la persona, donde se piensa, se decide y se ama. Escucha a Jeremías."
 ],
 [
 "q",
-"«Engañoso es el corazón más que todas las cosas, y perverso; ¿quién lo conocerá? Yo Jehová, que escudriño la mente, que pruebo el corazón, para dar a cada uno según su camino, según el fruto de sus obras.» Así dice Jeremías, capítulo diecisiete, versículos nueve al diez."
+"«Engañoso es el corazón más que todas las cosas, y perverso; ¿quién lo conocerá? Yo Jehová, que escudriño la mente, que pruebo el corazón, para dar a cada uno según su camino, según el fruto de sus obras.» Jeremías 17:9-10."
 ],
 [
 "p",
-"Engañoso es el corazón más que todas las cosas, y perverso; ¿quién lo conocerá? Esta es una de las frases más humillantes de la Biblia, y una de las más necesarias. El corazón no solo es malo; es engañoso. Me engaña a mí mismo sobre mí mismo. Por eso el pecador sincero puede estar sinceramente equivocado acerca de su propio estado. Por eso necesitamos que Dios lo examine: yo Jehová, que escudriño la mente, que pruebo el corazón."
+"El corazón no solo es malo; es engañoso. Me engaña a mí mismo sobre mí mismo. Por eso el pecador sincero puede estar sinceramente equivocado sobre su propio estado. Y la palabra que nuestra Biblia traduce perverso, anásh, significa también incurable, desesperadamente enfermo. El corazón no solo miente; no puede curarse a sí mismo. Por eso necesitamos que Dios lo examine: Yo Jehová, que escudriño la mente, que pruebo el corazón, Jeremías 17:10. Y antes, el mismo profeta pregunta: ¿Mudará el etíope su piel, y el leopardo sus manchas? Así también, ¿podréis vosotros hacer bien, estando habituados a hacer mal? Jeremías 13:23. La pregunta no niega que Dios pueda cambiar al hombre; niega que el hombre pueda cambiarse a sí mismo."
 ],
 [
 "p",
-"El Señor Jesús lo enseñó con la misma claridad cuando los fariseos discutían sobre lavarse las manos antes de comer. Escucha."
+"El Señor lo enseñó cuando los fariseos discutían sobre lavarse las manos antes de comer."
 ],
 [
 "q",
-"«Porque de dentro, del corazón de los hombres, salen los malos pensamientos, los adulterios, las fornicaciones, los homicidios, los hurtos, las avaricias, las maldades, el engaño, la lascivia, la envidia, la maledicencia, la soberbia, la insensatez. Todas estas maldades de dentro salen, y contaminan al hombre.» Así dice Marcos, capítulo siete, versículos veintiuno al veintitrés."
+"«Porque de dentro, del corazón de los hombres, salen los malos pensamientos, los adulterios, las fornicaciones, los homicidios, los hurtos, las avaricias, las maldades, el engaño, la lascivia, la envidia, la maledicencia, la soberbia, la insensatez. Todas estas maldades de dentro salen, y contaminan al hombre.» Marcos 7:21-23."
 ],
 [
 "p",
-"De dentro, del corazón de los hombres, salen los malos pensamientos. La lista que sigue es terrible, y fíjate en que mezcla pecados que la sociedad condena, como homicidios y hurtos, con pecados que la sociedad tolera e incluso admira, como la avaricia, la envidia y la soberbia. Y la conclusión: todas estas maldades de dentro salen, y contaminan al hombre. El problema del hombre no está fuera de él: en su ambiente, en su educación o en su economía, aunque todo eso influye. El problema está dentro. Por eso ninguna reforma exterior basta. Se pueden lavar las manos todos los días, y el corazón seguirá sucio."
+"La lista mezcla pecados que la sociedad condena, como homicidios y hurtos, con pecados que tolera e incluso admira, como la avaricia, la envidia y la soberbia. Y concluye: todas estas maldades de dentro salen, y contaminan al hombre. El problema del hombre no está fuera, en su ambiente o en su educación, aunque todo eso influya; está dentro. Por eso ninguna reforma exterior basta. Se pueden lavar las manos todos los días, y el corazón seguirá sucio. Y la lista empieza por los malos pensamientos: el pecado sale del corazón antes de salir por las manos."
 ],
 [
 "p",
-"Y Pablo, en Efesios dos, lleva el diagnóstico a su punto final. Escucha."
+"Y Pablo, en Efesios dos, lleva el diagnóstico a su punto final."
 ],
 [
 "q",
-"«Y él os dio vida a vosotros, cuando estabais muertos en vuestros delitos y pecados, en los cuales anduvisteis en otro tiempo, siguiendo la corriente de este mundo, conforme al príncipe de la potestad del aire, el espíritu que ahora opera en los hijos de desobediencia, entre los cuales también todos nosotros vivimos en otro tiempo en los deseos de nuestra carne, haciendo la voluntad de la carne y de los pensamientos, y éramos por naturaleza hijos de ira, lo mismo que los demás.» Así dice Efesios, capítulo dos, versículos uno al tres."
+"«Y él os dio vida a vosotros, cuando estabais muertos en vuestros delitos y pecados, en los cuales anduvisteis en otro tiempo, siguiendo la corriente de este mundo, conforme al príncipe de la potestad del aire, el espíritu que ahora opera en los hijos de desobediencia, entre los cuales también todos nosotros vivimos en otro tiempo en los deseos de nuestra carne, haciendo la voluntad de la carne y de los pensamientos, y éramos por naturaleza hijos de ira, lo mismo que los demás.» Efesios 2:1-3."
 ],
 [
 "p",
-"Cuando estabais muertos en vuestros delitos y pecados. Pablo no dice enfermos, ni débiles, ni confundidos; dice muertos. Y describe esa muerte como una vida activa: anduvisteis, siguiendo la corriente de este mundo, conforme al príncipe de la potestad del aire, haciendo la voluntad de la carne. El muerto espiritual camina, trabaja, se divierte, incluso es religioso; pero no tiene vida para Dios. Y éramos por naturaleza hijos de ira, lo mismo que los demás. Fíjate en el nosotros: Pablo se incluye. El apóstol no predica desde arriba; confiesa desde abajo. Y fíjate en que el versículo uno comienza con el remedio antes que el diagnóstico: y él os dio vida a vosotros. El que está muerto no puede resucitarse a sí mismo. Por eso necesitamos lo que estudiamos ayer: el Espíritu que regenera."
+"Pablo no dice enfermos, ni débiles, ni confundidos; dice muertos. Y describe esa muerte como una vida activa: anduvisteis, siguiendo la corriente de este mundo, conforme al príncipe de la potestad del aire, haciendo la voluntad de la carne. El muerto espiritual camina, trabaja y hasta es religioso, pero no tiene vida para Dios. Y éramos por naturaleza hijos de ira, lo mismo que los demás. Por naturaleza: no solo por lo que hicimos, sino por lo que éramos al nacer. Fíjate en el nosotros: Pablo se incluye. Y fíjate en los tres enemigos que el pasaje nombra: la corriente de este mundo, el príncipe de la potestad del aire, y los deseos de nuestra carne. El mundo, el diablo y la carne actúan sobre un corazón que ya está corrompido. Y fíjate, por último, en que el versículo uno comienza con el remedio antes que el diagnóstico: y él os dio vida a vosotros. El que está muerto no puede resucitarse a sí mismo. Por eso necesitamos lo que estudiamos ayer: el Espíritu que regenera."
 ],
 [
 "h",
@@ -334,19 +374,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque la paga del pecado es muerte, mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.» Así dice Romanos, capítulo seis, versículo veintitrés."
+"«Porque la paga del pecado es muerte, mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro.» Romanos 6:23."
 ],
 [
 "p",
-"La paga del pecado es muerte. Fíjate en la palabra paga. El pecado es un patrón que paga a sus empleados, y paga con exactitud. Lo prometió Dios en el huerto: el día que de él comieres, ciertamente morirás. Y la sentencia se pronunció después de la caída: polvo eres, y al polvo volverás. El polvo que recibió el aliento de Dios vuelve a ser polvo."
+"Fíjate en la palabra paga. La palabra griega, opsṓnia[19], designaba la ración o el salario que se pagaba a un soldado. El pecado paga a los suyos, y paga con exactitud. Lo prometió Dios en el huerto: el día que de él comieres, ciertamente morirás. Génesis 2:17. Y la sentencia se pronunció después de la caída: pues polvo eres, y al polvo volverás. Génesis 3:19. El polvo que recibió el aliento de Dios vuelve a ser polvo."
 ],
 [
 "p",
-"Pero la muerte de la que habla la Escritura tiene varias capas. Hay una muerte espiritual, que es la separación de Dios, y que comenzó el mismo día de la desobediencia: Adán se escondió. Isaías lo dice así: vuestras iniquidades han hecho división entre vosotros y vuestro Dios, y vuestros pecados han hecho ocultar de vosotros su rostro para no oír. Hay una muerte física, que es la separación del alma y del cuerpo, que vimos en Eclesiastés doce. Y hay una muerte eterna, que el Apocalipsis llama la muerte segunda, y que el Señor llamó destruir el alma y el cuerpo en el infierno. El pecado no es un asunto pequeño, porque su paga no es pequeña."
+"Pero la muerte de la que habla la Escritura tiene varias capas. Hay una muerte espiritual, que es la separación de Dios, y que comenzó el mismo día de la desobediencia: Adán se escondió. Isaías lo dice así: pero vuestras iniquidades han hecho división entre vosotros y vuestro Dios, y vuestros pecados han hecho ocultar de vosotros su rostro para no oír. Isaías 59:2. Hay una muerte física, que es la separación del alma y del cuerpo, que vimos en Eclesiastés doce. Y hay una muerte eterna, que el Apocalipsis llama la muerte segunda: Y la muerte y el Hades fueron lanzados al lago de fuego. Esta es la muerte segunda. Apocalipsis 20:14. El Señor la llamó destruir el alma y el cuerpo en el infierno."
 ],
 [
 "p",
-"Y sin embargo, el versículo no termina allí. Mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro. Fíjate en el contraste de las palabras. El pecado paga; Dios regala. La muerte se gana; la vida se recibe. Nadie puede ganar la vida eterna, como nadie puede evitar ganar la muerte. Y la dádiva está en Cristo Jesús, el Cordero que estudiamos hace dos días, que recibió en la cruz la paga que nosotros habíamos ganado."
+"Adán no murió físicamente el día que comió, pues vivió novecientos treinta años; pero ese mismo día murió en otro sentido: se escondió de Dios, fue echado del huerto, y quedó bajo la sentencia que un día se cumpliría en su cuerpo. Por eso Pablo dice de los efesios que estaban muertos en sus delitos mientras andaban en ellos."
+],
+[
+"p",
+"Pero el versículo no termina allí. Mas la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro. El pecado paga; Dios regala. La palabra griega de dádiva, járisma[20], viene de járis, gracia: es un don de gracia. La muerte se gana; la vida se recibe. Y la dádiva está en Cristo Jesús, el Cordero que recibió en la cruz la paga que nosotros habíamos ganado."
 ],
 [
 "h",
@@ -354,35 +398,39 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Volvamos, para terminar, a la casa del alfarero. La vasija se echó a perder en su mano; y volvió y la hizo otra vasija, según le pareció mejor hacerla. Esa es la esperanza del hombre caído: el alfarero no ha soltado el barro. Escucha cómo lo dice David en el Salmo ciento tres."
+"Volvamos a la casa del alfarero. La vasija se echó a perder en su mano; y volvió y la hizo otra vasija, según le pareció mejor hacerla. Esa es la esperanza del hombre caído: el alfarero no ha soltado el barro."
 ],
 [
 "q",
-"«Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen. Porque él conoce nuestra condición; Se acuerda de que somos polvo.» Así dice Salmos, capítulo ciento tres, versículos trece al catorce."
+"«Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen. Porque él conoce nuestra condición; Se acuerda de que somos polvo.» Salmos 103:13-14."
 ],
 [
 "p",
-"Como el padre se compadece de los hijos, se compadece Jehová de los que le temen. Porque él conoce nuestra condición; se acuerda de que somos polvo. La palabra condición es, en hebreo, de la misma raíz que el verbo formar de Génesis dos, siete: Dios conoce nuestra hechura, sabe de qué barro nos hizo. El que formó al hombre del polvo no se sorprende de su fragilidad. Y lo que en Génesis tres era una sentencia, polvo eres, en el Salmo ciento tres se convierte en un motivo de compasión: se acuerda de que somos polvo."
+"La palabra condición es, en hebreo, yétser, de la misma raíz que el verbo formar de Génesis dos, siete: Dios conoce nuestra hechura, sabe de qué barro nos hizo. Y lo que en Génesis tres era una sentencia, polvo eres, en el Salmo ciento tres se convierte en un motivo de compasión: se acuerda de que somos polvo."
 ],
 [
 "p",
-"Y Pablo, que conocía su propia debilidad, escribe: tenemos este tesoro en vasos de barro, para que la excelencia del poder sea de Dios, y no de nosotros. El creyente sigue siendo barro. Pero ahora es barro que lleva un tesoro, el conocimiento de la gloria de Dios en la faz de Jesucristo. La fragilidad ya no es una vergüenza, sino el lugar donde se muestra el poder de Dios."
+"Pero no confundamos la compasión con la indulgencia. El salmo dice que Jehová se compadece de los que le temen, y antes, que no ha hecho con nosotros conforme a nuestras iniquidades. La compasión de Dios no consiste en mirar el pecado como si fuera poca cosa, sino en haber provisto, en su Hijo, el perdón que el polvo no podía ganar. El salmo lo dice así: Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones. Salmos 103:12."
 ],
 [
 "p",
-"¿Qué hacemos con todo esto? La lección de hoy tiene un solo camino de salida, y David nos lo enseñó en el mismo Salmo cincuenta y uno. Después de confesar su pecado, no prometió portarse mejor. Pidió algo que solo Dios puede hacer. Escucha."
+"Y Pablo escribe: Pero tenemos este tesoro en vasos de barro, para que la excelencia del poder sea de Dios, y no de nosotros, 2 Corintios 4:7. El creyente sigue siendo barro, pero ahora lleva un tesoro, el conocimiento de la gloria de Dios en la faz de Jesucristo, como dice el versículo siguiente."
+],
+[
+"p",
+"La lección de hoy tiene un solo camino de salida, y David nos lo enseñó en el mismo Salmo cincuenta y uno. Después de confesar su pecado, pidió algo que solo Dios puede hacer. Escucha."
 ],
 [
 "q",
-"«Crea en mí, oh Dios, un corazón limpio, Y renueva un espíritu recto dentro de mí.» Así dice Salmos, capítulo cincuenta y uno, versículo diez."
+"«Crea en mí, oh Dios, un corazón limpio, Y renueva un espíritu recto dentro de mí.» Salmos 51:10."
 ],
 [
 "p",
-"Crea en mí, oh Dios, un corazón limpio. ¿Recuerdas la palabra crear en el día cinco? Es bará, hache mil doscientos cincuenta y cuatro, el verbo de Génesis uno, uno, que en su forma básica solo tiene a Dios como sujeto en la Escritura. David no pide a Dios que repare su corazón viejo, como quien remienda una vasija; le pide que haga lo que hizo en el principio: crear de la nada. Porque eso es lo que necesita un corazón engañoso y perverso: no una mejora, sino una creación nueva. Y eso es lo que Dios prometió por Ezequiel, y lo que el Espíritu hace en el nuevo nacimiento."
+"¿Recuerdas la palabra crear en el día cinco? Es bará[17], el verbo de Génesis uno, uno, que en su forma básica solo tiene a Dios como sujeto en la Escritura. David no pide que Dios remiende su corazón viejo; le pide que cree. Un corazón engañoso y perverso no necesita una mejora, sino una creación nueva. Y eso es lo que Dios prometió por Ezequiel: Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne. Ezequiel 36:26. Y lo que el Espíritu hace en el nuevo nacimiento, como enseñó el Señor a Nicodemo: lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es."
 ],
 [
 "p",
-"Aquí está la convicción y el llamado de la lección. Mientras escuchabas las tres palabras del pecado, quizá pensaste en otros. Pero la pregunta de Dios en el huerto es para ti: ¿dónde estás tú? No te escondas entre los árboles de tu religiosidad, de tus estudios bíblicos o de tus buenas obras. Sal a la luz, y di con David: contra ti, contra ti solo he pecado. Di con el publicano: Dios, sé propicio a mí, pecador. Y luego pide lo que solo Dios puede dar: crea en mí, oh Dios, un corazón limpio. El alfarero no ha soltado el barro. Y mañana veremos cómo un hombre torcido, rebelde y muerto puede ser declarado justo delante de Dios."
+"Mientras escuchabas las tres palabras del pecado, quizá pensaste en otros. Pero la pregunta de Dios en el huerto es para ti: ¿dónde estás tú? No te escondas entre los árboles de tu religiosidad o de tus buenas obras. Sal a la luz, y di con David: contra ti, contra ti solo he pecado. Di con el publicano: Dios, sé propicio a mí, pecador. Y luego pide lo que solo Dios puede dar: crea en mí, oh Dios, un corazón limpio. El alfarero no ha soltado el barro. Y mañana veremos cómo un hombre torcido, rebelde y muerto puede ser declarado justo delante de Dios."
 ],
 [
 "p",
@@ -390,15 +438,91 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Recapitulemos el camino de hoy. En la casa del alfarero, Jeremías aprendió que somos como el barro en la mano de Dios; y el verbo yatsár, formar como alfarero, es el mismo de Génesis dos, siete. El Salmo ocho pregunta qué es el hombre, y responde que es pequeño ante las estrellas y coronado de gloria; Hebreos dos muestra que el salmo se cumple en Jesús. El hombre es polvo, afár; recibe el aliento de Dios, neshamáh; y llega a ser alma viviente, néfesh; en la muerte, el polvo vuelve a la tierra y el espíritu vuelve a Dios. La imagen de Dios no se perdió por completo, pero quedó gravemente dañada, y se renueva en Cristo, la eikṓn de Dios. Dios hizo al hombre recto, pero ellos buscaron muchas perversiones, y la primera pregunta de Dios al pecador es: ¿dónde estás tú? Aprendimos tres palabras hebreas del pecado: jatá, errar el blanco; avón, iniquidad, lo torcido; y pésha, rebelión; y en griego hamartía y anomía. El pecado entró en el mundo por un hombre, Adán, y se transmite como pecado original, como confiesa el Salmo cincuenta y uno. Su raíz está en el corazón, engañoso más que todas las cosas, del cual salen todas las maldades. Estábamos muertos en delitos y pecados. La paga del pecado es muerte, espiritual, física y eterna; pero la dádiva de Dios es vida eterna en Cristo. Y Dios se acuerda de que somos polvo, y puede crear en nosotros un corazón limpio."
+"En la casa del alfarero aprendimos que somos barro en la mano de Dios, y que el verbo yatsár es el mismo de Génesis dos, siete. El Salmo ocho muestra al hombre pequeño ante las estrellas y coronado de gloria, y Hebreos dos lo cumple en Jesús. El hombre es polvo, afár, recibe el aliento, neshamáh, y llega a ser alma viviente, néfesh. La imagen de Dios no se perdió por completo, pero quedó gravemente dañada, y se renueva en Cristo, la imagen del Dios invisible. Dios hizo al hombre recto, pero ellos buscaron perversiones. El pecado es jatá, errar el blanco; avón, lo torcido; y pésha, rebelión. El pecado entró en el mundo por un hombre, Adán, y alcanza a todos como culpa imputada y corrupción heredada, como confiesa el Salmo cincuenta y uno. Su raíz está en el corazón engañoso. Estábamos muertos en delitos y pecados. Su paga es muerte; la dádiva de Dios es vida eterna en Cristo. Y Dios se acuerda de que somos polvo, y puede crear en nosotros un corazón limpio."
 ],
 [
 "h",
-"Repaso"
+"Status quaestionis. El hombre entre el polvo y la imagen"
 ],
 [
 "p",
-"Ahora vamos a repasar lo aprendido. Te haré doce preguntas. Responde cada una en voz alta antes de escuchar la respuesta."
+"Conviene detenerse en la pregunta que ordena toda la doctrina del hombre: ¿qué es el hombre delante de Dios después de la caída? Las respuestas suelen inclinarse hacia uno de dos extremos. Un extremo mira solo el polvo y la culpa, y describe al hombre como si no quedara en él nada de la obra buena de Dios; el otro mira solo la imagen y la dignidad, y describe el pecado como una debilidad, una falta de educación o un defecto de las circunstancias. La Escritura no permite ninguno de los dos. Dice que el hombre fue hecho recto, a imagen de Dios, coronado de gloria y de honra; y dice también que todo designio de los pensamientos de su corazón es de continuo solamente el mal, que el corazón es engañoso más que todas las cosas, y que estábamos muertos en delitos y pecados."
+],
+[
+"p",
+"El hilo que hemos seguido hoy une las dos afirmaciones sin sacrificar ninguna. El alfarero formó una vasija buena; la vasija se echó a perder en su mano, no porque el barro fuera malo al salir de las manos de Dios, sino porque buscó muchas perversiones; y la mano del alfarero no soltó el barro. Por eso la antropología bíblica se estudia siempre en cuatro estados que la historia de la redención va mostrando: el hombre creado recto, el hombre caído, el hombre redimido en Cristo, y el hombre glorificado, cuando llevaremos la imagen del celestial. Quien habla del hombre caído como si todavía fuera el hombre recto, predica un evangelio de mejoras. Quien habla del hombre redimido como si todavía estuviera muerto, olvida que Dios le dio vida. Y quien habla del hombre glorificado como si ya lo estuviera, desprecia la esperanza de la resurrección."
+],
+[
+"h",
+"Distingo doctoral. Culpa imputada y corrupción heredada"
+],
+[
+"p",
+"Dentro de lo que hemos llamado pecado original conviene distinguir dos realidades que la Escritura enseña juntas, pero que no son idénticas. La primera es la culpa imputada. Imputar significa poner en la cuenta de alguien, como veremos mañana con el verbo logízomai. Romanos cinco dice que por la transgresión de uno vino la condenación a todos los hombres, y que por la desobediencia de un hombre los muchos fueron constituidos pecadores. La condenación no espera a que cada uno repita el pecado de Adán: viene por la transgresión de uno, porque Adán fue la cabeza de la humanidad. A esto llamamos culpa imputada: la responsabilidad del acto de Adán puesta en la cuenta de su descendencia."
+],
+[
+"p",
+"La segunda es la corrupción heredada. Es la naturaleza torcida con la que nacemos, la inclinación del corazón que Génesis describe antes y después del diluvio: Y vio Jehová que la maldad de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal. Génesis 6:5. Y después del diluvio: porque el intento del corazón del hombre es malo desde su juventud; Génesis 8:21. En los dos textos, la palabra hebrea que nuestra Biblia traduce designio e intento es yétser, la misma que en el Salmo ciento tres significa nuestra hechura. Lo que el alfarero formó recto, el corazón caído lo inclina al mal desde la juventud. David lo confiesa: en maldad he sido formado. Y Pablo lo llama ser por naturaleza hijos de ira."
+],
+[
+"p",
+"¿Por qué importa el distingo? Porque cada una de las dos realidades pide un aspecto distinto de la obra de Cristo. La culpa pide perdón y una justicia que se nos cuente; por eso mañana estudiaremos la justificación. La corrupción pide un corazón nuevo y una vida nueva; por eso ayer estudiamos la regeneración por el Espíritu, y más adelante estudiaremos la santificación. Quien solo ve la culpa, reduce la salvación a un cambio de situación legal y olvida que el corazón necesita ser creado de nuevo. Quien solo ve la corrupción, reduce la salvación a una mejora interior y olvida que hay una condenación que solo puede quitar una sentencia del Juez. El evangelio responde a las dos: Dios justifica al impío por la justicia de Cristo, y crea en él un corazón limpio por su Espíritu."
+],
+[
+"p",
+"Hay otro distingo necesario. Que la culpa de Adán se nos impute no significa que nuestros pecados propios no cuenten. Cada uno responderá por sus propias obras delante de Dios. La imputación de la culpa de Adán explica por qué la muerte reinó aun en los que no pecaron a la manera de Adán; no excusa a nadie de sus propias rebeliones. Y, por último, que nazcamos con una naturaleza corrompida no significa que Dios sea el autor de esa corrupción. Dios hizo al hombre recto; ellos buscaron muchas perversiones. La corrupción se hereda de Adán; no se recibe de las manos del alfarero."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"Muertos, no solo enfermos"
+],
+[
+"p",
+"De la expresión muertos en vuestros delitos y pecados depende cómo entendemos la gracia. Si el pecador estuviera solo enfermo o desorientado, bastarían una medicina o una enseñanza. Pero si está muerto, ninguna ayuda exterior le sirve: necesita que alguien le dé vida. Y Pablo dice precisamente eso: Pero Dios, que es rico en misericordia, por su gran amor con que nos amó, aun estando nosotros muertos en pecados, nos dio vida juntamente con Cristo (por gracia sois salvos), Efesios 2:4-5. El sujeto de la salvación es Dios; el verbo es dar vida; el estado del hombre es estar muerto."
+],
+[
+"p",
+"Esto no significa que el pecador no tenga voluntad; la usa, pero conforme a su naturaleza. El Señor lo dijo a Nicodemo: lo que es nacido de la carne, carne es. Pablo lo dice de otra manera: Y yo sé que en mí, esto es, en mi carne, no mora el bien; porque el querer el bien está en mí, pero no el hacerlo. Romanos 7:18. Y en el capítulo ocho: Por cuanto los designios de la carne son enemistad contra Dios; porque no se sujetan a la ley de Dios, ni tampoco pueden; y los que viven según la carne no pueden agradar a Dios. Romanos 8:7-8. No se sujetan, ni tampoco pueden. La incapacidad no es falta de oportunidades, sino enemistad del corazón."
+],
+[
+"p",
+"Por eso la gracia que salva no es solo un perdón ofrecido a quien quiera tomarlo, como si el muerto pudiera levantarse para tomarlo. Es una gracia que da vida, que abre los ojos, que quita el corazón de piedra. Y cuando el Espíritu da vida, el hombre cree, se arrepiente y viene a Cristo de verdad, con su propia voluntad, pero con una voluntad que Dios ha renovado. Así se entiende la palabra de Ezequiel: os daré corazón nuevo. Y así se entiende la oración de David: crea en mí, oh Dios, un corazón limpio. El que pide eso ya reconoce que no puede limpiarse solo."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: conócete delante del alfarero, que te formó del polvo, sopló en tu nariz aliento de vida y te hizo a su imagen; la grandeza que tienes no es tuya, y la fragilidad que llevas no lo sorprende, porque él conoce nuestra condición y se acuerda de que somos polvo."
+],
+[
+"p",
+"Convicción de pecado: deja que las tres palabras de Éxodo treinta y cuatro te examinen, para que veas en qué has errado el blanco de la gloria de Dios, en qué estás torcido por dentro y en qué te has rebelado contra tu Rey; y no culpes a la mujer, a la serpiente ni a las circunstancias, como hizo Adán entre los árboles."
+],
+[
+"p",
+"Arrepentimiento: sal de tu escondite cuando oigas la pregunta ¿dónde estás tú?, y di con David: contra ti, contra ti solo he pecado; el remordimiento se queda en el daño causado, pero el arrepentimiento mira el rostro de Dios ofendido y vuelve a él."
+],
+[
+"p",
+"Conversión: no intentes remendar la vasija; pide lo que solo Dios puede hacer, crea en mí, oh Dios, un corazón limpio, y ven al Cordero que cargó la iniquidad, la rebelión y el pecado de todos nosotros."
+],
+[
+"p",
+"Mantenerse firme: recuerda que sigues siendo vaso de barro, y que el tesoro que llevas es de Dios; por eso no te gloríes en ti mismo, no desprecies a ningún hombre hecho a imagen de Dios, y espera la resurrección en que llevarás la imagen del celestial."
+],
+[
+"h",
+"Repaso de la lección"
+],
+[
+"p",
+"Te haré doce preguntas. Responde cada una en voz alta antes de escuchar la respuesta."
 ],
 [
 "p",
@@ -438,7 +562,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Décima pregunta. ¿Qué es el pecado original, según Pearlman? Respuesta: la inclinación a pecar que Adán transmitió a sus descendientes, la desventaja espiritual y moral con que todos nacen."
+"Décima pregunta. ¿Qué dos cosas distinguimos dentro del pecado original? Respuesta: la culpa imputada, la condenación que vino a todos por la transgresión de Adán; y la corrupción heredada, la naturaleza inclinada al mal con que todos nacemos."
 ],
 [
 "p",
@@ -474,15 +598,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
-"La vigésima tercera lección estudió al hombre y al pecado bajo dos palabras: polvo y aliento. En la casa del alfarero aprendimos el verbo yatsár, hache tres mil trescientos treinta y cinco, formar como alfarero, el mismo de Génesis dos, siete; y en ese versículo estudiamos afár, hache seis mil ochenta y tres, polvo; neshamáh, hache cinco mil trescientos noventa y siete, aliento; y néfesh, hache cinco mil trescientos quince, ser viviente. Con el Salmo ocho y Hebreos dos vimos la pequeñez y la gloria del hombre, cumplidas en Jesús, y aprendimos que la imagen de Dios, herida por la caída, se renueva conforme a la eikṓn, ge mil quinientos cuatro, del Creador."
+"La vigésima tercera lección estudió al hombre y al pecado bajo dos palabras: polvo y aliento. En la casa del alfarero aprendimos el verbo yatsár[1], formar como alfarero, el mismo de Génesis dos, siete; y en ese versículo estudiamos afár[2], polvo; neshamáh[3], aliento; y néfesh[4], ser viviente. Con el Salmo ocho y Hebreos dos vimos la pequeñez y la gloria del hombre, cumplidas en Jesús, y aprendimos que la imagen de Dios, herida por la caída, se renueva conforme a la imagen, eikṓn[5], del Creador."
 ],
 [
 "p",
-"Después aprendimos el vocabulario del pecado: jatá, hache dos mil trescientos noventa y ocho, errar el blanco, como los honderos de Jueces veinte; avón, hache cinco mil setecientos setenta y uno, iniquidad; pésha, hache seis mil quinientos ochenta y ocho, rebelión; y en griego hamartánō, ge doscientos sesenta y cuatro, y anomía, ge cuatrocientos cincuenta y ocho. Por consiguiente, vimos que el pecado entró por un hombre, que su raíz está en el corazón, lev, hache tres mil ochocientos veinte, engañoso y perverso, que su paga es muerte, y que la esperanza del barro es que Dios se acuerda de que somos polvo y puede crear, bará, hache mil doscientos cincuenta y cuatro, un corazón limpio."
+"Después aprendimos el vocabulario del pecado: jatá[6], errar el blanco, como los honderos de Jueces veinte; avón[9], iniquidad; pésha[10], rebelión; y en griego hamartánō[7], y anomía[11]. Por consiguiente, vimos que el pecado entró por un hombre, que su raíz está en el corazón, lev[16], engañoso y perverso, que su paga es muerte, y que la esperanza del barro es que Dios se acuerda de que somos polvo y puede crear, bará[17], un corazón limpio."
 ],
 [
 "h",
@@ -494,67 +618,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué toda antropología que pierde una de las dos mitades del Salmo ocho se equivoca?"
+"Primera pregunta. ¿Por qué toda antropología que pierde una de las dos mitades del Salmo ocho se equivoca? Pausa para responder. Respuesta: porque si olvida que el hombre es pequeño, lo pone en el lugar de Dios; y si olvida que está coronado de gloria, lo trata como un animal o una máquina."
 ],
 [
 "p",
-"Respuesta: porque si olvida que el hombre es pequeño, lo pone en el lugar de Dios; y si olvida que está coronado de gloria, lo trata como un animal o una máquina."
+"Segunda pregunta. ¿Qué distingue al hombre de los animales en Génesis dos, si ambos son llamados néfesh jayyáh? Pausa para responder. Respuesta: el modo de su creación: Dios lo formó con sus manos y le sopló directamente aliento de vida, y lo hizo a su imagen."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué distingue al hombre de los animales en Génesis dos, si ambos son llamados néfesh jayyáh?"
+"Tercera pregunta. ¿Qué ilustra el ejemplo del tigre? Pausa para responder. Respuesta: que el hombre, aun caído, es testigo de su noble origen; a un tigre no se le pide que se comporte como tigre, pero al hombre sí se le pide que se comporte como hombre, porque sabe que ha caído."
 ],
 [
 "p",
-"Respuesta: el modo de su creación: Dios lo formó con sus manos y le sopló directamente aliento de vida, y lo hizo a su imagen."
+"Cuarta pregunta. ¿Qué enseña Génesis cinco, tres sobre la imagen de Dios después de la caída? Pausa para responder. Respuesta: que Adán engendró a Set a su propia semejanza; la imagen se transmite, pero herida, como en un espejo roto."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué ilustra Pearlman con el ejemplo del tigre?"
+"Quinta pregunta. ¿Por qué no basta definir el pecado como errar el blanco? Pausa para responder. Respuesta: porque la Escritura también lo llama avón, iniquidad, lo torcido por dentro, y pésha, rebelión contra el Rey; el pecado es falla, deformación y rebelión."
 ],
 [
 "p",
-"Respuesta: que el hombre, aun caído, es testigo de su noble origen; a un tigre no se le pide que se comporte como tigre, pero al hombre sí se le pide que se comporte como hombre, porque sabe que ha caído."
+"Sexta pregunta. ¿Qué significa, en hebreo, que Dios perdona la iniquidad, según Éxodo treinta y cuatro y el Salmo treinta y dos? Pausa para responder. Respuesta: el verbo es nasá, levantar y cargar; ser perdonado es que otro levante y cargue tu pecado, como el macho cabrío del día de la expiación."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué enseña Génesis cinco, tres sobre la imagen de Dios después de la caída?"
+"Séptima pregunta. ¿Qué responde Pablo a quien dice que es injusto que suframos por el pecado de Adán? Pausa para responder. Respuesta: que el mismo principio de representación por el que caímos en Adán es el que nos salva en Cristo, el segundo Adán: por la obediencia de uno, los muchos serán constituidos justos."
 ],
 [
 "p",
-"Respuesta: que Adán engendró a Set a su propia semejanza; la imagen se transmite, pero herida, como en un espejo roto."
-],
-[
-"p",
-"Quinta pregunta. ¿Por qué no basta definir el pecado como errar el blanco?"
-],
-[
-"p",
-"Respuesta: porque la Escritura también lo llama avón, iniquidad, lo torcido por dentro, y pésha, rebelión contra el Rey; el pecado es falla, deformación y rebelión."
-],
-[
-"p",
-"Sexta pregunta. ¿Qué significa, en hebreo, que Dios perdona la iniquidad, según Éxodo treinta y cuatro y el Salmo treinta y dos?"
-],
-[
-"p",
-"Respuesta: el verbo es nasá, levantar y cargar; ser perdonado es que otro levante y cargue tu pecado, como el macho cabrío del día de la expiación."
-],
-[
-"p",
-"Séptima pregunta. ¿Qué responde Pablo a quien dice que es injusto que suframos por el pecado de Adán?"
-],
-[
-"p",
-"Respuesta: que el mismo principio de representación por el que caímos en Adán es el que nos salva en Cristo, el segundo Adán: por la obediencia de uno, los muchos serán constituidos justos."
-],
-[
-"p",
-"Octava pregunta. ¿Qué diferencia hay entre remordimiento y arrepentimiento, según el Salmo cincuenta y uno?"
-],
-[
-"p",
-"Respuesta: el remordimiento lamenta el daño; el arrepentimiento ve el rostro de Dios ofendido y dice: contra ti, contra ti solo he pecado."
+"Octava pregunta. ¿Qué diferencia hay entre remordimiento y arrepentimiento, según el Salmo cincuenta y uno? Pausa para responder. Respuesta: el remordimiento lamenta el daño; el arrepentimiento ve el rostro de Dios ofendido y dice: contra ti, contra ti solo he pecado."
 ],
 [
 "p",
@@ -570,7 +662,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y descendí a casa del alfarero, y he aquí que él trabajaba sobre la rueda. Y la vasija de barro que él hacía se echó a perder en su mano; y volvió y la hizo otra vasija, según le pareció mejor hacerla.» Así dice Jeremías, capítulo dieciocho, versículos tres al cuatro."
+"«Y descendí a casa del alfarero, y he aquí que él trabajaba sobre la rueda. Y la vasija de barro que él hacía se echó a perder en su mano; y volvió y la hizo otra vasija, según le pareció mejor hacerla.» Jeremías 18:3-4."
 ],
 [
 "p",
@@ -602,11 +694,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Crea en mí, oh Dios, un corazón limpio, Y renueva un espíritu recto dentro de mí.» Así dice Salmos, capítulo cincuenta y uno, versículo diez."
+"«Crea en mí, oh Dios, un corazón limpio, Y renueva un espíritu recto dentro de mí.» Salmos 51:10."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
-]
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Hebreo yatsár, H3335. [2]: Hebreo afár, H6083. [3]: Hebreo neshamáh, H5397. [4]: Hebreo Néfesh, H5315. [5]: Griego eikṓn, G1504. [6]: Hebreo jatá, H2398. [7]: Griego hamartánō, G264. [8]: Griego hamartía, G266. [9]: Hebreo avón, H5771. [10]: Hebreo pésha, H6588. [11]: Griego anomía, G458. [12]: Griego opheílēma, G3783. [13]: Griego parakoḗ, G3876. [14]: Hebreo nasá, H5375. [15]: Hebreo kasáh, H3680. [16]: Hebreo lev, H3820. [17]: Hebreo bará, H1254. [18]: Hebreo yétser, H3336. [19]: Griego opsṓnion, G3800. [20]: Griego járisma, G5486."
+],
 ];
 export default bloques;
