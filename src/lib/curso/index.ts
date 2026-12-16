@@ -183,7 +183,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-21",
     "titulo": "He aquí el Cordero de Dios: la obra de Cristo",
     "versiculo": "El siguiente día vio Juan a Jesús que venía a él, y dijo: He aquí el Cordero de Dios, que quita el pecado del mundo.",
-    "intro": "Hace dos días, en la lección diecinueve, estudiamos la persona de Cristo. Aprendimos que el que dijo antes que Abraham fuese, yo soy, es verdadero Dios y verdadero hombre, una sola persona en dos naturalezas, y que precisamente por eso es el único mediador entre Dios y los hombres. Ayer dimos los primeros pasos en la predicación y repasamos los días once al veinte. Hoy abrimos la última serie de diez lecciones del módulo uno, y la abrimos con la pregunta que nace inevitablemente de la lección diecinueve. Si ya sabemos quién es Cristo, debemos preguntar ahora qué hizo Cristo. La persona y la obra no se pueden separar: el Hijo eterno no se hizo carne para ser admirado desde lejos, sino para hacer algo que ningún otro podía hacer. Él mismo lo dijo con palabras sencillas: el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos.",
+    "intro": "Hace dos días, en la lección diecinueve, estudiamos la persona de Cristo: el que dijo antes que Abraham fuese, yo soy, es verdadero Dios y verdadero hombre, una sola persona en dos naturalezas, y por eso el único mediador entre Dios y los hombres. Ayer dimos los primeros pasos en la predicación y repasamos los días once al veinte. Hoy abrimos el último tramo de diez lecciones del módulo uno con la pregunta que nace de la lección diecinueve: si ya sabemos quién es Cristo, debemos preguntar ahora qué hizo Cristo. La persona y la obra no se separan, porque el Hijo eterno no se hizo carne para ser contemplado desde lejos, sino para hacer lo que ningún otro podía hacer; y él mismo lo dijo: Porque el Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos. Marcos 10:45.",
     "cita": "Juan 1:29"
   },
   {
@@ -191,7 +191,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-22",
     "titulo": "El Espíritu de verdad: el Paráclito en la Escritura",
     "versiculo": "Pero cuando venga el Espíritu de verdad, él os guiará a toda la verdad; porque no hablará por su propia cuenta, sino que hablará todo lo que oyere, y os hará saber las cosas que habrán de venir.",
-    "intro": "Ayer estuvimos junto al Jordán y al pie de la cruz. Oímos a Juan el Bautista decir: he aquí el Cordero de Dios, que quita el pecado del mundo; y oímos al Cordero decir: consumado es. Aprendimos que la obra de Cristo está terminada, que nada se le puede añadir, y que el que murió vive siempre para interceder. Pero esa enseñanza deja abierta una pregunta muy práctica, que cualquier alumno honesto se hace tarde o temprano. Si la obra se consumó hace casi dos mil años, en una colina fuera de Jerusalén, ¿cómo llega hasta mí? ¿Cómo pasa lo que Cristo hizo allá y entonces a mi corazón aquí y ahora? ¿Cómo es que un hombre muerto en sus pecados llega a mirar al Cordero, a creer, a clamar Abba, Padre, y a vivir como redimido?",
+    "intro": "Ayer estuvimos junto al Jordán y al pie de la cruz. Oímos a Juan el Bautista decir: he aquí el Cordero de Dios, que quita el pecado del mundo; y oímos al Cordero decir: consumado es. Aprendimos que la obra de Cristo está terminada, que nada se le puede añadir, y que el que murió vive siempre para interceder. Pero esa enseñanza deja abierta una pregunta muy práctica, que cualquier alumno honesto se hace tarde o temprano: si la obra se consumó hace casi dos mil años, en una colina fuera de Jerusalén, ¿cómo llega hasta mí? ¿Cómo pasa lo que Cristo hizo allá y entonces a mi corazón, aquí y ahora? ¿Cómo es que un hombre muerto en sus pecados llega a mirar al Cordero, a creer, a clamar Abba, Padre, y a vivir como redimido?",
     "cita": "Juan 16:13"
   },
   {
@@ -199,7 +199,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-23",
     "titulo": "Polvo y aliento: el hombre y el pecado",
     "versiculo": "Crea en mí, oh Dios, un corazón limpio, Y renueva un espíritu recto dentro de mí.",
-    "intro": "En los dos últimos días hemos estudiado lo que Dios ha hecho por nosotros. El Hijo, como Cordero de Dios, consumó la obra en la cruz; el Espíritu de verdad la aplica en el corazón, convenciendo de pecado, regenerando, sellando y dando testimonio. Pero toda esa enseñanza supone una pregunta que todavía no hemos respondido con detalle: ¿quién es ese hombre por el cual el Cordero murió? ¿Qué es eso que el Cordero quita? ¿Y por qué el Espíritu tiene que convencer de pecado a un mundo que, en general, no se siente tan culpable?",
+    "intro": "En los dos últimos días hemos estudiado lo que Dios ha hecho por nosotros. El Hijo, como Cordero de Dios, consumó la obra en la cruz; el Espíritu de verdad la aplica en el corazón, convenciendo de pecado, regenerando, sellando y dando testimonio. Pero toda esa enseñanza supone una pregunta que todavía no hemos respondido con detalle: ¿quién es ese hombre por el cual el Cordero murió? ¿Qué es eso que el Cordero quita? ¿Y por qué el Espíritu tiene que convencer de pecado a un mundo que, en general, no se siente tan culpable? Nadie busca un Salvador mientras cree que no necesita salvación. Por eso la doctrina de hoy no es un paréntesis sombrío, sino la puerta por la que se entra al evangelio.",
     "cita": "Salmos 51:10"
   },
   {
@@ -207,7 +207,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-24",
     "titulo": "Justificados por la fe: la salvación que anuncia la Escritura",
     "versiculo": "Justificados, pues, por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo;",
-    "intro": "Ayer bajamos con Jeremías a la casa del alfarero y con Pablo hasta el fondo del corazón humano. Aprendimos que el hombre es polvo con aliento de Dios, creado recto, y que buscó muchas perversiones; que el pecado es falla, deformación y rebelión; que entró por un hombre y alcanzó a todos; que su raíz está en un corazón engañoso; y que su paga es la muerte. Si la lección de ayer fue una sala de hospital, la de hoy es la sala de un tribunal. Porque la pregunta que deja el diagnóstico del pecado no es solo cómo puede ser sanado el hombre, sino algo más urgente: cómo puede un culpable quedar en pie delante del Juez santo.",
+    "intro": "Ayer bajamos con Jeremías a la casa del alfarero y con Pablo hasta el fondo del corazón humano. Aprendimos que el hombre es polvo con aliento de Dios, creado recto, y que buscó muchas perversiones; que el pecado es falla, deformación y rebelión; que entró por un hombre y alcanzó a todos, como culpa imputada y como corrupción heredada; que su raíz está en un corazón engañoso; y que su paga es la muerte. Si la lección de ayer fue una sala de hospital, la de hoy es la sala de un tribunal. Porque la pregunta que deja el diagnóstico del pecado no es solo cómo puede ser sanado el hombre, sino algo más urgente: cómo puede un culpable quedar en pie delante del Juez santo.",
     "cita": "Romanos 5:1"
   },
   {
@@ -215,7 +215,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-25",
     "titulo": "Hebreo dos: las vocales, la raíz y una frase de Génesis",
     "versiculo": "Y creyó a Jehová, y le fue contado por justicia.",
-    "intro": "Ayer estuvimos en un tribunal. Escuchamos la pregunta de Job, ¿cómo se justificará el hombre con Dios?, y la respuesta que recorre toda la Escritura: Dios justifica al impío que cree, gratuitamente, por su gracia, a causa de Cristo. Y en el centro de esa respuesta encontramos un versículo del Génesis que el Nuevo Testamento cita tres veces: en Romanos cuatro, en Gálatas tres y en Santiago dos. Escúchalo otra vez.",
+    "intro": "Ayer nos detuvimos ante la pregunta de Job, ¿cómo se justificará el hombre con Dios?, y seguimos la respuesta que la Escritura da a lo largo de sus páginas: Dios justifica al impío que cree, por gracia, a causa de Cristo. En el centro de esa respuesta estaba un versículo del Génesis que los apóstoles citan tres veces, en Romanos cuatro, en Gálatas tres y en Santiago dos. Lo leímos en castellano, y quedó prometido que hoy volveríamos a él en la lengua en que fue escrito. Escúchalo una vez más.",
     "cita": "Génesis 15:6"
   },
   {
@@ -223,7 +223,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-26",
     "titulo": "Griego dos: el artículo, el caso y una frase de Juan",
     "versiculo": "aguardando la esperanza bienaventurada y la manifestación gloriosa de nuestro gran Dios y Salvador Jesucristo,",
-    "intro": "Ayer leímos en hebreo cinco palabras de Génesis: veheemín badonái, vayajshevéha lo tsedaqáh. Aprendimos las vocales por familias, la raíz y sus derivados, y las piezas pequeñas que el hebreo pega a sus palabras. Hoy haremos con el griego del Nuevo Testamento algo parecido. En el día seis conociste el alfabeto griego, oíste hablar de los casos, del artículo y del aspecto de los verbos, y leíste palabra por palabra Juan uno, uno. Allí aprendiste, entre otras cosas, por qué theós va sin artículo en la frase y el Verbo era Dios. Hoy vamos un paso más adentro.",
+    "intro": "Ayer leímos en hebreo cinco palabras de Génesis: veheemín badonái, vayajshevéha lo tsedaqáh. Aprendimos las vocales por familias, la raíz y sus derivados, y las piezas pequeñas que el hebreo pega a sus palabras, y vimos que toda esa gramática estaba al servicio de una sola frase sobre la justicia que Dios cuenta al que cree. Hoy haremos con el griego del Nuevo Testamento algo parecido. En el día seis conociste el alfabeto griego, oíste hablar de los casos, del artículo y del aspecto de los verbos, y leíste palabra por palabra Juan uno, uno. Allí aprendiste, entre otras cosas, por qué theós va sin artículo en la frase y el Verbo era Dios. Hoy vamos un paso más adentro.",
     "cita": "Tito 2:13"
   },
   {
@@ -231,7 +231,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-27",
     "titulo": "Yo seré vuestro Dios: los pactos de la Escritura",
     "versiculo": "De igual manera, después que hubo cenado, tomó la copa, diciendo: Esta copa es el nuevo pacto en mi sangre, que por vosotros se derrama.",
-    "intro": "En los últimos tres días hemos estado junto a Abraham. En el día veinticuatro lo vimos salir de su tienda a contar las estrellas, y oímos que creyó a Jehová, y le fue contado por justicia. En el veinticinco leímos esa frase en hebreo, palabra por palabra. Y ayer, al leer Juan uno, veintinueve, volvimos a escuchar el eco de Moriah, donde Abraham dijo: Dios se proveerá de cordero. Pero si sigues leyendo Génesis quince después del versículo seis, descubres que aquella noche no terminó con la fe de Abraham. Terminó con un pacto. Escucha.",
+    "intro": "En los últimos tres días hemos estado junto a Abraham: en el veinticuatro lo vimos creer a Jehová, y le fue contado por justicia; en el veinticinco leímos esa frase en hebreo; y en el veintiséis, al leer Juan uno, veintinueve, volvimos a escuchar el eco de Moriah. Si seguimos leyendo Génesis quince después del versículo seis, descubrimos que aquella noche no terminó con la fe de Abraham, sino con un pacto.",
     "cita": "Lucas 22:20"
   },
   {
@@ -247,7 +247,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-29",
     "titulo": "Pedid, y se os dará: la oración del que estudia",
     "versiculo": "Y yo os digo: Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
-    "intro": "Ayer seguimos la historia de la iglesia de Éfeso, y vimos que la primera iglesia perseveraba en cuatro cosas: en la doctrina de los apóstoles, en la comunión unos con otros, en el partimiento del pan y en las oraciones. Hoy nos detenemos en la cuarta. Y lo hacemos para cumplir una promesa. En el día veintidós, cuando estudiamos al Espíritu de verdad, escuchamos unas palabras del Señor Jesús en el evangelio de Lucas, y te dije que las estudiaríamos de nuevo en la lección sobre la oración. Ha llegado el día.",
+    "intro": "Ayer seguimos la historia de la iglesia de Éfeso, y vimos que la primera iglesia perseveraba en la doctrina de los apóstoles, en la comunión, en el partimiento del pan y en las oraciones. Hoy nos detenemos en la última. En el día veintidós, al estudiar al Espíritu de verdad, quedó dicho que volveríamos, en la lección sobre la oración, a unas palabras del Señor en Lucas. Ha llegado el día.",
     "cita": "Lucas 11:9"
   },
   {
@@ -255,7 +255,7 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-30",
     "titulo": "Repaso del módulo uno: lo que hemos puesto por cimiento",
     "versiculo": "Todo aquel que viene a mí, y oye mis palabras y las hace, os indicaré a quién es semejante. Semejante es al hombre que al edificar una casa, cavó y ahondó y puso el fundamento sobre la roca; y cuando vino una inundación, el río dio con ímpetu contra aquella casa, pero no la pudo mover, porque estaba fundada sobre la roca.",
-    "intro": "Hemos llegado al día treinta. Ayer estudiamos la oración del que estudia, y terminamos con tres verbos del Señor: pedid, buscad, llamad. Hoy cerramos el primer módulo de esta escuela. No vamos a abrir un tema nuevo. Vamos a mirar hacia atrás, al camino que hemos recorrido juntos durante treinta días, para ver qué hemos edificado, y para prepararte para el examen del módulo.",
+    "intro": "Hemos llegado al día treinta. Ayer estudiamos la oración del que estudia, y terminamos con tres verbos del Señor: pedid, buscad, llamad. Hoy cerramos el primer módulo, mirando hacia atrás para ver qué hemos edificado y para prepararte para el examen.",
     "cita": "Lucas 6:47-48"
   }
 ];
