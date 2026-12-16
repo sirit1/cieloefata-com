@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 11 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 11. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -14,11 +18,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Esa convicción tiene un nombre en la teología: la suficiencia de la Escritura. Los reformadores la resumieron en dos palabras latinas que ya conoces, sola Scriptura, la Escritura sola. Y la iglesia la confesó con palabras cuidadosas. La Confesión de Fe de Westminster, redactada en el siglo diecisiete por pastores y teólogos que conocían la Biblia de memoria, lo dice así en su primer capítulo: todo el consejo de Dios tocante a todas las cosas necesarias para su propia gloria y para la salvación, fe y vida del hombre, o está expresamente expuesto en las Escrituras, o se puede deducir de ellas por buena y necesaria consecuencia; y a esta revelación de su voluntad nada será añadido, ni por nuevas revelaciones del Espíritu, ni por las tradiciones de los hombres. Guarda esa frase, porque hoy la vamos a recorrer palabra por palabra con la Biblia abierta."
+"Esa convicción tiene un nombre en la teología: la suficiencia de la Escritura. Los reformadores la resumieron en dos palabras latinas que ya conoces, sola Scriptura, la Escritura sola. Y la iglesia la confesó con palabras cuidadosas. Una confesión histórica del siglo diecisiete, redactada por pastores y teólogos que conocían la Biblia de memoria, lo resume así: todo el consejo de Dios tocante a todas las cosas necesarias para su propia gloria y para la salvación, fe y vida del hombre, o está expresamente expuesto en las Escrituras, o se puede deducir de ellas por buena y necesaria consecuencia; y a esta revelación de su voluntad nada será añadido, ni por nuevas revelaciones del Espíritu, ni por las tradiciones de los hombres. Guarda esa frase, porque hoy la vamos a recorrer palabra por palabra con la Biblia abierta."
 ],
 [
 "p",
-"Esta doctrina no es una peculiaridad de esta escuela. Los seminarios de tradición bíblica e histórica la enseñan en su primer curso de teología sistemática, junto a otras tres propiedades de la Escritura: su autoridad, su necesidad y su claridad. Así lo presenta, por ejemplo, el programa de fundamentos teológicos del Seminario Teológico de Westminster, que se propone que el alumno sepa defender la autoridad, la suficiencia, la necesidad y la claridad de la Escritura. Hoy estudiaremos la suficiencia; mañana, la claridad; y las otras dos ya las vimos en los días dos y tres."
+"Esta doctrina no es una peculiaridad de esta escuela. Los seminarios de tradición bíblica e histórica la enseñan en su primer curso de teología sistemática, junto a otras tres propiedades de la Escritura: su autoridad, su necesidad y su claridad. Así lo presentan los programas serios de teología bíblica e histórica: el alumno debe saber defender la autoridad, la suficiencia, la necesidad y la claridad de la Escritura. Hoy estudiaremos la suficiencia; mañana, la claridad; y las otras dos ya las vimos en los días dos y tres."
 ],
 [
 "p",
@@ -34,19 +38,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En el año dieciocho de su reinado, Josías mandó reparar la casa de Jehová. Y en medio del polvo de la obra, entre los albañiles y los carpinteros, ocurrió algo que cambió la historia de la nación. Escucha."
-],
-[
-"q",
-"«Entonces dijo el sumo sacerdote Hilcías al escriba Safán: He hallado el libro de la ley en la casa de Jehová. E Hilcías dio el libro a Safán, y lo leyó.» Así dice segundo de Reyes, capítulo veintidós, versículo ocho."
+"En el año dieciocho de su reinado, Josías mandó reparar la casa de Jehová. Y en medio del polvo de la obra, entre los albañiles y los carpinteros, ocurrió algo que cambió la historia de la nación. Entonces dijo el sumo sacerdote Hilcías al escriba Safán: He hallado el libro de la ley en la casa de Jehová. E Hilcías dio el libro a Safán, y lo leyó. 2 Reyes 22:8."
 ],
 [
 "p",
-"Fíjate en la frase: he hallado el libro de la ley en la casa de Jehová. El libro no estaba en Babilonia ni en Egipto; estaba en la casa de Dios. Había estado allí todo el tiempo, sepultado bajo el descuido de generaciones. Nadie lo había destruido; simplemente nadie lo leía. Es posible tener la Biblia en la casa, en la iglesia y hasta en el púlpito, y haberla perdido. Y Safán el escriba hizo lo único que se puede hacer con un libro de Dios: lo leyó. Después lo llevó al rey y lo leyó delante de él."
+"en la frase: he hallado el libro de la ley en la casa de Jehová. El libro no estaba en Babilonia ni en Egipto; estaba en la casa de Dios. Había estado allí todo el tiempo, sepultado bajo el descuido de generaciones. Nadie lo había destruido; simplemente nadie lo leía. Es posible tener la Biblia en la casa, en la iglesia y hasta en el púlpito, y haberla perdido. Y Safán el escriba hizo lo único que se puede hacer con un libro de Dios: lo leyó. Después lo llevó al rey y lo leyó delante de él."
 ],
 [
 "q",
-"«Y cuando el rey hubo oído las palabras del libro de la ley, rasgó sus vestidos. Luego el rey dio orden al sacerdote Hilcías, a Ahicam hijo de Safán, a Acbor hijo de Micaías, al escriba Safán y a Asaías siervo del rey, diciendo: Id y preguntad a Jehová por mí, y por el pueblo, y por todo Judá, acerca de las palabras de este libro que se ha hallado; porque grande es la ira de Jehová que se ha encendido contra nosotros, por cuanto nuestros padres no escucharon las palabras de este libro, para hacer conforme a todo lo que nos fue escrito.» Así dice segundo de Reyes, capítulo veintidós, versículos once al trece."
+"«Y cuando el rey hubo oído las palabras del libro de la ley, rasgó sus vestidos. Luego el rey dio orden al sacerdote Hilcías, a Ahicam hijo de Safán, a Acbor hijo de Micaías, al escriba Safán y a Asaías siervo del rey, diciendo: Id y preguntad a Jehová por mí, y por el pueblo, y por todo Judá, acerca de las palabras de este libro que se ha hallado; porque grande es la ira de Jehová que se ha encendido contra nosotros, por cuanto nuestros padres no escucharon las palabras de este libro, para hacer conforme a todo lo que nos fue escrito» 2 Reyes 22:11-13."
 ],
 [
 "p",
@@ -54,23 +54,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y lo que siguió es todavía más instructivo. Josías no fabricó una reforma con ideas propias. Reunió a todo el pueblo, desde el más pequeño hasta el más grande, y leyó en sus oídos todas las palabras del libro del pacto. Escucha."
-],
-[
-"q",
-"«Y subió el rey a la casa de Jehová con todos los varones de Judá, y con todos los moradores de Jerusalén, con los sacerdotes y profetas y con todo el pueblo, desde el más chico hasta el más grande; y leyó, oyéndolo ellos, todas las palabras del libro del pacto que había sido hallado en la casa de Jehová. Y poniéndose el rey en pie junto a la columna, hizo pacto delante de Jehová, de que irían en pos de Jehová, y guardarían sus mandamientos, sus testimonios y sus estatutos, con todo el corazón y con toda el alma, y que cumplirían las palabras del pacto que estaban escritas en aquel libro. Y todo el pueblo confirmó el pacto.» Así dice segundo de Reyes, capítulo veintitrés, versículos dos al tres."
+"Y lo que siguió es todavía más instructivo. Josías no fabricó una reforma con ideas propias. Reunió a todo el pueblo, desde el más pequeño hasta el más grande, y leyó en sus oídos todas las palabras del libro del pacto. Y subió el rey a la casa de Jehová con todos los varones de Judá, y con todos los moradores de Jerusalén, con los sacerdotes y profetas y con todo el pueblo, desde el más chico hasta el más grande; y leyó, oyéndolo ellos, todas las palabras del libro del pacto que había sido hallado en la casa de Jehová. Y poniéndose el rey en pie junto a la columna, hizo pacto delante de Jehová, de que irían en pos de Jehová, y guardarían sus mandamientos, sus testimonios y sus estatutos, con todo el corazón y con toda el alma, y que cumplirían las palabras del pacto que estaban escritas en aquel libro. Y todo el pueblo confirmó el pacto. 2 Reyes 23:2-3."
 ],
 [
 "p",
-"Fíjate en el orden. Primero el libro fue leído; después el rey hizo pacto delante de Jehová de andar en pos de él; luego derribó los altares, quitó los ídolos, limpió el templo y celebró la pascua conforme a lo que estaba escrito. Todo lo que hizo tiene una sola medida: el libro. El texto repite una y otra vez la expresión conforme a lo escrito en el libro. La reforma de Josías fue profunda porque fue sencilla: no añadió nada a la palabra de Dios y no le quitó nada. La palabra le dio el diagnóstico, el remedio y el camino. Y el historiador sagrado resume su vida con estas palabras."
+"en el orden. Primero el libro fue leído; después el rey hizo pacto delante de Jehová de andar en pos de él; luego derribó los altares, quitó los ídolos, limpió el templo y celebró la pascua conforme a lo que estaba escrito. Todo lo que hizo tiene una sola medida: el libro. El texto repite una y otra vez la expresión conforme a lo escrito en el libro. La reforma de Josías fue profunda porque fue sencilla: no añadió nada a la palabra de Dios y no le quitó nada. La palabra le dio el diagnóstico, el remedio y el camino. Y el historiador sagrado resume su vida con estas palabras."
 ],
 [
 "q",
-"«No hubo otro rey antes de él, que se convirtiese a Jehová de todo su corazón, de toda su alma y de todas sus fuerzas, conforme a toda la ley de Moisés; ni después de él nació otro igual.» Así dice segundo de Reyes, capítulo veintitrés, versículo veinticinco."
+"«No hubo otro rey antes de él, que se convirtiese a Jehová de todo su corazón, de toda su alma y de todas sus fuerzas, conforme a toda la ley de Moisés; ni después de él nació otro igual» 2 Reyes 23:25."
 ],
 [
 "p",
-"No hubo otro rey antes de él que se convirtiese a Jehová de todo su corazón, de toda su alma y de todas sus fuerzas, conforme a toda la ley de Moisés. Fíjate en esas tres expresiones, que son las mismas del shemá que aprendimos en el día cinco: de todo tu corazón, de toda tu alma y con todas tus fuerzas. El libro hallado produjo en Josías exactamente lo que el libro manda. Esa es la suficiencia de la Escritura en acción: lo que Dios ha dicho basta para convertir a un hombre y para reformar a un pueblo."
+"No hubo otro rey antes de él que se convirtiese a Jehová de todo su corazón, de toda su alma y de todas sus fuerzas, conforme a toda la ley de Moisés. en esas tres expresiones, que son las mismas del shemá que aprendimos en el día cinco: de todo tu corazón, de toda tu alma y con todas tus fuerzas. El libro hallado produjo en Josías exactamente lo que el libro manda. Esa es la suficiencia de la Escritura en acción: lo que Dios ha dicho basta para convertir a un hombre y para reformar a un pueblo."
 ],
 [
 "p",
@@ -86,11 +82,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Escucha la segunda parte del salmo."
+"la segunda parte del salmo."
 ],
 [
 "q",
-"«La ley de Jehová es perfecta, que convierte el alma; El testimonio de Jehová es fiel, que hace sabio al sencillo. Los mandamientos de Jehová son rectos, que alegran el corazón; El precepto de Jehová es puro, que alumbra los ojos. El temor de Jehová es limpio, que permanece para siempre; Los juicios de Jehová son verdad, todos justos. Deseables son más que el oro, y más que mucho oro afinado; Y dulces más que miel, y que la que destila del panal. Tu siervo es además amonestado con ellos; En guardarlos hay grande galardón.» Así dice Salmos, capítulo diecinueve, versículos siete al once."
+"«La ley de Jehová es perfecta, que convierte el alma; El testimonio de Jehová es fiel, que hace sabio al sencillo. Los mandamientos de Jehová son rectos, que alegran el corazón; El precepto de Jehová es puro, que alumbra los ojos. El temor de Jehová es limpio, que permanece para siempre; Los juicios de Jehová son verdad, todos justos. Deseables son más que el oro, y más que mucho oro afinado; Y dulces más que miel, y que la que destila del panal. Tu siervo es además amonestado con ellos; En guardarlos hay grande galardón» Salmos 19:7-11."
 ],
 [
 "p",
@@ -98,27 +94,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La ley de Jehová es perfecta. Ley, en hebreo, es torá, hache ocho mil cuatrocientos cincuenta y uno, que el diccionario de Strong explica como un precepto o estatuto, especialmente el decálogo o el Pentateuco. Pero torá no significa solo ley en el sentido de un código penal; viene de una raíz que tiene que ver con enseñar, dirigir, señalar el camino. La torá de Jehová es su instrucción, su enseñanza. Y esa enseñanza es perfecta, en hebreo tamím, hache ocho mil quinientos cuarenta y nueve, que el diccionario de Strong explica como entero, completo, íntegro, en sentido literal, figurado o moral. Es la misma palabra que se usa para el cordero de la pascua, que debía ser sin defecto, y para Noé, que era perfecto en sus generaciones. Una cosa tamím es una cosa a la que no le falta nada. Spurgeon comenta este versículo con una frase que vale la pena escuchar despacio. Dice que en la palabra de Dios no hay redundancias ni omisiones, y añade, hablando del evangelio, que es perfecto en todas sus partes y perfecto como un todo, que es un crimen añadirle, una traición alterarlo y un delito grave quitarle algo. Y observa con asombro que David tenía en sus manos apenas una pequeña parte de las Escrituras, y la más histórica, y aun así la llamó perfecta. Si una porción era perfecta, ¿qué diremos nosotros, que tenemos el volumen completo, con los profetas, los evangelios y las cartas de los apóstoles?"
+"La ley de Jehová es perfecta. Ley, en hebreo, es torá[1], que en la concordancia de Strong se glosa como un precepto o estatuto, especialmente el decálogo o el Pentateuco. Pero torá no significa solo ley en el sentido de un código penal; viene de una raíz que tiene que ver con enseñar, dirigir, señalar el camino. La torá de Jehová es su instrucción, su enseñanza. Y esa enseñanza es perfecta, en hebreo tamím[2], que en la concordancia de Strong se glosa como entero, completo, íntegro, en sentido literal, figurado o moral. Es la misma palabra que se usa para el cordero de la pascua, que debía ser sin defecto, y para Noé, que era perfecto en sus generaciones. Una cosa tamím es una cosa a la que no le falta nada. Spurgeon comenta este versículo con una frase que vale la pena escuchar despacio. Dice que en la palabra de Dios no hay redundancias ni omisiones, y añade, hablando del evangelio, que es perfecto en todas sus partes y perfecto como un todo, que es un crimen añadirle, una traición alterarlo y un delito grave quitarle algo. Y observa con asombro que David tenía en sus manos apenas una pequeña parte de las Escrituras, y la más histórica, y aun así la llamó perfecta. Si una porción era perfecta, ¿qué diremos nosotros, que tenemos el volumen completo, con los profetas, los evangelios y las cartas de los apóstoles?"
 ],
 [
 "p",
-"Que convierte el alma. Convertir es shub, hache siete mil setecientos veinticinco, que el diccionario de Strong explica como volver atrás, regresar, en sentido literal o figurado. Es el verbo que los profetas usan para llamar al arrepentimiento: volveos a mí, dice Jehová. La palabra de Dios no se limita a informar al alma; la hace dar la vuelta. Toma a un hombre que camina de espaldas a Dios y lo pone de cara a él. Eso fue exactamente lo que le pasó a Josías: oyó el libro y se convirtió a Jehová de todo su corazón."
+"Que convierte el alma. Convertir es shub[3], que en la concordancia de Strong se glosa como volver atrás, regresar, en sentido literal o figurado. Es el verbo que los profetas usan para llamar al arrepentimiento: volveos a mí, dice Jehová. La palabra de Dios no se limita a informar al alma; la hace dar la vuelta. Toma a un hombre que camina de espaldas a Dios y lo pone de cara a él. Eso fue exactamente lo que le pasó a Josías: oyó el libro y se convirtió a Jehová de todo su corazón."
 ],
 [
 "p",
-"El testimonio de Jehová es fiel, que hace sabio al sencillo. Testimonio es edút, hache cinco mil setecientos quince, que el diccionario de Strong explica sencillamente como testimonio. Es la palabra que se usa para las tablas de la ley guardadas en el arca, llamada por eso el arca del testimonio. Dios da testimonio de sí mismo en su palabra. Y ese testimonio es fiel, una forma del verbo amán, hache quinientos treinta y nueve, que el diccionario de Strong explica como edificar o sostener, criar como un padre o una nodriza, y en sentido figurado ser firme o fiel. De esta raíz viene la palabra amén. El testimonio de Jehová es firme como un apoyo en el que puedes descargar todo tu peso. Y hace sabio al sencillo. Sencillo es petí, hache seis mil seiscientos doce, que el diccionario de Strong explica como necio, en el sentido de alguien fácil de seducir. El petí del libro de Proverbios es el joven ingenuo que se deja llevar por cualquiera, la puerta abierta a todo viento. La palabra de Dios toma a ese hombre sin defensas y lo hace sabio. No hace falta ser un genio para ser sabio según Dios; basta con ser enseñado por su testimonio."
+"El testimonio de Jehová es fiel, que hace sabio al sencillo. Testimonio es edút[4], que el diccionario de Strong explica sencillamente como testimonio. Es la palabra que se usa para las tablas de la ley guardadas en el arca, llamada por eso el arca del testimonio. Dios da testimonio de sí mismo en su palabra. Y ese testimonio es fiel, una forma del verbo amán[5], que en la concordancia de Strong se glosa como edificar o sostener, criar como un padre o una nodriza, y en sentido figurado ser firme o fiel. De esta raíz viene la palabra amén. El testimonio de Jehová es firme como un apoyo en el que puedes descargar todo tu peso. Y hace sabio al sencillo. Sencillo es petí[6], que en la concordancia de Strong se glosa como necio, en el sentido de alguien fácil de seducir. El petí del libro de Proverbios es el joven ingenuo que se deja llevar por cualquiera, la puerta abierta a todo viento. La palabra de Dios toma a ese hombre sin defensas y lo hace sabio. No hace falta ser un genio para ser sabio según Dios; basta con ser enseñado por su testimonio."
 ],
 [
 "p",
-"Fíjate en la progresión del salmo: la palabra convierte, hace sabio, alegra el corazón y alumbra los ojos. Toca la voluntad, el entendimiento, los afectos y la percepción. No hay parte del hombre que quede fuera de su alcance. Y David concluye que estas palabras son deseables más que el oro, y más que mucho oro afinado, y dulces más que miel, y que la que destila del panal. Y añade algo que no debemos pasar por alto: tu siervo es además amonestado con ellos; en guardarlos hay grande galardón. La palabra suficiente no solo consuela; también advierte."
+"en la progresión del salmo: la palabra convierte, hace sabio, alegra el corazón y alumbra los ojos. Toca la voluntad, el entendimiento, los afectos y la percepción. No hay parte del hombre que quede fuera de su alcance. Y David concluye que estas palabras son deseables más que el oro, y más que mucho oro afinado, y dulces más que miel, y que la que destila del panal. Y añade algo que no debemos pasar por alto: tu siervo es además amonestado con ellos; en guardarlos hay grande galardón. La palabra suficiente no solo consuela; también advierte."
 ],
 [
 "p",
-"Y el salmo termina con una oración que es el fruto natural de haber leído la ley perfecta. Escucha."
-],
-[
-"q",
-"«¿Quién podrá entender sus propios errores? Líbrame de los que me son ocultos. Preserva también a tu siervo de las soberbias; Que no se enseñoreen de mí; Entonces seré íntegro, y estaré limpio de gran rebelión. Sean gratos los dichos de mi boca y la meditación de mi corazón delante de ti, Oh Jehová, roca mía, y redentor mío.» Así dice Salmos, capítulo diecinueve, versículos doce al catorce."
+"Y el salmo termina con una oración que es el fruto natural de haber leído la ley perfecta. ¿Quién podrá entender sus propios errores? Líbrame de los que me son ocultos. Preserva también a tu siervo de las soberbias; Que no se enseñoreen de mí; Entonces seré íntegro, y estaré limpio de gran rebelión. Sean gratos los dichos de mi boca y la meditación de mi corazón delante de ti, Oh Jehová, roca mía, y redentor mío. Salmos 19:12-14."
 ],
 [
 "p",
@@ -130,15 +122,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En el día dos estudiamos segunda de Timoteo tres, dieciséis, y aprendimos que toda la Escritura es theópneustos, ge dos mil trescientos quince, soplada por Dios. Hoy vamos a leer el pasaje entero, porque su propósito no es solo afirmar el origen divino de la Escritura, sino su suficiencia. Pablo escribe desde la cárcel en Roma, poco antes de su muerte, y acaba de describir los tiempos peligrosos de los postreros días, en los que habrá hombres amadores de sí mismos, que tendrán apariencia de piedad pero negarán la eficacia de ella, y engañadores que irán de mal en peor. ¿Qué remedio le da a Timoteo para esos tiempos? Escucha."
-],
-[
-"q",
-"«Pero persiste tú en lo que has aprendido y te persuadiste, sabiendo de quién has aprendido; y que desde la niñez has sabido las Sagradas Escrituras, las cuales te pueden hacer sabio para la salvación por la fe que es en Cristo Jesús. Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia, a fin de que el hombre de Dios sea perfecto, enteramente preparado para toda buena obra.» Así dice segunda de Timoteo, capítulo tres, versículos catorce al diecisiete."
+"En el día dos estudiamos segunda de Timoteo tres, dieciséis, y aprendimos que toda la Escritura es theópneustos[7], soplada por Dios. Hoy vamos a leer el pasaje entero, porque su propósito no es solo afirmar el origen divino de la Escritura, sino su suficiencia. Pablo escribe desde la cárcel en Roma, poco antes de su muerte, y acaba de describir los tiempos peligrosos de los postreros días, en los que habrá hombres amadores de sí mismos, que tendrán apariencia de piedad pero negarán la eficacia de ella, y engañadores que irán de mal en peor. ¿Qué remedio le da a Timoteo para esos tiempos? Pero persiste tú en lo que has aprendido y te persuadiste, sabiendo de quién has aprendido; y que desde la niñez has sabido las Sagradas Escrituras, las cuales te pueden hacer sabio para la salvación por la fe que es en Cristo Jesús. Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia, a fin de que el hombre de Dios sea perfecto, enteramente preparado para toda buena obra. 2 Timoteo 3:14-17."
 ],
 [
 "p",
-"Fíjate primero en el versículo quince. Las Sagradas Escrituras te pueden hacer sabio para la salvación por la fe que es en Cristo Jesús. Timoteo las conocía desde niño, y en aquel tiempo eso significaba el Antiguo Testamento. Pues bien, Pablo dice que esas Escrituras bastaban para hacer sabio para la salvación. No dice que preparaban el camino para otra fuente que vendría después, sino que podían, tenían poder, para llevar a un hombre a la fe en Cristo Jesús. Si eso dice de la Escritura que Timoteo leía de niño, cuánto más de la Escritura completa, en la que el Nuevo Testamento ya ha sido añadido por los apóstoles."
+"primero en el versículo quince. Las Sagradas Escrituras te pueden hacer sabio para la salvación por la fe que es en Cristo Jesús. Timoteo las conocía desde niño, y en aquel tiempo eso significaba el Antiguo Testamento. Pues bien, Pablo dice que esas Escrituras bastaban para hacer sabio para la salvación. No dice que preparaban el camino para otra fuente que vendría después, sino que podían, tenían poder, para llevar a un hombre a la fe en Cristo Jesús. Si eso dice de la Escritura que Timoteo leía de niño, cuánto más de la Escritura completa, en la que el Nuevo Testamento ya ha sido añadido por los apóstoles."
 ],
 [
 "p",
@@ -146,11 +134,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Luego viene el versículo dieciséis, que ya conoces, con sus cuatro usos. La Escritura es útil, en griego ōphélimos, ge cinco mil seiscientos veinticuatro, que el diccionario de Strong explica como provechoso o servicial, ventajoso. Y es útil para cuatro cosas. Para enseñar, didaskalía, ge mil trescientos diecinueve, la instrucción, la doctrina; nos dice lo que es verdad. Para redargüir, que traduce élenjos, ge mil seiscientos cincuenta, que el diccionario de Strong explica como prueba, convicción; nos muestra dónde nos hemos apartado de la verdad. Para corregir, epanórthōsis, ge mil ochocientos ochenta y dos, que Strong explica como un enderezar de nuevo; nos dice cómo volver al camino. Y para instruir en justicia, paideía, ge tres mil ochocientos nueve, que Strong explica como tutela, educación o entrenamiento, y por implicación corrección disciplinaria; nos enseña a seguir andando en el camino. Matthew Henry lo resume con una frase muy feliz: nos instruye en lo que es verdadero, nos reprende por lo que está mal y nos dirige en lo que es bueno. Doctrina, reprensión, corrección y formación: ese es el ciclo completo de la vida cristiana, y la Escritura basta para cada una de sus etapas."
+"Luego viene el versículo dieciséis, que ya conoces, con sus cuatro usos. La Escritura es útil, en griego ōphélimos[8], que en la concordancia de Strong se glosa como provechoso o servicial, ventajoso. Y es útil para cuatro cosas. Para enseñar, didaskalía[9], la instrucción, la doctrina; nos dice lo que es verdad. Para redargüir, que traduce élenjos[10], que en la concordancia de Strong se glosa como prueba, convicción; nos muestra dónde nos hemos apartado de la verdad. Para corregir, epanórthōsis[11], que Strong glosa como un enderezar de nuevo; nos dice cómo volver al camino. Y para instruir en justicia, paideía[12], que Strong glosa como tutela, educación o entrenamiento, y por implicación corrección disciplinaria; nos enseña a seguir andando en el camino. Matthew Henry lo resume con una frase muy feliz: nos instruye en lo que es verdadero, nos reprende por lo que está mal y nos dirige en lo que es bueno. Doctrina, reprensión, corrección y formación: ese es el ciclo completo de la vida cristiana, y la Escritura basta para cada una de sus etapas."
 ],
 [
 "p",
-"Y ahora llegamos al versículo diecisiete, que es el corazón de la doctrina de hoy. A fin de que el hombre de Dios sea perfecto, enteramente preparado para toda buena obra. Aquí hay dos palabras griegas emparentadas que conviene escuchar con cuidado. Perfecto es ártios, ge setecientos treinta y nueve, que el diccionario de Strong explica como fresco, y por implicación completo. Es un adjetivo que describe algo ajustado, a punto, apto para su función, como una herramienta bien afilada o un instrumento bien afinado. Y enteramente preparado es exartízō, ge mil ochocientos veintidós, que Strong explica como terminar, completar, y en sentido figurado equipar plenamente. Es un verbo que en el griego de la época se usaba para un barco completamente aparejado para zarpar, o para un carro equipado para el viaje. El hombre de Dios, dice Pablo, sale de la Escritura con el equipo completo. No le falta ninguna pieza."
+"Y ahora llegamos al versículo diecisiete, que es el corazón de la doctrina de hoy. A fin de que el hombre de Dios sea perfecto, enteramente preparado para toda buena obra. Aquí hay dos palabras griegas emparentadas que conviene escuchar con cuidado. Perfecto es ártios[13], que en la concordancia de Strong se glosa como fresco, y por implicación completo. Es un adjetivo que describe algo ajustado, a punto, apto para su función, como una herramienta bien afilada o un instrumento bien afinado. Y enteramente preparado es exartízō[14], que Strong glosa como terminar, completar, y en sentido figurado equipar plenamente. Es un verbo que en el griego de la época se usaba para un barco completamente aparejado para zarpar, o para un carro equipado para el viaje. El hombre de Dios, dice Pablo, sale de la Escritura con el equipo completo. No le falta ninguna pieza."
 ],
 [
 "p",
@@ -170,15 +158,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a escuchar al Señor Jesús. En Lucas dieciséis cuenta la historia del rico y Lázaro. El rico vivía cada día en banquete con esplendidez; Lázaro, cubierto de llagas, yacía a su puerta deseando las migajas. Los dos mueren. Lázaro es llevado por los ángeles al seno de Abraham; el rico está en el Hades, en tormentos. Y en medio de su angustia, el rico hace una petición que parece compasiva: que Lázaro sea enviado a la casa de su padre, porque tiene cinco hermanos, para que les testifique, a fin de que no vengan ellos también a aquel lugar de tormento. Escucha la respuesta."
+"Ahora vamos a escuchar al Señor Jesús. En Lucas dieciséis cuenta la historia del rico y Lázaro. El rico vivía cada día en banquete con esplendidez; Lázaro, cubierto de llagas, yacía a su puerta deseando las migajas. Los dos mueren. Lázaro es llevado por los ángeles al seno de Abraham; el rico está en el Hades, en tormentos. Y en medio de su angustia, el rico hace una petición que parece compasiva: que Lázaro sea enviado a la casa de su padre, porque tiene cinco hermanos, para que les testifique, a fin de que no vengan ellos también a aquel lugar de tormento. la respuesta."
 ],
 [
 "q",
-"«Y Abraham le dijo: A Moisés y a los profetas tienen; óiganlos. El entonces dijo: No, padre Abraham; pero si alguno fuere a ellos de entre los muertos, se arrepentirán. Mas Abraham le dijo: Si no oyen a Moisés y a los profetas, tampoco se persuadirán aunque alguno se levantare de los muertos.» Así dice Lucas, capítulo dieciséis, versículos veintinueve al treinta y uno."
+"«Y Abraham le dijo: A Moisés y a los profetas tienen; óiganlos. El entonces dijo: No, padre Abraham; pero si alguno fuere a ellos de entre los muertos, se arrepentirán. Mas Abraham le dijo: Si no oyen a Moisés y a los profetas, tampoco se persuadirán aunque alguno se levantare de los muertos» Lucas 16:29-31."
 ],
 [
 "p",
-"A Moisés y a los profetas tienen; óiganlos. Fíjate en lo que el rico está pidiendo: una señal extraordinaria. Cree que si un muerto se aparece a sus hermanos, entonces sí se arrepentirán. Es la misma idea que muchos tienen hoy: si Dios me hablara con una voz audible, si viera un milagro, si tuviera una experiencia sobrenatural, entonces creería. Y la respuesta de Abraham, puesta por el Señor Jesús en esta historia, es terminante: si no oyen a Moisés y a los profetas, tampoco se persuadirán aunque alguno se levantare de los muertos."
+"A Moisés y a los profetas tienen; óiganlos. en lo que el rico está pidiendo: una señal extraordinaria. Cree que si un muerto se aparece a sus hermanos, entonces sí se arrepentirán. Es la misma idea que muchos tienen hoy: si Dios me hablara con una voz audible, si viera un milagro, si tuviera una experiencia sobrenatural, entonces creería. Y la respuesta de Abraham, puesta por el Señor Jesús en esta historia, es terminante: si no oyen a Moisés y a los profetas, tampoco se persuadirán aunque alguno se levantare de los muertos."
 ],
 [
 "p",
@@ -186,15 +174,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El Señor mismo vivió de este modo. Cuando el diablo lo tentó en el desierto, no respondió con una revelación nueva ni con una demostración de poder, sino con tres citas de Deuteronomio. Escrito está: no solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios, en Mateo cuatro, cuatro. Fíjate en la expresión toda palabra. El Hijo de Dios, lleno del Espíritu Santo, se defendió con la Escritura y le bastó. Si la Escritura bastó al Señor en el desierto, ¿cómo no nos va a bastar a nosotros?"
+"El Señor mismo vivió de este modo. Cuando el diablo lo tentó en el desierto, no respondió con una revelación nueva ni con una demostración de poder, sino con tres citas de Deuteronomio. Escrito está: no solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios, en Mateo cuatro, cuatro. en la expresión toda palabra. El Hijo de Dios, lleno del Espíritu Santo, se defendió con la Escritura y le bastó. Si la Escritura bastó al Señor en el desierto, ¿cómo no nos va a bastar a nosotros?"
 ],
 [
 "p",
-"Y el apóstol Pedro, que había visto al Señor transfigurado en el monte, que había oído la voz del cielo que decía este es mi Hijo amado, escribió al final de su vida unas palabras asombrosas. Escucha."
-],
-[
-"q",
-"«Tenemos también la palabra profética más segura, a la cual hacéis bien en estar atentos como a una antorcha que alumbra en lugar oscuro, hasta que el día esclarezca y el lucero de la mañana salga en vuestros corazones;» Así dice segunda de Pedro, capítulo uno, versículo diecinueve."
+"Y el apóstol Pedro, que había visto al Señor transfigurado en el monte, que había oído la voz del cielo que decía este es mi Hijo amado, escribió al final de su vida unas palabras asombrosas. Tenemos también la palabra profética más segura, a la cual hacéis bien en estar atentos como a una antorcha que alumbra en lugar oscuro, hasta que el día esclarezca y el lucero de la mañana salga en vuestros corazones; 2 Pedro 1:19."
 ],
 [
 "p",
@@ -202,11 +186,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y unos versículos antes, en el mismo capítulo, Pedro afirma algo que es la raíz de toda esta doctrina. Escucha."
-],
-[
-"q",
-"«Como todas las cosas que pertenecen a la vida y a la piedad nos han sido dadas por su divino poder, mediante el conocimiento de aquel que nos llamó por su gloria y excelencia,» Así dice segunda de Pedro, capítulo uno, versículo tres."
+"Y unos versículos antes, en el mismo capítulo, Pedro afirma algo que es la raíz de toda esta doctrina. Como todas las cosas que pertenecen a la vida y a la piedad nos han sido dadas por su divino poder, mediante el conocimiento de aquel que nos llamó por su gloria y excelencia, 2 Pedro 1:3."
 ],
 [
 "p",
@@ -222,11 +202,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«No añadiréis a la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordene.» Así dice Deuteronomio, capítulo cuatro, versículo dos."
+"«No añadiréis a la palabra que yo os mando, ni disminuiréis de ella, para que guardéis los mandamientos de Jehová vuestro Dios que yo os ordene» Deuteronomio 4:2."
 ],
 [
 "p",
-"No añadiréis a la palabra que yo os mando, ni disminuiréis de ella. Añadir es yasáf, hache tres mil doscientos cincuenta y cuatro, que el diccionario de Strong explica como añadir o aumentar, y disminuir es gará, hache mil seiscientos treinta y nueve, que explica como raspar, quitar, rebajar o retener. Fíjate en la imagen de raspar: es lo que hace quien rebaja una piedra o raspa una superficie hasta que desaparece algo de ella. Se peca contra la palabra de dos maneras: poniéndole encima lo que Dios no dijo, o raspándole lo que Dios dijo. Y las dos cosas son igualmente graves, porque las dos ponen al hombre por encima de Dios, como juez de lo que Dios debió haber dicho."
+"No añadiréis a la palabra que yo os mando, ni disminuiréis de ella. Añadir es yasáf[15], que en la concordancia de Strong se glosa como añadir o aumentar, y disminuir es gará[16], que explica como raspar, quitar, rebajar o retener. en la imagen de raspar: es lo que hace quien rebaja una piedra o raspa una superficie hasta que desaparece algo de ella. Se peca contra la palabra de dos maneras: poniéndole encima lo que Dios no dijo, o raspándole lo que Dios dijo. Y las dos cosas son igualmente graves, porque las dos ponen al hombre por encima de Dios, como juez de lo que Dios debió haber dicho."
 ],
 [
 "p",
@@ -234,7 +214,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Toda palabra de Dios es limpia; El es escudo a los que en él esperan. No añadas a sus palabras, para que no te reprenda, Y seas hallado mentiroso.» Así dice Proverbios, capítulo treinta, versículos cinco al seis."
+"«Toda palabra de Dios es limpia; El es escudo a los que en él esperan. No añadas a sus palabras, para que no te reprenda, Y seas hallado mentiroso» Proverbios 30:5-6."
 ],
 [
 "p",
@@ -246,11 +226,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Yo testifico a todo aquel que oye las palabras de la profecía de este libro: Si alguno añadiere a estas cosas, Dios traerá sobre él las plagas que están escritas en este libro. Y si alguno quitare de las palabras del libro de esta profecía, Dios quitará su parte del libro de la vida, y de la santa ciudad y de las cosas que están escritas en este libro.» Así dice Apocalipsis, capítulo veintidós, versículos dieciocho al diecinueve."
+"«Yo testifico a todo aquel que oye las palabras de la profecía de este libro: Si alguno añadiere a estas cosas, Dios traerá sobre él las plagas que están escritas en este libro. Y si alguno quitare de las palabras del libro de esta profecía, Dios quitará su parte del libro de la vida, y de la santa ciudad y de las cosas que están escritas en este libro» Apocalipsis 22:18-19."
 ],
 [
 "p",
-"Aunque estas palabras se refieren directamente al libro de la profecía del Apocalipsis, muchos intérpretes fieles han notado que no es casual que el último libro del canon termine con la misma advertencia con que Moisés entregó la ley. La revelación escrita se cierra con un sello solemne. Y el apóstol Judas lo dice de otro modo en su breve carta: os he escrito exhortándoos que contendáis ardientemente por la fe que ha sido una vez dada a los santos, en el versículo tres. Una vez es hápax, ge quinientos treinta, que el diccionario de Strong explica como una sola vez, en sentido numérico o concluyente. La fe fue entregada una vez para siempre. No se espera un segundo depósito que complete o corrija el primero."
+"Aunque estas palabras se refieren directamente al libro de la profecía del Apocalipsis, muchos intérpretes fieles han notado que no es casual que el último libro del canon termine con la misma advertencia con que Moisés entregó la ley. La revelación escrita se cierra con un sello solemne. Y el apóstol Judas lo dice de otro modo en su breve carta: os he escrito exhortándoos que contendáis ardientemente por la fe que ha sido una vez dada a los santos, en el versículo tres. Una vez es hápax[17], que en la concordancia de Strong se glosa como una sola vez, en sentido numérico o concluyente. La fe fue entregada una vez para siempre. No se espera un segundo depósito que complete o corrija el primero."
 ],
 [
 "p",
@@ -266,11 +246,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Mas si aun nosotros, o un ángel del cielo, os anunciare otro evangelio diferente del que os hemos anunciado, sea anatema. Como antes hemos dicho, también ahora lo repito: Si alguno os predica diferente evangelio del que habéis recibido, sea anatema.» Así dice Gálatas, capítulo uno, versículos ocho al nueve."
+"«Mas si aun nosotros, o un ángel del cielo, os anunciare otro evangelio diferente del que os hemos anunciado, sea anatema. Como antes hemos dicho, también ahora lo repito: Si alguno os predica diferente evangelio del que habéis recibido, sea anatema» Gálatas 1:8-9."
 ],
 [
 "p",
-"Sea anatema. Anatema es anáthema, ge trescientos treinta y uno, que el diccionario de Strong explica como algo puesto bajo prohibición religiosa, una persona o cosa excluida. Fíjate en que Pablo se incluye a sí mismo y hasta a un ángel del cielo. La autoridad no está en el mensajero, por grande que sea, sino en el mensaje que Dios ya dio. Si un ángel apareciera mañana con un evangelio diferente, la Escritura lo juzgaría a él, y no él a la Escritura. Así lo dice también el profeta Isaías: ¡a la ley y al testimonio! Si no dijeren conforme a esto, es porque no les ha amanecido, en Isaías ocho, veinte."
+"Sea anatema. Anatema es anáthema[18], que en la concordancia de Strong se glosa como algo puesto bajo prohibición religiosa, una persona o cosa excluida. Fíjate en que Pablo se incluye a sí mismo y hasta a un ángel del cielo. La autoridad no está en el mensajero, por grande que sea, sino en el mensaje que Dios ya dio. Si un ángel apareciera mañana con un evangelio diferente, la Escritura lo juzgaría a él, y no él a la Escritura. Así lo dice también el profeta Isaías: ¡a la ley y al testimonio! Si no dijeren conforme a esto, es porque no les ha amanecido, en Isaías ocho, veinte."
 ],
 [
 "h",
@@ -282,19 +262,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera distinción: la suficiencia de la Escritura no significa que la Biblia contenga todo el conocimiento humano. La Biblia no es un manual de química, de medicina ni de mecánica. Cuando decimos que es suficiente, decimos que lo es para su propósito: para la gloria de Dios y para la salvación, la fe y la vida del hombre, como dice la confesión. Un creyente puede y debe estudiar matemáticas, historia, lenguas y ciencias, como Daniel estudió las letras de los caldeos. Pero ninguna de esas ciencias le dirá cómo puede un pecador ser justificado delante de Dios. El obispo J. C. Ryle, en su libro Cristianismo práctico, lo dice con una fuerza que no se olvida: un hombre puede llegar al cielo sin dinero, sin educación, sin salud y sin amigos, pero sin el conocimiento de la Biblia nunca llegará allí."
+"Primera distinción: la suficiencia de la Escritura no significa que la Biblia contenga todo el conocimiento humano. La Biblia no es un manual de química, de medicina ni de mecánica. Cuando decimos que es suficiente, decimos que lo es para su propósito: para la gloria de Dios y para la salvación, la fe y la vida del hombre, como dice aquella confesión histórica. Un creyente puede y debe estudiar matemáticas, historia, lenguas y ciencias, como Daniel estudió las letras de los caldeos. Pero ninguna de esas ciencias le dirá cómo puede un pecador ser justificado delante de Dios. El obispo J. C. Ryle, en su libro Cristianismo práctico, lo dice con una fuerza que no se olvida: un hombre puede llegar al cielo sin dinero, sin educación, sin salud y sin amigos, pero sin el conocimiento de la Biblia nunca llegará allí"
 ],
 [
 "p",
-"Segunda distinción: la suficiencia de la Escritura no significa que no necesitemos maestros, pastores, comentarios ni libros. El mismo Nuevo Testamento dice que Cristo dio a la iglesia pastores y maestros para la edificación del cuerpo. Esta escuela existe precisamente porque creemos que la enseñanza ayuda a entender la Biblia. Pero los maestros no añaden revelación; explican la que ya existe. Su autoridad es derivada: vale en la medida en que dicen lo que el texto dice. Por eso los de Berea, que escucharon nada menos que al apóstol Pablo, escudriñaban cada día las Escrituras para ver si estas cosas eran así. Lo estudiaremos en el día trece."
+"Segunda distinción: la suficiencia de la Escritura no significa que no necesitemos maestros, pastores, comentarios ni libros. El mismo Nuevo Testamento dice que Cristo dio a la iglesia pastores y maestros para la edificación del cuerpo. Esta escuela existe precisamente porque creemos que la enseñanza ayuda a entender la Biblia. Pero los maestros no añaden revelación; explican la que ya existe. Su autoridad es derivada: vale en la medida en que dicen lo que el texto dice. Por eso los de Berea, que escucharon nada menos que al apóstol Pablo, escudriñaban cada día las Escrituras para ver si estas cosas eran así. Lo estudiaremos en el día trece"
 ],
 [
 "p",
-"Tercera distinción: la suficiencia de la Escritura no significa que el Espíritu Santo no sea necesario. Al contrario. La misma Confesión de Westminster, inmediatamente después de afirmar la suficiencia, añade que la iluminación interna del Espíritu de Dios es necesaria para que se entiendan de una manera salvadora las cosas reveladas en la palabra. El Espíritu no trae una palabra distinta de la Escritura; abre los ojos para ver lo que está en la Escritura. La palabra es la espada, y el Espíritu es quien la empuña, como dice Efesios seis: la espada del Espíritu, que es la palabra de Dios."
+"Tercera distinción: la suficiencia de la Escritura no significa que el Espíritu Santo no sea necesario. Al contrario. La misma confesión histórica, inmediatamente después de afirmar la suficiencia, añade que la iluminación interna del Espíritu de Dios es necesaria para que se entiendan de una manera salvadora las cosas reveladas en la palabra. El Espíritu no trae una palabra distinta de la Escritura; abre los ojos para ver lo que está en la Escritura. La palabra es la espada, y el Espíritu es quien la empuña, como dice Efesios seis: la espada del Espíritu, que es la palabra de Dios"
 ],
 [
 "p",
-"Cuarta distinción: la suficiencia de la Escritura no significa que cada detalle de la vida esté escrito con nombre y apellido. La Biblia no te dice qué carrera estudiar ni qué casa comprar. Pero sí te da todo lo necesario para decidir bien: te manda buscar primeramente el reino de Dios, casarte solamente en el Señor, trabajar con tus manos, no amar el dinero, pedir sabiduría, buscar el consejo de los sabios, y hacerlo todo para la gloria de Dios. Por eso la confesión habla de lo que está expresamente expuesto y de lo que se puede deducir por buena y necesaria consecuencia. Y añade que algunas circunstancias del culto y del gobierno de la iglesia, comunes a toda sociedad humana, se ordenan según la luz de la naturaleza y la prudencia cristiana, guardando siempre las reglas generales de la palabra. La hora del culto o el orden de las sillas no están en la Biblia, y no hace falta que estén."
+"Cuarta distinción: la suficiencia de la Escritura no significa que cada detalle de la vida esté escrito con nombre y apellido. La Biblia no te dice qué carrera estudiar ni qué casa comprar. Pero sí te da todo lo necesario para decidir bien: te manda buscar primeramente el reino de Dios, casarte solamente en el Señor, trabajar con tus manos, no amar el dinero, pedir sabiduría, buscar el consejo de los sabios, y hacerlo todo para la gloria de Dios. Por eso la confesión habla de lo que está expresamente expuesto y de lo que se puede deducir por buena y necesaria consecuencia. Y añade que algunas circunstancias del culto y del gobierno de la iglesia, comunes a toda sociedad humana, se ordenan según la luz de la naturaleza y la prudencia cristiana, guardando siempre las reglas generales de la palabra. La hora del culto o el orden de las sillas no están en la Biblia, y no hace falta que estén"
 ],
 [
 "p",
@@ -302,11 +282,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Las cosas secretas pertenecen a Jehová nuestro Dios; mas las reveladas son para nosotros y para nuestros hijos para siempre, para que cumplamos todas las palabras de esta ley.» Así dice Deuteronomio, capítulo veintinueve, versículo veintinueve."
+"«Las cosas secretas pertenecen a Jehová nuestro Dios; mas las reveladas son para nosotros y para nuestros hijos para siempre, para que cumplamos todas las palabras de esta ley» Deuteronomio 29:29."
 ],
 [
 "p",
-"Las cosas secretas pertenecen a Jehová nuestro Dios; mas las reveladas son para nosotros y para nuestros hijos para siempre. Secretas traduce una forma del verbo satár, hache cinco mil seiscientos cuarenta y uno, que el diccionario de Strong explica como esconder, cubriendo, en sentido literal o figurado; y reveladas traduce una forma de galá, hache mil quinientos cuarenta, que Strong explica como desnudar, descubrir. Hay cosas que Dios ha cubierto, y no nos corresponde destaparlas con especulaciones: el día exacto de la venida del Señor, los detalles de sus decretos eternos, las razones últimas de cada sufrimiento. Y hay cosas que Dios ha descubierto, y esas son nuestras y de nuestros hijos para siempre. Pero fíjate en el propósito: para que cumplamos todas las palabras de esta ley. Lo revelado no se nos dio para satisfacer la curiosidad, sino para obedecer. La suficiencia de la Escritura tiene, pues, dos caras: nos libra de la ansiedad de buscar fuera lo que Dios no ha dicho, y nos responsabiliza de lo que sí ha dicho. Nadie podrá excusarse ante Dios diciendo que no sabía, si tuvo una Biblia en la mano y no la abrió."
+"Las cosas secretas pertenecen a Jehová nuestro Dios; mas las reveladas son para nosotros y para nuestros hijos para siempre. Secretas traduce una forma del verbo satár[19], que en la concordancia de Strong se glosa como esconder, cubriendo, en sentido literal o figurado; y reveladas traduce una forma de galá[20], que Strong glosa como desnudar, descubrir. Hay cosas que Dios ha cubierto, y no nos corresponde destaparlas con especulaciones: el día exacto de la venida del Señor, los detalles de sus decretos eternos, las razones últimas de cada sufrimiento. Y hay cosas que Dios ha descubierto, y esas son nuestras y de nuestros hijos para siempre. Pero fíjate en el propósito: para que cumplamos todas las palabras de esta ley. Lo revelado no se nos dio para satisfacer la curiosidad, sino para obedecer. La suficiencia de la Escritura tiene, pues, dos caras: nos libra de la ansiedad de buscar fuera lo que Dios no ha dicho, y nos responsabiliza de lo que sí ha dicho. Nadie podrá excusarse ante Dios diciendo que no sabía, si tuvo una Biblia en la mano y no la abrió."
 ],
 [
 "h",
@@ -342,7 +322,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo, a quien constituyó heredero de todo, y por quien asimismo hizo el universo;» Así dice Hebreos, capítulo uno, versículos uno al dos."
+"«Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo, a quien constituyó heredero de todo, y por quien asimismo hizo el universo;» Hebreos 1:1-2."
 ],
 [
 "p",
@@ -366,7 +346,59 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso"
+"Status quaestionis. ¿Sola Scriptura contra la iglesia?"
+],
+[
+"p",
+"No. Sola Scriptura contra toda norma que pretenda igualar o superar a la Escritura en la conciencia. La iglesia es columna y baluarte de la verdad cuando sostiene lo recibido, no cuando inventa lo no escrito. Los maestros son dones de Cristo. El Espíritu ilumina. La suficiencia no despuebla la casa; la limpia de ídolos de revelación extra."
+],
+[
+"h",
+"Suficiencia y Cristo suficiente"
+],
+[
+"p",
+"La razón última de que la Escritura baste no es un culto al libro como objeto, sino el testimonio suficiente de un Salvador suficiente. Hebreos 1 afirma que Dios ha hablado en el Hijo. Colosenses afirma que en Él estamos completos. Quien busca otra revelación que obligue la conciencia como si Cristo y su evangelio escrito fueran poco, no ha medido al Hijo. La suficiencia de la Escritura y la suficiencia de Cristo se miran la una a la otra: el libro nos lleva al Señor, y el Señor confirma el libro."
+],
+[
+"h",
+"Distingo doctoral. Suficiente para qué, y no suficiente para qué"
+],
+[
+"p",
+"Conviene ahora tensar lo ya dicho, porque la suficiencia se predica con facilidad y se delimita con rareza. Suficiente no es un adjetivo vacío: es suficiente para un fin. El fin lo declara el mismo texto: para que el hombre de Dios sea perfecto, enteramente preparado para toda buena obra, y antes, para hacer sabio para la salvación por la fe que es en Cristo Jesús. Suficiente, por tanto, para conocer a Dios como Él se ha dado a conocer; para la fe que salva; para la vida que agrada; para la doctrina, la reprensión, la corrección y la instrucción en justicia. No suficiente para sustituir la medicina, ni la carpintería, ni el estudio de las lenguas, ni el oficio de los pastores y maestros que Cristo dio a su iglesia. Quien convierte la suficiencia en un biblicismo perezoso —«solo yo y mi Biblia, sin oír, sin aprender, sin ser corregido»— no ha entendido ártios ni exartízō: el equipo completo no anula la nave, ni la tripulación, ni el viento del Espíritu. Anula la pretensión de que falte otra revelación que obligue la conciencia."
+],
+[
+"p",
+"Hay, además, un abuso inverso: el que admite de labios la suficiencia y luego vive como si la Escritura fuera un depósito incompleto, esperando la voz nueva, el método nuevo, la clave secreta. Josías no esperó una segunda zarza; oyó el libro y rasgó los vestidos. El rico de la parábola pidió un muerto que hablara; Abraham le remite a Moisés y a los profetas. El distingo, pues, es este: la Escritura basta para su oficio, y su oficio es la gloria de Dios y la salvación, fe y vida del hombre; no basta como enciclopedia de todo saber humano, ni como excusa para despreciar los medios ordinarios, ni como licencia para añadir lo que Dios no ha dicho."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que ha hablado, y no se ha reservado lo necesario como un secreto de iniciados."
+],
+[
+"p",
+"Convicción de pecado: haber tenido el libro en la casa y haberlo perdido por descuido; haber buscado fuera lo que Él ya dijo."
+],
+[
+"p",
+"Arrepentimiento y conversión: volver, como Josías, no a una emoción, sino a lo escrito, y reformar la vida conforme a ello."
+],
+[
+"p",
+"Mantenerse firme: no añadir ni quitar; descansar en Cristo, la Palabra final, en quien estamos completos."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -454,7 +486,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -474,67 +506,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Cómo resume la Confesión de Westminster la suficiencia de la Escritura?"
+"Primera pregunta. ¿Cómo resume aquella confesión histórica del siglo diecisiete la suficiencia de la Escritura? Pausa para responder. Respuesta: todo el consejo de Dios sobre lo necesario para su gloria y para la salvación, fe y vida del hombre está expuesto en la Escritura o se deduce de ella por buena y necesaria consecuencia, y nada se le añadirá ni por nuevas revelaciones ni por tradiciones humanas."
 ],
 [
 "p",
-"Respuesta: todo el consejo de Dios sobre lo necesario para su gloria y para la salvación, fe y vida del hombre está expuesto en la Escritura o se deduce de ella por buena y necesaria consecuencia, y nada se le añadirá ni por nuevas revelaciones ni por tradiciones humanas."
+"Segunda pregunta. ¿Por qué Josías no necesitó una señal para saber que el libro era palabra de Dios? Pausa para responder. Respuesta: porque la palabra leída hizo su propia obra: lo convenció de pecado, le mostró la ira de Dios y lo llevó a humillarse y a obedecer."
 ],
 [
 "p",
-"Segunda pregunta. ¿Por qué Josías no necesitó una señal para saber que el libro era palabra de Dios?"
+"Tercera pregunta. ¿Qué significa que la ley de Jehová convierte el alma? Pausa para responder. Respuesta: que hace dar la vuelta al pecador, lo saca del camino que lleva de espaldas a Dios y lo pone de cara a él. El verbo es shub, volver."
 ],
 [
 "p",
-"Respuesta: porque la palabra leída hizo su propia obra: lo convenció de pecado, le mostró la ira de Dios y lo llevó a humillarse y a obedecer."
+"Cuarta pregunta. ¿Qué cuatro usos de la Escritura enseña segunda de Timoteo tres, dieciséis, según el resumen de Matthew Henry? Pausa para responder. Respuesta: nos instruye en lo que es verdadero, nos reprende por lo que está mal, nos corrige para volver al camino y nos forma en lo que es bueno."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué significa que la ley de Jehová convierte el alma?"
+"Quinta pregunta. Si alguien dice que creería si viera un milagro, ¿qué le responde Lucas dieciséis? Pausa para responder. Respuesta: que el que no oye a Moisés y a los profetas tampoco se persuadirá aunque alguno se levante de los muertos, porque el problema no es la falta de pruebas, sino la resistencia del corazón."
 ],
 [
 "p",
-"Respuesta: que hace dar la vuelta al pecador, lo saca del camino que lleva de espaldas a Dios y lo pone de cara a él. El verbo es shub, volver."
+"Sexta pregunta. ¿Por qué Pedro llama a la palabra profética más segura que su experiencia en el monte? Pausa para responder. Respuesta: porque la experiencia pasa y solo la conocen los que estuvieron allí, mientras que la palabra escrita permanece y está a disposición de todos."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué cuatro usos de la Escritura enseña segunda de Timoteo tres, dieciséis, según el resumen de Matthew Henry?"
+"Séptima pregunta. ¿La suficiencia de la Escritura significa que la Biblia dice qué carrera estudiar o con quién casarse por nombre? Pausa para responder. Respuesta: no. Da todos los principios, mandamientos y ejemplos necesarios para decidir de un modo que agrade a Dios, y lo demás se ordena con prudencia cristiana dentro de las reglas generales de la palabra."
 ],
 [
 "p",
-"Respuesta: nos instruye en lo que es verdadero, nos reprende por lo que está mal, nos corrige para volver al camino y nos forma en lo que es bueno."
-],
-[
-"p",
-"Quinta pregunta. Si alguien dice que creería si viera un milagro, ¿qué le responde Lucas dieciséis?"
-],
-[
-"p",
-"Respuesta: que el que no oye a Moisés y a los profetas tampoco se persuadirá aunque alguno se levante de los muertos, porque el problema no es la falta de pruebas, sino la resistencia del corazón."
-],
-[
-"p",
-"Sexta pregunta. ¿Por qué Pedro llama a la palabra profética más segura que su experiencia en el monte?"
-],
-[
-"p",
-"Respuesta: porque la experiencia pasa y solo la conocen los que estuvieron allí, mientras que la palabra escrita permanece y está a disposición de todos."
-],
-[
-"p",
-"Séptima pregunta. ¿La suficiencia de la Escritura significa que la Biblia dice qué carrera estudiar o con quién casarse por nombre?"
-],
-[
-"p",
-"Respuesta: no. Da todos los principios, mandamientos y ejemplos necesarios para decidir de un modo que agrade a Dios, y lo demás se ordena con prudencia cristiana dentro de las reglas generales de la palabra."
-],
-[
-"p",
-"Octava pregunta. ¿Cuál es la razón más profunda de la suficiencia de la Escritura?"
-],
-[
-"p",
-"Respuesta: que Dios ha dicho su palabra final en el Hijo, y la Escritura da testimonio suficiente de un Salvador suficiente, en quien estamos completos."
+"Octava pregunta. ¿Cuál es la razón más profunda de la suficiencia de la Escritura? Pausa para responder. Respuesta: que Dios ha dicho su palabra final en el Hijo, y la Escritura da testimonio suficiente de un Salvador suficiente, en quien estamos completos."
 ],
 [
 "h",
@@ -546,7 +546,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Entonces dijo el sumo sacerdote Hilcías al escriba Safán: He hallado el libro de la ley en la casa de Jehová. E Hilcías dio el libro a Safán, y lo leyó. Viniendo luego el escriba Safán al rey, dio cuenta al rey y dijo: Tus siervos han recogido el dinero que se halló en el templo, y lo han entregado en poder de los que hacen la obra, que tienen a su cargo el arreglo de la casa de Jehová. Asimismo el escriba Safán declaró al rey, diciendo: El sacerdote Hilcías me ha dado un libro. Y lo leyó Safán delante del rey. Y cuando el rey hubo oído las palabras del libro de la ley, rasgó sus vestidos.» Así dice segundo de Reyes, capítulo veintidós, versículos ocho al once."
+"«Entonces dijo el sumo sacerdote Hilcías al escriba Safán: He hallado el libro de la ley en la casa de Jehová. E Hilcías dio el libro a Safán, y lo leyó. Viniendo luego el escriba Safán al rey, dio cuenta al rey y dijo: Tus siervos han recogido el dinero que se halló en el templo, y lo han entregado en poder de los que hacen la obra, que tienen a su cargo el arreglo de la casa de Jehová. Asimismo el escriba Safán declaró al rey, diciendo: El sacerdote Hilcías me ha dado un libro. Y lo leyó Safán delante del rey. Y cuando el rey hubo oído las palabras del libro de la ley, rasgó sus vestidos» 2 Reyes 22:8-11."
 ],
 [
 "p",
@@ -574,11 +574,99 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«La ley de Jehová es perfecta, que convierte el alma; El testimonio de Jehová es fiel, que hace sabio al sencillo.» Así dice Salmos, capítulo diecinueve, versículo siete."
+"«La ley de Jehová es perfecta, que convierte el alma; El testimonio de Jehová es fiel, que hace sabio al sencillo» Salmos 19:7."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Hebreo torá, H8451."
+],
+[
+"p",
+"[2] Hebreo tamím, H8549."
+],
+[
+"p",
+"[3] Hebreo shub, H7725."
+],
+[
+"p",
+"[4] Hebreo edút, H5715."
+],
+[
+"p",
+"[5] Hebreo amán, H539."
+],
+[
+"p",
+"[6] Hebreo petí, H6612."
+],
+[
+"p",
+"[7] Griego theópneustos, G2315."
+],
+[
+"p",
+"[8] Griego ōphélimos, G5624."
+],
+[
+"p",
+"[9] Griego didaskalía, G1319."
+],
+[
+"p",
+"[10] Griego élenjos, G1650."
+],
+[
+"p",
+"[11] Griego epanórthōsis, G1882."
+],
+[
+"p",
+"[12] Griego paideía, G3809."
+],
+[
+"p",
+"[13] Griego ártios, G739."
+],
+[
+"p",
+"[14] Griego exartízō, G1822."
+],
+[
+"p",
+"[15] Hebreo yasáf, H3254."
+],
+[
+"p",
+"[16] Hebreo gará, H1639."
+],
+[
+"p",
+"[17] Griego hápax, G530."
+],
+[
+"p",
+"[18] Griego anáthema, G331."
+],
+[
+"p",
+"[19] Hebreo satár, H5641."
+],
+[
+"p",
+"[20] Hebreo galá, H1540."
 ]
 ];
 export default bloques;

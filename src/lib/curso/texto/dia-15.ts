@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 15 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 15. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -22,15 +26,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La carta a los Hebreos comienza con una frase que resume, en una sola línea, todo el Antiguo Testamento y su relación con el Nuevo. Escucha."
-],
-[
-"q",
-"«Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo, a quien constituyó heredero de todo, y por quien asimismo hizo el universo;» Así dice Hebreos, capítulo uno, versículos uno al dos."
+"La carta a los Hebreos comienza con una frase que resume, en una sola línea, todo el Antiguo Testamento y su relación con el Nuevo. Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo, a quien constituyó heredero de todo, y por quien asimismo hizo el universo; Hebreos 1:1-2."
 ],
 [
 "p",
-"Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas. Muchas veces es polymerōs, ge cuatro mil ciento ochenta y uno, que el diccionario de Strong explica como en muchas porciones, es decir, de manera variada en cuanto al tiempo y a los agentes, poco a poco. Y de muchas maneras es polytrópōs, ge cuatro mil ciento ochenta y siete, de muchas formas, de manera variada en cuanto al método. Las dos palabras describen perfectamente el Antiguo Testamento. Dios habló en muchas porciones: a Adán, a Noé, a Abraham, a Moisés, a Samuel, a David, a Isaías, a Malaquías, a lo largo de muchos siglos. Y habló de muchas maneras: por sueños y visiones, por la voz desde el monte, por leyes escritas en piedra, por historias, por cantos, por proverbios, por acciones simbólicas de los profetas."
+"Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas. Muchas veces es polymerōs[1], que en la concordancia de Strong se glosa como en muchas porciones, es decir, de manera variada en cuanto al tiempo y a los agentes, poco a poco. Y de muchas maneras es polytrópōs[2], de muchas formas, de manera variada en cuanto al método. Las dos palabras describen perfectamente el Antiguo Testamento. Dios habló en muchas porciones: a Adán, a Noé, a Abraham, a Moisés, a Samuel, a David, a Isaías, a Malaquías, a lo largo de muchos siglos. Y habló de muchas maneras: por sueños y visiones, por la voz desde el monte, por leyes escritas en piedra, por historias, por cantos, por proverbios, por acciones simbólicas de los profetas."
 ],
 [
 "p",
@@ -42,43 +42,39 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a escuchar cómo el propio Israel resumió su historia. Estamos en Jerusalén, hacia el año cuatrocientos cuarenta y cinco antes de Cristo, poco después de la gran lectura de la ley que estudiamos en el día doce. El pueblo se ha reunido en ayuno, vestido de cilicio, con tierra sobre sí. Han leído la ley durante la cuarta parte del día, y durante otra cuarta parte han confesado sus pecados. Y entonces los levitas se ponen en pie y elevan una oración que recorre toda la historia, desde la creación hasta el exilio. Es la oración más larga de la Biblia, y es un panorama completo del Antiguo Testamento en forma de alabanza y de confesión. Escucha el principio."
+"Ahora vamos a escuchar cómo el propio Israel resumió su historia. Estamos en Jerusalén, hacia el año cuatrocientos cuarenta y cinco antes de Cristo, poco después de la gran lectura de la ley que estudiamos en el día doce. El pueblo se ha reunido en ayuno, vestido de cilicio, con tierra sobre sí. Han leído la ley durante la cuarta parte del día, y durante otra cuarta parte han confesado sus pecados. Y entonces los levitas se ponen en pie y elevan una oración que recorre toda la historia, desde la creación hasta el exilio. Es la oración más larga de la Biblia, y es un panorama completo del Antiguo Testamento en forma de alabanza y de confesión. el principio."
 ],
 [
 "q",
-"«Tú solo eres Jehová; tú hiciste los cielos, y los cielos de los cielos, con todo su ejército, la tierra y todo lo que está en ella, los mares y todo lo que hay en ellos; y tú vivificas todas estas cosas, y los ejércitos de los cielos te adoran. Tú eres, oh Jehová, el Dios que escogiste a Abram, y lo sacaste de Ur de los caldeos, y le pusiste el nombre Abraham; y hallaste fiel su corazón delante de ti, e hiciste pacto con él para darle la tierra del cananeo, del heteo, del amorreo, del ferezeo, del jebuseo y del gergeseo, para darla a su descendencia; y cumpliste tu palabra, porque eres justo.» Así dice Nehemías, capítulo nueve, versículos seis al ocho."
+"«Tú solo eres Jehová; tú hiciste los cielos, y los cielos de los cielos, con todo su ejército, la tierra y todo lo que está en ella, los mares y todo lo que hay en ellos; y tú vivificas todas estas cosas, y los ejércitos de los cielos te adoran. Tú eres, oh Jehová, el Dios que escogiste a Abram, y lo sacaste de Ur de los caldeos, y le pusiste el nombre Abraham; y hallaste fiel su corazón delante de ti, e hiciste pacto con él para darle la tierra del cananeo, del heteo, del amorreo, del ferezeo, del jebuseo y del gergeseo, para darla a su descendencia; y cumpliste tu palabra, porque eres justo» Nehemías 9:6-8."
 ],
 [
 "p",
-"Tú solo eres Jehová; tú hiciste los cielos. Tú eres el Dios que escogiste a Abram. Hiciste pacto con él, y cumpliste tu palabra, porque eres justo. Fíjate en que la oración no empieza con Israel, sino con Dios. La historia del Antiguo Testamento no es, en primer lugar, la historia de un pueblo que buscó a Dios, sino la historia de un Dios que buscó a un pueblo. Y la palabra pacto, que aparece aquí, es berít, hache mil doscientos ochenta y cinco, que el diccionario de Strong explica como un convenio, un compromiso solemne, y añade que se llama así porque se hacía pasando entre las piezas de los animales sacrificados, como en Génesis quince. Esa palabra será el hilo de toda nuestra lección."
+"Tú solo eres Jehová; tú hiciste los cielos. Tú eres el Dios que escogiste a Abram. Hiciste pacto con él, y cumpliste tu palabra, porque eres justo. en que la oración no empieza con Israel, sino con Dios. La historia del Antiguo Testamento no es, en primer lugar, la historia de un pueblo que buscó a Dios, sino la historia de un Dios que buscó a un pueblo. Y la palabra pacto, que aparece aquí, es berít[3], que en la concordancia de Strong se glosa como un convenio, un compromiso solemne, y añade que se llama así porque se hacía pasando entre las piezas de los animales sacrificados, como en Génesis quince. Esa palabra será el hilo de toda nuestra lección."
 ],
 [
 "p",
-"Después, la oración recorre el éxodo, el mar Rojo, la columna de nube y de fuego, el monte Sinaí, el maná y el agua de la roca. Y luego viene un giro. Escucha."
+"Después, la oración recorre el éxodo, el mar Rojo, la columna de nube y de fuego, el monte Sinaí, el maná y el agua de la roca. Y luego viene un giro. Mas ellos y nuestros padres fueron soberbios, y endurecieron su cerviz, y no escucharon tus mandamientos. No quisieron oír, ni se acordaron de tus maravillas que habías hecho con ellos; antes endurecieron su cerviz, y en su rebelión pensaron poner caudillo para volverse a su servidumbre. Pero tú eres Dios que perdonas, clemente y piadoso, tardo para la ira, y grande en misericordia, porque no los abandonaste. Nehemías 9:16-17."
+],
+[
+"p",
+"Mas ellos y nuestros padres fueron soberbios, y endurecieron su cerviz. Pero tú eres Dios que perdonas, clemente y piadoso, tardo para la ira, y grande en misericordia. Clemente es jannún[4], lleno de gracia; piadoso es rajúm[5], compasivo, con entrañas de misericordia; y misericordia es jésed[6], que Strong glosa como bondad, y que en el Antiguo Testamento describe el amor leal de Dios hacia su pacto. Estas palabras vienen de Éxodo treinta y cuatro, cuando Dios proclamó su nombre ante Moisés, y se repiten por todo el Antiguo Testamento como un estribillo."
+],
+[
+"p",
+"Y la oración continúa: la conquista, la tierra fértil, las casas llenas de todo bien; y luego otra vez la rebelión, los enemigos, el clamor, los libertadores; y otra vez la paz, y otra vez el pecado. este resumen de siglos en dos versículos."
 ],
 [
 "q",
-"«Mas ellos y nuestros padres fueron soberbios, y endurecieron su cerviz, y no escucharon tus mandamientos. No quisieron oír, ni se acordaron de tus maravillas que habías hecho con ellos; antes endurecieron su cerviz, y en su rebelión pensaron poner caudillo para volverse a su servidumbre. Pero tú eres Dios que perdonas, clemente y piadoso, tardo para la ira, y grande en misericordia, porque no los abandonaste.» Así dice Nehemías, capítulo nueve, versículos dieciséis al diecisiete."
+"«Entonces los entregaste en mano de sus enemigos, los cuales los afligieron. Pero en el tiempo de su tribulación clamaron a ti, y tú desde los cielos los oíste; y según tu gran misericordia les enviaste libertadores para que los salvasen de mano de sus enemigos. Pero una vez que tenían paz, volvían a hacer lo malo delante de ti, por lo cual los abandonaste en mano de sus enemigos que los dominaron; pero volvían y clamaban otra vez a ti, y tú desde los cielos los oías y según tus misericordias muchas veces los libraste» Nehemías 9:27-28."
 ],
 [
 "p",
-"Mas ellos y nuestros padres fueron soberbios, y endurecieron su cerviz. Pero tú eres Dios que perdonas, clemente y piadoso, tardo para la ira, y grande en misericordia. Clemente es jannún, hache dos mil quinientos ochenta y siete, lleno de gracia; piadoso es rajúm, hache siete mil trescientos cuarenta y nueve, compasivo, con entrañas de misericordia; y misericordia es jésed, hache dos mil seiscientos diecisiete, que Strong explica como bondad, y que en el Antiguo Testamento describe el amor leal de Dios hacia su pacto. Estas palabras vienen de Éxodo treinta y cuatro, cuando Dios proclamó su nombre ante Moisés, y se repiten por todo el Antiguo Testamento como un estribillo."
-],
-[
-"p",
-"Y la oración continúa: la conquista, la tierra fértil, las casas llenas de todo bien; y luego otra vez la rebelión, los enemigos, el clamor, los libertadores; y otra vez la paz, y otra vez el pecado. Escucha este resumen de siglos en dos versículos."
+"Este es el patrón que se repite en todo el Antiguo Testamento: el pueblo peca, Dios lo entrega a sus enemigos, el pueblo clama, Dios envía un libertador, y el pueblo vuelve a pecar. Pero por encima de la infidelidad del pueblo está la fidelidad de Dios. cómo lo dice la oración."
 ],
 [
 "q",
-"«Entonces los entregaste en mano de sus enemigos, los cuales los afligieron. Pero en el tiempo de su tribulación clamaron a ti, y tú desde los cielos los oíste; y según tu gran misericordia les enviaste libertadores para que los salvasen de mano de sus enemigos. Pero una vez que tenían paz, volvían a hacer lo malo delante de ti, por lo cual los abandonaste en mano de sus enemigos que los dominaron; pero volvían y clamaban otra vez a ti, y tú desde los cielos los oías y según tus misericordias muchas veces los libraste.» Así dice Nehemías, capítulo nueve, versículos veintisiete al veintiocho."
-],
-[
-"p",
-"Este es el patrón que se repite en todo el Antiguo Testamento: el pueblo peca, Dios lo entrega a sus enemigos, el pueblo clama, Dios envía un libertador, y el pueblo vuelve a pecar. Pero por encima de la infidelidad del pueblo está la fidelidad de Dios. Escucha cómo lo dice la oración."
-],
-[
-"q",
-"«Les soportaste por muchos años, y les testificaste con tu Espíritu por medio de tus profetas, pero no escucharon; por lo cual los entregaste en mano de los pueblos de la tierra. Mas por tus muchas misericordias no los consumiste, ni los desamparaste; porque eres Dios clemente y misericordioso.» Así dice Nehemías, capítulo nueve, versículos treinta al treinta y uno."
+"«Les soportaste por muchos años, y les testificaste con tu Espíritu por medio de tus profetas, pero no escucharon; por lo cual los entregaste en mano de los pueblos de la tierra. Mas por tus muchas misericordias no los consumiste, ni los desamparaste; porque eres Dios clemente y misericordioso» Nehemías 9:30-31."
 ],
 [
 "p",
@@ -86,15 +82,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La oración de Nehemías nueve no es el único resumen inspirado de la historia de Israel. La Escritura misma vuelve una y otra vez a contar su propia historia, y conviene conocer esos resúmenes, porque son mapas dibujados por el Espíritu Santo. El Salmo setenta y ocho, de Asaf, recorre el éxodo, el desierto, la conquista y la elección de David, y explica para qué se cuenta la historia. Escucha."
-],
-[
-"q",
-"«El estableció testimonio en Jacob, Y puso ley en Israel, La cual mandó a nuestros padres Que la notificasen a sus hijos; Para que lo sepa la generación venidera, y los hijos que nacerán; Y los que se levantarán lo cuenten a sus hijos, A fin de que pongan en Dios su confianza, Y no se olviden de las obras de Dios; Que guarden sus mandamientos,» Así dice Salmos, capítulo setenta y ocho, versículos cinco al siete."
+"La oración de Nehemías nueve no es el único resumen inspirado de la historia de Israel. La Escritura misma vuelve una y otra vez a contar su propia historia, y conviene conocer esos resúmenes, porque son mapas dibujados por el Espíritu Santo. El Salmo setenta y ocho, de Asaf, recorre el éxodo, el desierto, la conquista y la elección de David, y explica para qué se cuenta la historia. El estableció testimonio en Jacob, Y puso ley en Israel, La cual mandó a nuestros padres Que la notificasen a sus hijos; Para que lo sepa la generación venidera, y los hijos que nacerán; Y los que se levantarán lo cuenten a sus hijos, A fin de que pongan en Dios su confianza, Y no se olviden de las obras de Dios; Que guarden sus mandamientos, Salmos 78:5-7."
 ],
 [
 "p",
-"Fíjate en las cuatro generaciones de este pasaje: los padres, los hijos, la generación venidera, y los hijos que nacerán. La historia sagrada se cuenta para que cada generación ponga en Dios su confianza, no se olvide de sus obras, y guarde sus mandamientos. El panorama del Antiguo Testamento no es un ejercicio de memoria histórica; es un medio para que la fe pase de padres a hijos."
+"en las cuatro generaciones de este pasaje: los padres, los hijos, la generación venidera, y los hijos que nacerán. La historia sagrada se cuenta para que cada generación ponga en Dios su confianza, no se olvide de sus obras, y guarde sus mandamientos. El panorama del Antiguo Testamento no es un ejercicio de memoria histórica; es un medio para que la fe pase de padres a hijos."
 ],
 [
 "p",
@@ -102,7 +94,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y él dijo: Varones hermanos y padres, oíd: El Dios de la gloria apareció a nuestro padre Abraham, estando en Mesopotamia, antes que morase en Harán, y le dijo: Sal de tu tierra y de tu parentela, y ven a la tierra que yo te mostraré.» Así dice Hechos, capítulo siete, versículos dos al tres."
+"«Y él dijo: Varones hermanos y padres, oíd: El Dios de la gloria apareció a nuestro padre Abraham, estando en Mesopotamia, antes que morase en Harán, y le dijo: Sal de tu tierra y de tu parentela, y ven a la tierra que yo te mostraré» Hechos 7:2-3."
 ],
 [
 "p",
@@ -110,11 +102,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"¿Y por qué debe un creyente del Nuevo Testamento conocer todo esto? Pablo lo responde dos veces. Escucha primero a los romanos."
+"¿Y por qué debe un creyente del Nuevo Testamento conocer todo esto? Pablo lo responde dos veces. primero a los romanos."
 ],
 [
 "q",
-"«Porque las cosas que se escribieron antes, para nuestra enseñanza se escribieron, a fin de que por la paciencia y la consolación de las Escrituras, tengamos esperanza.» Así dice Romanos, capítulo quince, versículo cuatro."
+"«Porque las cosas que se escribieron antes, para nuestra enseñanza se escribieron, a fin de que por la paciencia y la consolación de las Escrituras, tengamos esperanza» Romanos 15:4."
 ],
 [
 "p",
@@ -122,7 +114,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y estas cosas les acontecieron como ejemplo, y están escritas para amonestarnos a nosotros, a quienes han alcanzado los fines de los siglos.» Así dice primera de Corintios, capítulo diez, versículo once."
+"«Y estas cosas les acontecieron como ejemplo, y están escritas para amonestarnos a nosotros, a quienes han alcanzado los fines de los siglos» 1 Corintios 10:11."
 ],
 [
 "p",
@@ -142,7 +134,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"¿Dónde está la promesa en esta época? En Génesis tres, quince, justo después de la caída, cuando Dios le dice a la serpiente que pondrá enemistad entre ella y la mujer, y entre su simiente y la simiente de ella; y que esta le herirá en la cabeza, y ella le herirá en el calcañar. Simiente es zéra, hache dos mil doscientos treinta y tres, semilla, descendencia. Desde la primera página de la caída, Dios promete un descendiente de la mujer que vencerá a la serpiente. Toda la historia que sigue es la historia de esa simiente."
+"¿Dónde está la promesa en esta época? En Génesis tres, quince, justo después de la caída, cuando Dios le dice a la serpiente que pondrá enemistad entre ella y la mujer, y entre su simiente y la simiente de ella; y que esta le herirá en la cabeza, y ella le herirá en el calcañar. Simiente es zéra[7], semilla, descendencia. Desde la primera página de la caída, Dios promete un descendiente de la mujer que vencerá a la serpiente. Toda la historia que sigue es la historia de esa simiente."
 ],
 [
 "h",
@@ -150,15 +142,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La segunda época abarca Génesis doce al cincuenta, y se sitúa aproximadamente entre los años dos mil y mil setecientos antes de Cristo. Después de la dispersión de Babel, Dios escoge a un hombre, Abram, de Ur de los caldeos, y le hace una promesa que es el fundamento de toda la historia posterior. Escucha."
-],
-[
-"q",
-"«Pero Jehová había dicho a Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, a la tierra que te mostraré. Y haré de ti una nación grande, y te bendeciré, y engrandeceré tu nombre, y serás bendición. Bendeciré a los que te bendijeren, y a los que te maldijeren maldeciré; y serán benditas en ti todas las familias de la tierra.» Así dice Génesis, capítulo doce, versículos uno al tres."
+"La segunda época abarca Génesis doce al cincuenta, y se sitúa aproximadamente entre los años dos mil y mil setecientos antes de Cristo. Después de la dispersión de Babel, Dios escoge a un hombre, Abram, de Ur de los caldeos, y le hace una promesa que es el fundamento de toda la historia posterior. Pero Jehová había dicho a Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, a la tierra que te mostraré. Y haré de ti una nación grande, y te bendeciré, y engrandeceré tu nombre, y serás bendición. Bendeciré a los que te bendijeren, y a los que te maldijeren maldeciré; y serán benditas en ti todas las familias de la tierra. Génesis 12:1-3."
 ],
 [
 "p",
-"Fíjate en las tres partes de la promesa: una tierra, la que te mostraré; una descendencia, haré de ti una nación grande; y una bendición universal, serán benditas en ti todas las familias de la tierra. El pueblo de Babel quiso hacerse un nombre; Dios le dice a Abram: engrandeceré tu nombre. Y la bendición que se perdió en el huerto vuelve a anunciarse aquí para todas las familias de la tierra. Pablo dirá en Gálatas tres que la Escritura, previendo que Dios había de justificar por la fe a los gentiles, dio de antemano la buena nueva a Abraham, y que la simiente de la promesa es Cristo."
+"en las tres partes de la promesa: una tierra, la que te mostraré; una descendencia, haré de ti una nación grande; y una bendición universal, serán benditas en ti todas las familias de la tierra. El pueblo de Babel quiso hacerse un nombre; Dios le dice a Abram: engrandeceré tu nombre. Y la bendición que se perdió en el huerto vuelve a anunciarse aquí para todas las familias de la tierra. Pablo dirá en Gálatas tres que la Escritura, previendo que Dios había de justificar por la fe a los gentiles, dio de antemano la buena nueva a Abraham, y que la simiente de la promesa es Cristo."
 ],
 [
 "p",
@@ -210,7 +198,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y cuando tus días sean cumplidos, y duermas con tus padres, yo levantaré después de ti a uno de tu linaje, el cual procederá de tus entrañas, y afirmaré su reino. El edificará casa a mi nombre, y yo afirmaré para siempre el trono de su reino.» Así dice segundo de Samuel, capítulo siete, versículos doce al trece."
+"«Y cuando tus días sean cumplidos, y duermas con tus padres, yo levantaré después de ti a uno de tu linaje, el cual procederá de tus entrañas, y afirmaré su reino. El edificará casa a mi nombre, y yo afirmaré para siempre el trono de su reino» 2 Samuel 7:12-13."
 ],
 [
 "p",
@@ -234,7 +222,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El reino del sur duró más de un siglo más. Tuvo veinte gobernantes, contando a la reina Atalía, algunos fieles, como Ezequías y Josías, a quien conocimos en el día once, y muchos infieles. Allí predicaron Isaías, Miqueas, Sofonías, Habacuc y Jeremías, entre otros. Joel, Abdías, Jonás y Nahúm también pertenecen, con distintas fechas, a esta época o a sus márgenes. Los profetas denunciaron la idolatría, la injusticia y la hipocresía religiosa; llamaron al pueblo a volver a Dios, con el verbo shub, hache siete mil setecientos veinticinco, volverse, que es la palabra hebrea más característica del arrepentimiento; anunciaron el juicio; y, en medio del juicio, anunciaron con más claridad que nunca al Mesías: el niño que nacería de la virgen, el siervo herido por nuestras rebeliones, el renuevo justo de David, el gobernador que saldría de Belén."
+"El reino del sur duró más de un siglo más. Tuvo veinte gobernantes, contando a la reina Atalía, algunos fieles, como Ezequías y Josías, a quien conocimos en el día once, y muchos infieles. Allí predicaron Isaías, Miqueas, Sofonías, Habacuc y Jeremías, entre otros. Joel, Abdías, Jonás y Nahúm también pertenecen, con distintas fechas, a esta época o a sus márgenes. Los profetas denunciaron la idolatría, la injusticia y la hipocresía religiosa; llamaron al pueblo a volver a Dios, con el verbo shub[8], volverse, que es la palabra hebrea más característica del arrepentimiento; anunciaron el juicio; y, en medio del juicio, anunciaron con más claridad que nunca al Mesías: el niño que nacería de la virgen, el siervo herido por nuestras rebeliones, el renuevo justo de David, el gobernador que saldría de Belén."
 ],
 [
 "p",
@@ -254,7 +242,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«He aquí que vienen días, dice Jehová, en los cuales haré nuevo pacto con la casa de Israel y con la casa de Judá. No como el pacto que hice con sus padres el día que tomé su mano para sacarlos de la tierra de Egipto; porque ellos invalidaron mi pacto, aunque fui yo un marido para ellos, dice Jehová. Pero este es el pacto que haré con la casa de Israel después de aquellos días, dice Jehová: Daré mi ley en su mente, y la escribiré en su corazón; y yo seré a ellos por Dios, y ellos me serán por pueblo.» Así dice Jeremías, capítulo treinta y uno, versículos treinta y uno al treinta y tres."
+"«He aquí que vienen días, dice Jehová, en los cuales haré nuevo pacto con la casa de Israel y con la casa de Judá. No como el pacto que hice con sus padres el día que tomé su mano para sacarlos de la tierra de Egipto; porque ellos invalidaron mi pacto, aunque fui yo un marido para ellos, dice Jehová. Pero este es el pacto que haré con la casa de Israel después de aquellos días, dice Jehová: Daré mi ley en su mente, y la escribiré en su corazón; y yo seré a ellos por Dios, y ellos me serán por pueblo» Jeremías 31:31-33."
 ],
 [
 "p",
@@ -274,11 +262,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Visión de Isaías hijo de Amoz, la cual vio acerca de Judá y Jerusalén en días de Uzías, Jotam, Acaz y Ezequías, reyes de Judá.» Así dice Isaías, capítulo uno, versículo uno."
+"«Visión de Isaías hijo de Amoz, la cual vio acerca de Judá y Jerusalén en días de Uzías, Jotam, Acaz y Ezequías, reyes de Judá» Isaías 1:1."
 ],
 [
 "p",
-"Visión es jazón, hache dos mil trescientos setenta y siete, que Strong explica como una visión de la mente, una revelación, un oráculo. Y fíjate en los cuatro reyes: Uzías, Jotam, Acaz y Ezequías. Con esos nombres puedes ir a segundo de Reyes, capítulos quince al veinte, y a segundo de Crónicas, capítulos veintiséis al treinta y dos, y leer la historia de esos reinados. Descubrirás que Isaías vio al Señor sentado en su trono el año en que murió el rey Uzías, que habló con el rey Acaz cuando este temía a los reyes de Siria y de Israel, y que fue entonces cuando anunció la señal de la virgen que concebiría; y que acompañó al rey Ezequías cuando el ejército de Asiria rodeaba Jerusalén. De pronto, el libro de Isaías deja de ser una colección de oráculos sueltos y se convierte en la palabra viva de Dios en medio de una crisis histórica concreta."
+"Visión es jazón[9], que Strong glosa como una visión de la mente, una revelación, un oráculo. Y fíjate en los cuatro reyes: Uzías, Jotam, Acaz y Ezequías. Con esos nombres puedes ir a segundo de Reyes, capítulos quince al veinte, y a segundo de Crónicas, capítulos veintiséis al treinta y dos, y leer la historia de esos reinados. Descubrirás que Isaías vio al Señor sentado en su trono el año en que murió el rey Uzías, que habló con el rey Acaz cuando este temía a los reyes de Siria y de Israel, y que fue entonces cuando anunció la señal de la virgen que concebiría; y que acompañó al rey Ezequías cuando el ejército de Asiria rodeaba Jerusalén. De pronto, el libro de Isaías deja de ser una colección de oráculos sueltos y se convierte en la palabra viva de Dios en medio de una crisis histórica concreta."
 ],
 [
 "p",
@@ -290,7 +278,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«El restauró los límites de Israel desde la entrada de Hamat hasta el mar del Arabá, conforme a la palabra de Jehová Dios de Israel, la cual él había hablado por su siervo Jonás hijo de Amitai, profeta que fue de Gat-hefer.» Así dice segundo de Reyes, capítulo catorce, versículo veinticinco."
+"«El restauró los límites de Israel desde la entrada de Hamat hasta el mar del Arabá, conforme a la palabra de Jehová Dios de Israel, la cual él había hablado por su siervo Jonás hijo de Amitai, profeta que fue de Gat-hefer» 2 Reyes 14:25."
 ],
 [
 "p",
@@ -350,11 +338,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La primera son las profecías directas: pasajes que anuncian de antemano la venida, la obra y la gloria del Mesías, y que el Nuevo Testamento cita como cumplidas en Jesús. Ya hemos mencionado varias: Génesis tres, quince; Deuteronomio dieciocho; segundo de Samuel siete; Isaías siete, nueve y cincuenta y tres; Miqueas cinco; Zacarías nueve. Profeta, en hebreo, es nabí, hache cinco mil treinta, que Strong explica como un profeta o un hombre inspirado."
+"La primera son las profecías directas: pasajes que anuncian de antemano la venida, la obra y la gloria del Mesías, y que el Nuevo Testamento cita como cumplidas en Jesús. Ya hemos mencionado varias: Génesis tres, quince; Deuteronomio dieciocho; segundo de Samuel siete; Isaías siete, nueve y cincuenta y tres; Miqueas cinco; Zacarías nueve. Profeta, en hebreo, es nabí[10], que Strong glosa como un profeta o un hombre inspirado."
 ],
 [
 "p",
-"La segunda son los tipos: personas, instituciones o acontecimientos reales del Antiguo Testamento que, además de su sentido propio, prefiguran a Cristo, según lo indica el mismo Nuevo Testamento. Tipo es týpos, ge cinco mil ciento setenta y nueve, que Strong explica como la marca que deja un golpe, como el sello en la cera, y por analogía una forma, un modelo. Pablo llama a Adán figura, týpos, del que había de venir, en Romanos cinco, catorce. Y la carta a los Hebreos llama a la ley sombra, skiá, ge cuatro mil seiscientos treinta y nueve, de los bienes venideros. Una sombra es real, pero no es el cuerpo; anuncia su forma, pero no es su sustancia. El cordero pascual, el tabernáculo, el sumo sacerdote, la serpiente de bronce, el maná: todos son sombras cuyo cuerpo es Cristo. Estudiaremos la tipología con cuidado en el módulo cuatro, para aprender a reconocerla con la disciplina de la Escritura y no con la imaginación."
+"La segunda son los tipos: personas, instituciones o acontecimientos reales del Antiguo Testamento que, además de su sentido propio, prefiguran a Cristo, según lo indica el mismo Nuevo Testamento. Tipo es týpos[11], que Strong glosa como la marca que deja un golpe, como el sello en la cera, y por analogía una forma, un modelo. Pablo llama a Adán figura, týpos, del que había de venir, en Romanos cinco, catorce. Y la carta a los Hebreos llama a la ley sombra, skiá[12], de los bienes venideros. Una sombra es real, pero no es el cuerpo; anuncia su forma, pero no es su sustancia. El cordero pascual, el tabernáculo, el sumo sacerdote, la serpiente de bronce, el maná: todos son sombras cuyo cuerpo es Cristo. Estudiaremos la tipología con cuidado en el módulo cuatro, para aprender a reconocerla con la disciplina de la Escritura y no con la imaginación."
 ],
 [
 "p",
@@ -362,15 +350,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y Jehová dijo a Moisés: Hazte una serpiente ardiente, y ponla sobre una asta; y cualquiera que fuere mordido y mirare a ella, vivirá. Y Moisés hizo una serpiente de bronce, y la puso sobre una asta; y cuando alguna serpiente mordía a alguno, miraba a la serpiente de bronce, y vivía.» Así dice Números, capítulo veintiuno, versículos ocho al nueve."
+"«Y Jehová dijo a Moisés: Hazte una serpiente ardiente, y ponla sobre una asta; y cualquiera que fuere mordido y mirare a ella, vivirá. Y Moisés hizo una serpiente de bronce, y la puso sobre una asta; y cuando alguna serpiente mordía a alguno, miraba a la serpiente de bronce, y vivía» Números 21:8-9."
 ],
 [
 "p",
-"Fíjate en que el remedio no consistía en hacer algo, sino en mirar. El que miraba, vivía. Y no lo inventamos nosotros: el mismo Señor Jesús tomó este pasaje y lo aplicó a sí mismo en su conversación con Nicodemo."
+"en que el remedio no consistía en hacer algo, sino en mirar. El que miraba, vivía. Y no lo inventamos nosotros: el mismo Señor Jesús tomó este pasaje y lo aplicó a sí mismo en su conversación con Nicodemo."
 ],
 [
 "q",
-"«Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» Así dice Juan, capítulo tres, versículos catorce al quince."
+"«Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna» Juan 3:14-15."
 ],
 [
 "p",
@@ -390,7 +378,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«He aquí, yo os envío el profeta Elías, antes que venga el día de Jehová, grande y terrible. El hará volver el corazón de los padres hacia los hijos, y el corazón de los hijos hacia los padres, no sea que yo venga y hiera la tierra con maldición.» Así dice Malaquías, capítulo cuatro, versículos cinco al seis."
+"«He aquí, yo os envío el profeta Elías, antes que venga el día de Jehová, grande y terrible. El hará volver el corazón de los padres hacia los hijos, y el corazón de los hijos hacia los padres, no sea que yo venga y hiera la tierra con maldición» Malaquías 4:5-6."
 ],
 [
 "p",
@@ -417,8 +405,60 @@ const bloques: ["h" | "p" | "q", string][] = [
 "Recapitulemos el mapa de hoy. Hebreos uno, uno nos enseñó que Dios habló muchas veces y de muchas maneras por los profetas, y en estos postreros días por el Hijo. La oración de los levitas en Nehemías nueve nos dio el resumen que Israel hizo de su historia: un pueblo infiel y un Dios fiel a su pacto. Recorrimos siete épocas. Los principios, en Génesis uno al once, con la creación, la caída, el diluvio y Babel, y la promesa de la simiente. Los patriarcas, desde Abraham hasta José, con la promesa de la tierra, la descendencia y la bendición. El éxodo y el Sinaí, con la Pascua, la ley y el tabernáculo. La conquista y los jueces, con el ciclo de pecado y liberación, y el pequeño libro de Rut. El reino unido de Saúl, David y Salomón, con el pacto davídico. El reino dividido, con la caída de Samaria en setecientos veintidós y de Jerusalén en quinientos ochenta y seis, y la predicación de los profetas. Y el exilio y el retorno, con Daniel, Ezequiel, Esdras, Nehemías, Ester y los últimos profetas. Y terminamos con los cuatrocientos años de espera y con el hilo de los pactos, que se une en Cristo."
 ],
 [
+"p",
+"Detengámonos en tres paradas, no en treinta y nueve fichas. Primera: Génesis 12 y 15. La promesa a Abram —tierra, simiente, bendición a las naciones— no es un adorno patriarcal; es el cañón por donde corre el resto. Dios corta el pacto mientras Abram duerme: la fidelidad no descansa en el caminar perfecto del patriarca, sino en el juramento de Dios. Segunda: 2 Samuel 7. A David se le promete una casa, un reino y un trono para siempre. El fracaso de los hijos de David no anula la promesa; la empuja hacia el Hijo mayor. Tercera: Jeremías 31. El nuevo pacto no es la cancelación de la historia; es su sanación: la ley escrita en el corazón, el perdón de la iniquidad, el «yo seré a ellos por Dios». Nehemías 9 reza dentro de ese arco: confiesa la infidelidad y se aferra a la misericordia. Quien enseña el Antiguo Testamento como lista de reinos puede informar; quien lo enseña como hilo de promesa, pacto y presencia, forma discípulos que reconocen a Cristo cuando el cumplimiento del tiempo llega."
+],
+[
 "h",
-"Repaso"
+"Status quaestionis. ¿Para qué sirve un panorama?"
+],
+[
+"p",
+"Sirve para no perder el bosque. No sirve para sustituir la exégesis de un libro. Quien cree haber «terminado» el Antiguo Testamento porque oyó siete épocas, ha confundido el mapa con el viaje. Este día te da el hilo —promesa, pacto, presencia, resto, fidelidad de Dios— para que, cuando el módulo cinco y el seis te detengan en cada libro, sepas a qué casa vuelves. Nehemías 9 es la oración que ya hace ese panorama con lágrimas: no enumera para lucirse; confiesa y adora."
+],
+[
+"h",
+"De la serpiente herida a la espera de Malaquías"
+],
+[
+"p",
+"El día nueve ya nos puso delante Génesis 3:15. Hoy, al recorrer el Antiguo Testamento, ese protoevangelio no debe perderse entre las épocas. La simiente, la serpiente, la herida y la victoria atraviesan los sacrificios, los salmos reales, el siervo de Isaías y la esperanza de un nuevo pacto. Malaquías cierra con la amenaza y la promesa del día de Jehová, y con Elías que ha de venir. El silencio profético que sigue no es abandono: es espera del cumplimiento del tiempo. Un panorama que no oye esa espera solo informa; un panorama que la oye prepara el corazón para Gálatas 4 y para Juan 1."
+],
+[
+"h",
+"El hilo, no el inventario"
+],
+[
+"p",
+"Un doctorado no «da el Antiguo Testamento» en una lección. Lo que cabe es un hilo. El hilo de Nehemías 9 es este: Dios fiel, pueblo infiel, misericordia que no consume. Creación, Abram y el pacto, Éxodo y Sinaí, tierra y jueces, reino y caída, exilio y retorno: no son casillas de un mapa para memorizar nombres, sino estaciones de una sola fidelidad. La promesa a Abraham —en tu simiente serán benditas todas las naciones— atraviesa la Ley, los Profetas y los Escritos. El resto permanece. La presencia de Dios va del edén perdido al tabernáculo, al templo, al trono en el exilio que Ezequiel ve junto al río, y apunta más allá de Malaquías. Hebreos 1:1-2 no es el pretexto del catálogo: es la tesis. Dios habló muchas veces y de muchas maneras; en estos días nos ha hablado por el Hijo. Quien recorre el Antiguo Testamento sin ese hilo colecciona reinos; quien lo recorre con él, oye la misma voz preparando a Cristo."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el clemente y misericordioso que no consumió al pueblo."
+],
+[
+"p",
+"Convicción de pecado: la infidelidad que Nehemías 9 no endulza."
+],
+[
+"p",
+"Arrepentimiento y conversión: confesar la propia historia con el mismo candor, y aferrarse a la misericordia."
+],
+[
+"p",
+"Mantenerse firme: leer el Antiguo Testamento como camino hacia el Hijo, no como museo."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -506,7 +546,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -526,67 +566,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué la oración de Nehemías nueve empieza con Dios y no con Israel?"
+"Primera pregunta. ¿Por qué la oración de Nehemías nueve empieza con Dios y no con Israel? Pausa para responder. Respuesta: porque la historia del Antiguo Testamento es, ante todo, la historia de un Dios que buscó a un pueblo, no de un pueblo que buscó a Dios."
 ],
 [
 "p",
-"Respuesta: porque la historia del Antiguo Testamento es, ante todo, la historia de un Dios que buscó a un pueblo, no de un pueblo que buscó a Dios."
+"Segunda pregunta. ¿Qué significan jannún, rajúm y jésed en Nehemías nueve, diecisiete? Pausa para responder. Respuesta: jannún, clemente, lleno de gracia; rajúm, piadoso, compasivo; y jésed, misericordia, el amor leal de Dios a su pacto."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué significan jannún, rajúm y jésed en Nehemías nueve, diecisiete?"
+"Tercera pregunta. ¿Qué libros cuentan la época de la conquista y los jueces, y cómo termina el libro de los Jueces? Pausa para responder. Respuesta: Josué, Jueces y Rut; Jueces termina diciendo que no había rey en Israel y cada uno hacía lo que bien le parecía."
 ],
 [
 "p",
-"Respuesta: jannún, clemente, lleno de gracia; rajúm, piadoso, compasivo; y jésed, misericordia, el amor leal de Dios a su pacto."
+"Cuarta pregunta. ¿Por qué es importante el libro de Rut en el panorama del Antiguo Testamento? Pausa para responder. Respuesta: porque en la época más oscura Dios preparaba la línea de David, ya que de Rut y Booz nació Obed, abuelo de David; y Booz, el pariente redentor, es figura de Cristo."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué libros cuentan la época de la conquista y los jueces, y cómo termina el libro de los Jueces?"
+"Quinta pregunta. ¿Cómo se dividió el reino después de Salomón? Pausa para responder. Respuesta: diez tribus formaron al norte el reino de Israel, con capital al final en Samaria; Judá y Benjamín formaron al sur el reino de Judá, con capital en Jerusalén y reyes de la casa de David."
 ],
 [
 "p",
-"Respuesta: Josué, Jueces y Rut; Jueces termina diciendo que no había rey en Israel y cada uno hacía lo que bien le parecía."
+"Sexta pregunta. ¿Qué profetas predicaron en el exilio y cuáles después del retorno? Pausa para responder. Respuesta: en el exilio, Daniel y Ezequiel; después del retorno, Hageo, Zacarías y Malaquías."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Por qué es importante el libro de Rut en el panorama del Antiguo Testamento?"
+"Séptima pregunta. ¿Qué ocurrió durante los cuatrocientos años de silencio profético? Pausa para responder. Respuesta: Persia cayó ante Alejandro, dominaron los griegos, se tradujo el Antiguo Testamento al griego en la Septuaginta, lucharon los macabeos, y Roma conquistó Jerusalén; Dios preparaba el mundo para la plenitud del tiempo."
 ],
 [
 "p",
-"Respuesta: porque en la época más oscura Dios preparaba la línea de David, ya que de Rut y Booz nació Obed, abuelo de David; y Booz, el pariente redentor, es figura de Cristo."
-],
-[
-"p",
-"Quinta pregunta. ¿Cómo se dividió el reino después de Salomón?"
-],
-[
-"p",
-"Respuesta: diez tribus formaron al norte el reino de Israel, con capital al final en Samaria; Judá y Benjamín formaron al sur el reino de Judá, con capital en Jerusalén y reyes de la casa de David."
-],
-[
-"p",
-"Sexta pregunta. ¿Qué profetas predicaron en el exilio y cuáles después del retorno?"
-],
-[
-"p",
-"Respuesta: en el exilio, Daniel y Ezequiel; después del retorno, Hageo, Zacarías y Malaquías."
-],
-[
-"p",
-"Séptima pregunta. ¿Qué ocurrió durante los cuatrocientos años de silencio profético?"
-],
-[
-"p",
-"Respuesta: Persia cayó ante Alejandro, dominaron los griegos, se tradujo el Antiguo Testamento al griego en la Septuaginta, lucharon los macabeos, y Roma conquistó Jerusalén; Dios preparaba el mundo para la plenitud del tiempo."
-],
-[
-"p",
-"Octava pregunta. Nombra los cinco pactos que unen el Antiguo Testamento y su cumplimiento en Cristo."
-],
-[
-"p",
-"Respuesta: el pacto con Noé, de preservación; con Abraham, de promesa; con Israel en el Sinaí, de ley; con David, de reino; y el nuevo pacto anunciado por Jeremías; todos se cumplen en Cristo."
+"Octava pregunta. Nombra los cinco pactos que unen el Antiguo Testamento y su cumplimiento en Cristo. Pausa para responder. Respuesta: el pacto con Noé, de preservación; con Abraham, de promesa; con Israel en el Sinaí, de ley; con David, de reino; y el nuevo pacto anunciado por Jeremías; todos se cumplen en Cristo."
 ],
 [
 "p",
@@ -602,7 +610,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Les soportaste por muchos años, y les testificaste con tu Espíritu por medio de tus profetas, pero no escucharon; por lo cual los entregaste en mano de los pueblos de la tierra. Mas por tus muchas misericordias no los consumiste, ni los desamparaste; porque eres Dios clemente y misericordioso.» Así dice Nehemías, capítulo nueve, versículos treinta al treinta y uno."
+"«Les soportaste por muchos años, y les testificaste con tu Espíritu por medio de tus profetas, pero no escucharon; por lo cual los entregaste en mano de los pueblos de la tierra. Mas por tus muchas misericordias no los consumiste, ni los desamparaste; porque eres Dios clemente y misericordioso» Nehemías 9:30-31."
 ],
 [
 "p",
@@ -634,11 +642,67 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo, a quien constituyó heredero de todo, y por quien asimismo hizo el universo;» Así dice Hebreos, capítulo uno, versículos uno al dos."
+"«Dios, habiendo hablado muchas veces y de muchas maneras en otro tiempo a los padres por los profetas, en estos postreros días nos ha hablado por el Hijo, a quien constituyó heredero de todo, y por quien asimismo hizo el universo;» Hebreos 1:1-2."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego polymerōs, G4181."
+],
+[
+"p",
+"[2] Griego polytrópōs, G4187."
+],
+[
+"p",
+"[3] Hebreo berít, H1285."
+],
+[
+"p",
+"[4] Hebreo jannún, H2587."
+],
+[
+"p",
+"[5] Hebreo rajúm, H7349."
+],
+[
+"p",
+"[6] Hebreo jésed, H2617."
+],
+[
+"p",
+"[7] Hebreo zéra, H2233."
+],
+[
+"p",
+"[8] Hebreo shub, H7725."
+],
+[
+"p",
+"[9] Hebreo jazón, H2377."
+],
+[
+"p",
+"[10] Hebreo nabí, H5030."
+],
+[
+"p",
+"[11] Griego pos, G5179."
+],
+[
+"p",
+"[12] Griego skiá, G4639."
 ]
 ];
 export default bloques;

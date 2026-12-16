@@ -44,6 +44,12 @@ export type VersiculoContexto = {
     decision: string;
   };
   referencias: Cita[];
+  /**
+   * Prosa propia. No añade citas de la Reina-Valera 1960: remite a las que ya
+   * están en la página, con su referencia. No copia notas de léxico.
+   */
+  explicacion: readonly string[];
+  reflexion: readonly string[];
   faq: Faq[];
   tratado: { slug: string; title: string };
   relacionados: { href: string; label: string }[];
@@ -137,6 +143,13 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
       decision:
         "Esta semana lee Jeremías 29:1–14 en voz alta. Copia los tres mandatos de los versículos 5 al 7 (edificad, plantad, procurad la paz) y escoge uno para obedecerlo donde Dios te ha puesto hoy, aunque no sea donde querías estar. Ora por tu ciudad un día concreto y cuéntaselo a alguien de confianza.",
     },
+    explicacion: [
+      "La explicación de Jeremías 29:11 está en el orden de la carta, no en el versículo suelto. El capítulo nombra primero a los deportados. Desmiente a quienes anunciaban un regreso en dos años. El versículo 10 fija setenta años. El 11 dice por qué ese plazo no es abandono: los pensamientos son de paz y el fin es una esperanza. Los versículos 12 al 14 ponen la oración y el regreso después, no antes. Quien se queda con el once y deja el diez ha leído una tarjeta.",
+      "El hebreo no abre una puerta hacia el plan personal. El destinatario es plural, una comunidad bajo disciplina. La paz del once es la misma palabra que el siete manda procurar en la ciudad del destierro. El fin nombra un final, y la esperanza es la cuerda que se sostiene mientras el plazo corre. La misma palabra de pensamientos aparece en Isaías 55:8 para marcar la distancia entre el designio de Jehová y el del lector. Esdras 1:1 y Daniel 9:2 registran que el plazo se cumplió. La explicación histórica está en el canon.",
+    ],
+    reflexion: [
+      "Una reflexión que respete el texto no acorta los setenta años para que el versículo quepa en una graduación. Pregunta dónde ha puesto Dios al lector ahora, y si está edificando, plantando y pidiendo la paz de esa ciudad, o si espera que la carta se adapte a un calendario más breve. Romanos 15:4, ya citado arriba, une la esperanza con la paciencia. La decisión de la semana sigue siendo una: un mandato de los versículos 5 al 7, un día de oración por la ciudad, y un testigo.",
+    ],
     referencias: [
       { ref: "Jeremías 25:11", t: "Toda esta tierra será puesta en ruinas y en espanto; y servirán estas naciones al rey de Babilonia setenta años.", nota: "El plazo ya estaba anunciado: setenta años." },
       { ref: "Isaías 55:8", t: "Porque mis pensamientos no son vuestros pensamientos, ni vuestros caminos mis caminos, dijo Jehová.", nota: "La misma palabra hebrea (H4284): el designio es de Dios." },
@@ -160,12 +173,21 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
         q: "¿Puedo aplicar Jeremías 29:11 a mi vida?",
         a: "Sí, como enseñanza (Romanos 15:4): Dios es fiel a su palabra y se deja hallar por quien lo busca de todo corazón (29:13). No como garantía de que un plan personal saldrá bien pronto, porque el versículo habla de setenta años de espera obediente.",
       },
+      {
+        q: "¿Cuál es la explicación de Jeremías 29:11?",
+        a: "Es una cláusula de la carta a los deportados. El versículo 10 fija setenta años. El 11 dice que esos pensamientos son de paz y que hay un fin y una esperanza. Del 12 al 14 vienen la oración y el regreso. No es un plan personal de éxito pronto.",
+      },
+      {
+        q: "¿Qué reflexión deja Jeremías 29:11?",
+        a: "La espera es parte de la promesa. La reflexión fiel no acorta los setenta años: pregunta si el lector está edificando, plantando y orando por la ciudad donde Dios lo puso, como mandan los versículos 5 al 7.",
+      },
     ],
     tratado: { slug: "el-pensamiento-que-no-era-tuyo", title: "El pensamiento que no era tuyo" },
     relacionados: [
       { href: "/tratados/para-bien", label: "Tratado «Para bien» (Romanos 8:28)" },
       { href: "/tratados/las-ventanas-de-los-cielos", label: "Tratado «Las ventanas de los cielos» (Malaquías 3:10)" },
       { href: "/objeciones", label: "Otros versículos que se citan solos" },
+      { href: "/obras/norma-normans-non-normata", label: "Norma normans non normata: la Escritura norma y no es normada" },
     ],
     og: "/og/versiculos/jeremias-29-11.jpg",
   },
@@ -174,9 +196,9 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
     ref: "Filipenses 4:13",
     capitulo: "Filipenses 4",
     lengua: "griego",
-    titulo: "¿Qué significa Filipenses 4:13? Contexto, griego y uso correcto",
+    titulo: "¿Qué significa Filipenses 4:13? Contentarse en Cristo",
     description:
-      "«Todo lo puedo en Cristo» lo escribió un preso que aprendió a contentarse. El griego, los Strong y el uso correcto de Filipenses 4:13 con V.E.R.D.A.D.",
+      "Filipenses 4:13 da fuerza para contentarse en la escasez y en la abundancia, no para cualquier meta. Cielo Efata lo estudia con el método V.E.R.D.A.D.",
     texto: "Todo lo puedo en Cristo que me fortalece.",
     usoSuelto:
       "Se lleva tatuado o se recita antes del partido, del examen o de la venta, como si dijera: «con Cristo puedo lograr cualquier meta que me proponga».",
@@ -254,6 +276,12 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
       decision:
         "Esta semana lee Filipenses 4:10–20 dos veces. Escribe una situación concreta de escasez o de abundancia que estás viviendo, y escribe al lado qué significa estar contento en Cristo en esa situación. Luego haz lo que hicieron los filipenses (4:14): participa con algo concreto en la necesidad de un hermano, y cuéntaselo a alguien de confianza.",
     },
+    explicacion: [
+      "La explicación de Filipenses 4:13 está en el versículo 12. Pablo acaba de decir que sabe vivir con poco y con mucho, saciado y con hambre. El todo tiene ese perímetro. El verbo de poder es tener fuerza para resistir y cumplir, no la garantía de un resultado. El que fortalece está en participio presente: la fuerza llega una y otra vez, y el Textus Receptus nombra a Cristo al final de la frase. La carta la escribe un preso que agradece una ofrenda. El trece no nació en un estadio.",
+    ],
+    reflexion: [
+      "La reflexión que el versículo aguanta es que el contentamiento se aprende. Sirve el día en que se gana y el día en que se pierde. Orar por el examen, el trabajo o el partido cabe en Filipenses 4:6, que está en el mismo capítulo. Pedir el resultado como si el 13 lo hubiera firmado no cabe. La obediencia de esta semana es la de los filipenses: participar con algo concreto en la necesidad de un hermano, y decirlo a alguien de confianza.",
+    ],
     referencias: [
       { ref: "2 Corintios 12:10", t: "Por lo cual, por amor a Cristo me gozo en las debilidades, en afrentas, en necesidades, en persecuciones, en angustias; porque cuando soy débil, entonces soy fuerte.", nota: "La misma escuela: fuerza en la debilidad." },
       { ref: "Juan 15:5", t: "Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, este lleva mucho fruto; porque separados de mí nada podéis hacer.", nota: "El «en Cristo» de 4:13 es unión con él." },
@@ -277,6 +305,14 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
         q: "¿Está mal usar Filipenses 4:13 en el deporte o en los estudios?",
         a: "Se puede orar por todo (Filipenses 4:6), pero el versículo no promete ganar. Promete fuerza para estar contento y fiel tanto si se gana como si se pierde, que es lo que Pablo había aprendido.",
       },
+      {
+        q: "¿Cuál es la explicación de Filipenses 4:13?",
+        a: "El todo es el versículo 12: escasez y abundancia, hartura y hambre. Cristo da fuerza para estar contento en esa situación. Pablo lo escribe preso, al agradecer una ofrenda, no para prometer cualquier meta.",
+      },
+      {
+        q: "¿Qué reflexión deja Filipenses 4:13?",
+        a: "El contentamiento se aprende y sirve también el día en que se pierde. Se puede orar por todo, como dice el versículo 6. La obediencia que el párrafo pide es participar en la necesidad de un hermano, como dice el 14.",
+      },
     ],
     tratado: { slug: "todo-lo-puedo", title: "Todo lo puedo" },
     relacionados: [
@@ -284,6 +320,7 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
       { href: "/estudios/2-corintios-12", label: "Estudio de 2 Corintios 12" },
       { href: "/estudios/filipenses-2", label: "Estudio de Filipenses 2" },
       { href: "/objeciones", label: "Otros versículos que se citan solos" },
+      { href: "/obras/norma-normans-non-normata", label: "Norma normans non normata: la Escritura norma y no es normada" },
     ],
     og: "/og/versiculos/filipenses-4-13.jpg",
   },
@@ -291,6 +328,22 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
 
 export function versiculoContexto(slug: string) {
   return VERSICULOS_CONTEXTO.find((v) => v.slug === slug);
+}
+
+/** La página larga, si existe. Si no, la ficha breve. Evita el 301 de /preguntas/. */
+export function rutaPregunta(slug: string): string {
+  return versiculoContexto(slug) ? `/versiculos/${slug}` : `/preguntas/${slug}`;
+}
+
+export function slugPregunta(o: { verse: string }): string {
+  return o.verse
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .replace(/[–—]/g, "-")
+    .replace(/:/g, "-")
+    .replace(/\s+/g, "-")
+    .replace(/[^a-z0-9-]/g, "");
 }
 
 /** FAQPage de schema.org con las preguntas visibles de la página (no se añaden otras). */

@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 16 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 16. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -22,15 +26,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El apóstol Pablo, escribiendo a las iglesias de Galacia, resume en dos versículos el paso del Antiguo al Nuevo Testamento. Escucha."
-],
-[
-"q",
-"«Pero cuando vino el cumplimiento del tiempo, Dios envió a su Hijo, nacido de mujer y nacido bajo la ley, para que redimiese a los que estaban bajo la ley, a fin de que recibiésemos la adopción de hijos.» Así dice Gálatas, capítulo cuatro, versículos cuatro al cinco."
+"El apóstol Pablo, escribiendo a las iglesias de Galacia, resume en dos versículos el paso del Antiguo al Nuevo Testamento. Pero cuando vino el cumplimiento del tiempo, Dios envió a su Hijo, nacido de mujer y nacido bajo la ley, para que redimiese a los que estaban bajo la ley, a fin de que recibiésemos la adopción de hijos. Gálatas 4:4-5."
 ],
 [
 "p",
-"Cuando vino el cumplimiento del tiempo. Cumplimiento es plḗrōma, ge cuatro mil ciento treinta y ocho, que el diccionario de Strong explica como plenitud, lo que llena algo hasta completarlo. Y tiempo es jrónos, ge cinco mil quinientos cincuenta, que Strong explica como un espacio de tiempo en general, la duración. La imagen es la de un recipiente que se va llenando gota a gota a lo largo de los siglos, hasta que llega el momento en que está lleno. Ese momento no fue un accidente. Dios lo había fijado. Y cuando llegó, Dios envió a su Hijo. Envió es exapostéllō, ge mil ochocientos veintiuno, enviar hacia afuera en una misión. El Hijo no comenzó a existir en Belén; fue enviado desde la presencia del Padre."
+"Cuando vino el cumplimiento del tiempo. Cumplimiento es plḗrōma[1], que en la concordancia de Strong se glosa como plenitud, lo que llena algo hasta completarlo. Y tiempo es jrónos[2], que Strong glosa como un espacio de tiempo en general, la duración. La imagen es la de un recipiente que se va llenando gota a gota a lo largo de los siglos, hasta que llega el momento en que está lleno. Ese momento no fue un accidente. Dios lo había fijado. Y cuando llegó, Dios envió a su Hijo. Envió es exapostéllō[3], enviar hacia afuera en una misión. El Hijo no comenzó a existir en Belén; fue enviado desde la presencia del Padre."
 ],
 [
 "p",
@@ -38,15 +38,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El Señor Jesús comenzó su predicación en Galilea con la misma idea de Pablo. Escucha cómo lo resume Marcos."
+"El Señor Jesús comenzó su predicación en Galilea con la misma idea de Pablo. cómo lo resume Marcos."
 ],
 [
 "q",
-"«diciendo: El tiempo se ha cumplido, y el reino de Dios se ha acercado; arrepentíos, y creed en el evangelio.» Así dice Marcos, capítulo uno, versículo quince."
+"«diciendo: El tiempo se ha cumplido, y el reino de Dios se ha acercado; arrepentíos, y creed en el evangelio» Marcos 1:15."
 ],
 [
 "p",
-"El tiempo se ha cumplido. Aquí la palabra tiempo es kairós, ge dos mil quinientos cuarenta, que el diccionario de Strong explica como una ocasión, un tiempo fijado, el momento oportuno. El griego tiene otra palabra para el tiempo que corre en el reloj y en el calendario; kairós, en cambio, es el momento señalado, la hora justa. Pablo dice que vino el cumplimiento del tiempo; el Señor dice que el tiempo se ha cumplido. Los dos miran la historia como un vaso que se ha ido llenando durante siglos, y que ahora está lleno. Y fíjate en la consecuencia: si el tiempo se ha cumplido, no se puede seguir esperando de brazos cruzados. Arrepentíos, y creed en el evangelio. El panorama del Nuevo Testamento no es una curiosidad histórica; es el anuncio de que ha llegado la hora de Dios."
+"El tiempo se ha cumplido. Aquí la palabra tiempo es kairós[4], que en la concordancia de Strong se glosa como una ocasión, un tiempo fijado, el momento oportuno. El griego tiene otra palabra para el tiempo que corre en el reloj y en el calendario; kairós, en cambio, es el momento señalado, la hora justa. Pablo dice que vino el cumplimiento del tiempo; el Señor dice que el tiempo se ha cumplido. Los dos miran la historia como un vaso que se ha ido llenando durante siglos, y que ahora está lleno. Y fíjate en la consecuencia: si el tiempo se ha cumplido, no se puede seguir esperando de brazos cruzados. Arrepentíos, y creed en el evangelio. El panorama del Nuevo Testamento no es una curiosidad histórica; es el anuncio de que ha llegado la hora de Dios."
+],
+[
+"p",
+"Los Evangelios narran al Hijo enviado; no son cuatro mitologías convergentes, sino un solo Cristo en cuatro testigos. Hechos muestra la palabra que corre: de Jerusalén a los confines, no como conquista humana, sino como cumplimiento de «me seréis testigos». Las epístolas interpretan la obra: justificación, adopción, santificación, iglesia, esperanza. El Apocalipsis cierra con el Cordero y el trono, no con una clave secreta para calendarios. Si el panorama se vuelve catálogo —Mateo, Marcos, Lucas, Juan, y así hasta el final—, el alumno memoriza estantes. Si el panorama se ordena bajo Gálatas 4:4-5, cada corpus responde a una pregunta: ¿quién es el Hijo enviado?, ¿qué redención hizo?, ¿qué adopción da?, ¿qué esperanza guarda? Esa es teología bíblica del cumplimiento, y cabe en un día sin mentir por encuesta."
 ],
 [
 "h",
@@ -74,7 +78,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y en el centro de la vida judía estaba el templo de Jerusalén, reconstruido por Herodes, con su sacerdocio, sus sacrificios diarios y sus grandes fiestas: la Pascua, Pentecostés y los Tabernáculos, a las que acudían peregrinos de todo el mundo. En ese templo, un velo separaba el lugar santísimo. Velo es katapétasma, ge dos mil seiscientos sesenta y cinco, la cortina que cubría la entrada al lugar santísimo. Y cuando el Señor murió, dicen los evangelios, el velo del templo se rasgó en dos, de arriba abajo. El camino a la presencia de Dios quedó abierto por la muerte de Cristo."
+"Y en el centro de la vida judía estaba el templo de Jerusalén, reconstruido por Herodes, con su sacerdocio, sus sacrificios diarios y sus grandes fiestas: la Pascua, Pentecostés y los Tabernáculos, a las que acudían peregrinos de todo el mundo. En ese templo, un velo separaba el lugar santísimo. Velo es katapétasma[5], la cortina que cubría la entrada al lugar santísimo. Y cuando el Señor murió, dicen los evangelios, el velo del templo se rasgó en dos, de arriba abajo. El camino a la presencia de Dios quedó abierto por la muerte de Cristo."
 ],
 [
 "h",
@@ -82,7 +86,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El Nuevo Testamento comienza con cuatro libros que cuentan la vida, la muerte y la resurrección de Jesucristo. Se llaman evangelios, de euangélion, ge dos mil noventa y ocho, que Strong explica como un buen mensaje, una buena noticia. Marcos comienza su libro con esa palabra: principio del evangelio de Jesucristo, Hijo de Dios. El evangelio no es, en primer lugar, un consejo para vivir mejor, sino una noticia: algo que Dios ha hecho en la historia."
+"El Nuevo Testamento comienza con cuatro libros que cuentan la vida, la muerte y la resurrección de Jesucristo. Se llaman evangelios, de euangélion[6], que Strong glosa como un buen mensaje, una buena noticia. Marcos comienza su libro con esa palabra: principio del evangelio de Jesucristo, Hijo de Dios. El evangelio no es, en primer lugar, un consejo para vivir mejor, sino una noticia: algo que Dios ha hecho en la historia."
 ],
 [
 "p",
@@ -94,27 +98,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Mateo, el publicano que fue llamado a ser apóstol, escribió pensando especialmente en lectores judíos, y presenta a Jesús como el Mesías prometido, el hijo de David, el rey. Por eso comienza con una genealogía que va desde Abraham hasta Jesús, y repite una y otra vez la frase para que se cumpliese lo dicho por el profeta. Marcos, compañero de Pedro y de Pablo, escribió un relato breve y lleno de acción, con la palabra luego repetida muchas veces, y presenta a Jesús como el siervo que vino no para ser servido, sino para servir y dar su vida en rescate por muchos. Lucas, el médico amado, compañero de Pablo, escribió para un gentil llamado Teófilo, después de investigarlo todo con diligencia desde su origen, y presenta a Jesús como el Hijo del Hombre que vino a buscar y a salvar lo que se había perdido, con especial atención a los pobres, a las mujeres, a los samaritanos y a los marginados. Y Juan, el discípulo amado, escribió para que creamos que Jesús es el Cristo, el Hijo de Dios. Escucha cómo lo dice él mismo."
+"Mateo, el publicano que fue llamado a ser apóstol, escribió pensando especialmente en lectores judíos, y presenta a Jesús como el Mesías prometido, el hijo de David, el rey. Por eso comienza con una genealogía que va desde Abraham hasta Jesús, y repite una y otra vez la frase para que se cumpliese lo dicho por el profeta. Marcos, compañero de Pedro y de Pablo, escribió un relato breve y lleno de acción, con la palabra luego repetida muchas veces, y presenta a Jesús como el siervo que vino no para ser servido, sino para servir y dar su vida en rescate por muchos. Lucas, el médico amado, compañero de Pablo, escribió para un gentil llamado Teófilo, después de investigarlo todo con diligencia desde su origen, y presenta a Jesús como el Hijo del Hombre que vino a buscar y a salvar lo que se había perdido, con especial atención a los pobres, a las mujeres, a los samaritanos y a los marginados. Y Juan, el discípulo amado, escribió para que creamos que Jesús es el Cristo, el Hijo de Dios. cómo lo dice él mismo."
 ],
 [
 "q",
-"«Hizo además Jesús muchas otras señales en presencia de sus discípulos, las cuales no están escritas en este libro. Pero éstas se han escrito para que creáis que Jesús es el Cristo, el Hijo de Dios, y para que creyendo, tengáis vida en su nombre.» Así dice Juan, capítulo veinte, versículos treinta al treinta y uno."
+"«Hizo además Jesús muchas otras señales en presencia de sus discípulos, las cuales no están escritas en este libro. Pero éstas se han escrito para que creáis que Jesús es el Cristo, el Hijo de Dios, y para que creyendo, tengáis vida en su nombre» Juan 20:30-31."
 ],
 [
 "p",
-"Fíjate en la frase: hizo además Jesús muchas otras señales, las cuales no están escritas en este libro. Es la doctrina de la suficiencia que estudiamos en el día once: no está escrito todo lo que Jesús hizo, pero lo escrito basta para creer y para tener vida."
+"en la frase: hizo además Jesús muchas otras señales, las cuales no están escritas en este libro. Es la doctrina de la suficiencia que estudiamos en el día once: no está escrito todo lo que Jesús hizo, pero lo escrito basta para creer y para tener vida."
 ],
 [
 "p",
-"Lucas, por su parte, explica al comienzo de su evangelio cómo trabajó. Es uno de los pasajes más importantes para entender cómo se escribieron los evangelios. Escucha."
-],
-[
-"q",
-"«Puesto que ya muchos han tratado de poner en orden la historia de las cosas que entre nosotros han sido ciertísimas, tal como nos lo enseñaron los que desde el principio lo vieron con sus ojos, y fueron ministros de la palabra, me ha parecido también a mí, después de haber investigado con diligencia todas las cosas desde su origen, escribírtelas por orden, oh excelentísimo Teófilo, para que conozcas bien la verdad de las cosas en las cuales has sido instruido.» Así dice Lucas, capítulo uno, versículos uno al cuatro."
+"Lucas, por su parte, explica al comienzo de su evangelio cómo trabajó. Es uno de los pasajes más importantes para entender cómo se escribieron los evangelios. Puesto que ya muchos han tratado de poner en orden la historia de las cosas que entre nosotros han sido ciertísimas, tal como nos lo enseñaron los que desde el principio lo vieron con sus ojos, y fueron ministros de la palabra, me ha parecido también a mí, después de haber investigado con diligencia todas las cosas desde su origen, escribírtelas por orden, oh excelentísimo Teófilo, para que conozcas bien la verdad de las cosas en las cuales has sido instruido. Lucas 1:1-4."
 ],
 [
 "p",
-"Fíjate en cuatro detalles. Primero, Lucas no fue testigo ocular, pero se apoyó en los que desde el principio lo vieron con sus ojos, y fueron ministros de la palabra. Su fuente no es la leyenda, sino el testimonio de los testigos. Segundo, investigó con diligencia todas las cosas desde su origen. Con diligencia es akribōs, ge ciento noventa y nueve, que Strong explica como exactamente, con precisión. Lucas fue un investigador cuidadoso: entrevistó, comparó y verificó. Tercero, escribió por orden. La palabra que se traduce historia en el versículo uno es diḗgesis, ge mil trescientos treinta y cinco, un relato ordenado, una narración. Lucas no reunió anécdotas sueltas, sino que compuso un relato con orden. Y cuarto, escribió para que Teófilo conociera bien la verdad, la certeza, de las cosas en que había sido instruido. El evangelio no pide una fe ciega, sino una fe fundada en hechos verificados."
+"en cuatro detalles. Primero, Lucas no fue testigo ocular, pero se apoyó en los que desde el principio lo vieron con sus ojos, y fueron ministros de la palabra. Su fuente no es la leyenda, sino el testimonio de los testigos. Segundo, investigó con diligencia todas las cosas desde su origen. Con diligencia es akribōs[7], que Strong glosa como exactamente, con precisión. Lucas fue un investigador cuidadoso: entrevistó, comparó y verificó. Tercero, escribió por orden. La palabra que se traduce historia en el versículo uno es diḗgesis[8], un relato ordenado, una narración. Lucas no reunió anécdotas sueltas, sino que compuso un relato con orden. Y cuarto, escribió para que Teófilo conociera bien la verdad, la certeza, de las cosas en que había sido instruido. El evangelio no pide una fe ciega, sino una fe fundada en hechos verificados."
 ],
 [
 "p",
@@ -126,19 +126,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Después de los evangelios viene el libro de los Hechos de los Apóstoles, escrito por el mismo Lucas como segunda parte de su obra. Lucas lo dice al principio: en el primer tratado, oh Teófilo, hablé acerca de todas las cosas que Jesús comenzó a hacer y a enseñar. Fíjate en la palabra comenzó. El evangelio cuenta lo que Jesús comenzó a hacer en su cuerpo; los Hechos cuentan lo que siguió haciendo, desde el cielo, por medio de su Espíritu y de su iglesia."
+"Después de los evangelios viene el libro de los Hechos de los Apóstoles, escrito por el mismo Lucas como segunda parte de su obra. Lucas lo dice al principio: en el primer tratado, oh Teófilo, hablé acerca de todas las cosas que Jesús comenzó a hacer y a enseñar. en la palabra comenzó. El evangelio cuenta lo que Jesús comenzó a hacer en su cuerpo; los Hechos cuentan lo que siguió haciendo, desde el cielo, por medio de su Espíritu y de su iglesia."
 ],
 [
 "p",
-"Y antes de ascender, el Señor dio a sus discípulos una frase que es, al mismo tiempo, una orden, una promesa y el bosquejo de todo el libro. Escucha."
-],
-[
-"q",
-"«pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra.» Así dice Hechos, capítulo uno, versículo ocho."
+"Y antes de ascender, el Señor dio a sus discípulos una frase que es, al mismo tiempo, una orden, una promesa y el bosquejo de todo el libro. pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra. Hechos 1:8."
 ],
 [
 "p",
-"Me seréis testigos. Testigo es mártys, ge tres mil ciento cuarenta y cuatro, que Strong explica como un testigo, en sentido judicial o figurado, y por analogía un mártir. La palabra mártir viene de aquí, porque muchos de aquellos testigos sellaron su testimonio con su sangre. Y fíjate en los tres círculos: en Jerusalén; en toda Judea y en Samaria; y hasta lo último de la tierra. Lucas organiza su libro siguiendo exactamente esos tres círculos. Los capítulos uno al siete cuentan el testimonio en Jerusalén. Los capítulos ocho al doce, en Judea y Samaria. Y los capítulos trece al veintiocho, hasta lo último de la tierra, terminando en Roma, la capital del mundo."
+"Me seréis testigos. Testigo es mártys[9], que Strong glosa como un testigo, en sentido judicial o figurado, y por analogía un mártir. La palabra mártir viene de aquí, porque muchos de aquellos testigos sellaron su testimonio con su sangre. Y fíjate en los tres círculos: en Jerusalén; en toda Judea y en Samaria; y hasta lo último de la tierra. Lucas organiza su libro siguiendo exactamente esos tres círculos. Los capítulos uno al siete cuentan el testimonio en Jerusalén. Los capítulos ocho al doce, en Judea y Samaria. Y los capítulos trece al veintiocho, hasta lo último de la tierra, terminando en Roma, la capital del mundo."
 ],
 [
 "h",
@@ -150,27 +146,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La palabra iglesia es ekklēsía, ge mil quinientos setenta y siete, que el diccionario de Strong explica como un llamamiento hacia afuera, y concretamente una asamblea, una congregación. La iglesia es el pueblo llamado por Dios fuera del mundo para reunirse en torno a Cristo."
+"La palabra iglesia es ekklēsía[10], que en la concordancia de Strong se glosa como un llamamiento hacia afuera, y concretamente una asamblea, una congregación. La iglesia es el pueblo llamado por Dios fuera del mundo para reunirse en torno a Cristo."
 ],
 [
 "p",
-"Vale la pena detenerse un momento en ese primer sermón, porque es un modelo de cómo los apóstoles predicaban, y porque une los dos testamentos en una sola proclamación. Escucha el corazón del mensaje."
+"Vale la pena detenerse un momento en ese primer sermón, porque es un modelo de cómo los apóstoles predicaban, y porque une los dos testamentos en una sola proclamación. el corazón del mensaje."
 ],
 [
 "q",
-"«Varones israelitas, oíd estas palabras: Jesús nazareno, varón aprobado por Dios entre vosotros con las maravillas, prodigios y señales que Dios hizo entre vosotros por medio de él, como vosotros mismos sabéis; a éste, entregado por el determinado consejo y anticipado conocimiento de Dios, prendisteis y matasteis por manos de inicuos, crucificándole; al cual Dios levantó, sueltos los dolores de la muerte, por cuanto era imposible que fuese retenido por ella.» Así dice Hechos, capítulo dos, versículos veintidós al veinticuatro."
+"«Varones israelitas, oíd estas palabras: Jesús nazareno, varón aprobado por Dios entre vosotros con las maravillas, prodigios y señales que Dios hizo entre vosotros por medio de él, como vosotros mismos sabéis; a éste, entregado por el determinado consejo y anticipado conocimiento de Dios, prendisteis y matasteis por manos de inicuos, crucificándole; al cual Dios levantó, sueltos los dolores de la muerte, por cuanto era imposible que fuese retenido por ella» Hechos 2:22-24."
 ],
 [
 "p",
-"Fíjate en cuatro cosas. Primera, Pedro comienza con los hechos públicos que todos conocían: Jesús nazareno, aprobado por Dios con maravillas, prodigios y señales, como vosotros mismos sabéis. Segunda, une la soberanía de Dios y la responsabilidad humana en una sola frase: entregado por el determinado consejo y anticipado conocimiento de Dios, y sin embargo vosotros lo prendisteis y matasteis. La cruz fue el plan de Dios, y fue también el pecado de los hombres. Tercera, proclama la resurrección, y la apoya con la Escritura: Pedro cita el Salmo dieciséis, no dejarás mi alma en el Hades, ni permitirás que tu Santo vea corrupción, y muestra que David no hablaba de sí mismo, porque su sepulcro estaba allí mismo, en Jerusalén, sino del Cristo. Y cuarta, termina con una conclusión que exige respuesta. Escucha."
-],
-[
-"q",
-"«Sepa, pues, ciertísimamente toda la casa de Israel, que a este Jesús a quien vosotros crucificasteis, Dios le ha hecho Señor y Cristo. Al oír esto, se compungieron de corazón, y dijeron a Pedro y a los otros apóstoles: Varones hermanos, ¿qué haremos? Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo.» Así dice Hechos, capítulo dos, versículos treinta y seis al treinta y ocho."
+"en cuatro cosas. Primera, Pedro comienza con los hechos públicos que todos conocían: Jesús nazareno, aprobado por Dios con maravillas, prodigios y señales, como vosotros mismos sabéis. Segunda, une la soberanía de Dios y la responsabilidad humana en una sola frase: entregado por el determinado consejo y anticipado conocimiento de Dios, y sin embargo vosotros lo prendisteis y matasteis. La cruz fue el plan de Dios, y fue también el pecado de los hombres. Tercera, proclama la resurrección, y la apoya con la Escritura: Pedro cita el Salmo dieciséis, no dejarás mi alma en el Hades, ni permitirás que tu Santo vea corrupción, y muestra que David no hablaba de sí mismo, porque su sepulcro estaba allí mismo, en Jerusalén, sino del Cristo. Y cuarta, termina con una conclusión que exige respuesta. Sepa, pues, ciertísimamente toda la casa de Israel, que a este Jesús a quien vosotros crucificasteis, Dios le ha hecho Señor y Cristo. Al oír esto, se compungieron de corazón, y dijeron a Pedro y a los otros apóstoles: Varones hermanos, ¿qué haremos? Pedro les dijo: Arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo para perdón de los pecados; y recibiréis el don del Espíritu Santo. Hechos 2:36-38."
 ],
 [
 "p",
-"Dios le ha hecho Señor y Cristo. Señor es kýrios, ge dos mil novecientos sesenta y dos, que Strong explica como el que tiene la autoridad suprema, el amo; y es la palabra con que la Septuaginta traducía el nombre de Dios en el Antiguo Testamento. Cristo es Jristós, ge cinco mil quinientos cuarenta y siete, el ungido, el Mesías. Pedro proclama que el crucificado es el Señor de la gloria y el Mesías prometido. Y cuando los oyentes, compungidos de corazón, preguntan qué haremos, Pedro responde: arrepentíos. Arrepentirse es metanoéō, ge tres mil trescientos cuarenta, que Strong explica como pensar de otra manera, reconsiderar, sentir remordimiento moral. Es la palabra del Nuevo Testamento que corresponde al shub de los profetas que estudiamos ayer: volverse, cambiar de mente y de dirección."
+"Dios le ha hecho Señor y Cristo. Señor es kýrios[11], que Strong glosa como el que tiene la autoridad suprema, el amo; y es la palabra con que la Septuaginta traducía el nombre de Dios en el Antiguo Testamento. Cristo es Jristós[12], el ungido, el Mesías. Pedro proclama que el crucificado es el Señor de la gloria y el Mesías prometido. Y cuando los oyentes, compungidos de corazón, preguntan qué haremos, Pedro responde: arrepentíos. Arrepentirse es metanoéō[13], que Strong glosa como pensar de otra manera, reconsiderar, sentir remordimiento moral. Es la palabra del Nuevo Testamento que corresponde al shub de los profetas que estudiamos ayer: volverse, cambiar de mente y de dirección."
 ],
 [
 "p",
@@ -190,7 +182,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En estos capítulos, del ocho al doce, ocurren cuatro acontecimientos decisivos. Primero, Felipe predica en Samaria, y los samaritanos, que eran despreciados por los judíos, reciben la palabra. Después, en el camino de Gaza, Felipe le explica Isaías cincuenta y tres al eunuco etíope, como vimos en el día doce. Segundo, Saulo de Tarso, el perseguidor, se encuentra con el Señor resucitado en el camino de Damasco y es transformado en el apóstol de los gentiles. Tercero, Pedro es enviado a la casa de Cornelio, un centurión romano, y los primeros gentiles reciben el Espíritu Santo, lo que lleva a la iglesia a reconocer que también a los gentiles ha dado Dios arrepentimiento para vida. Y cuarto, en Antioquía de Siria nace la primera gran iglesia con muchos gentiles, y allí, dice Lucas, a los discípulos se les llamó cristianos por primera vez. Discípulo es mathētḗs, ge tres mil ciento uno, que Strong explica como un aprendiz, un alumno. Antes de ser llamados cristianos, eran llamados discípulos: alumnos del Señor. Es lo que tú eres en esta escuela."
+"En estos capítulos, del ocho al doce, ocurren cuatro acontecimientos decisivos. Primero, Felipe predica en Samaria, y los samaritanos, que eran despreciados por los judíos, reciben la palabra. Después, en el camino de Gaza, Felipe le explica Isaías cincuenta y tres al eunuco etíope, como vimos en el día doce. Segundo, Saulo de Tarso, el perseguidor, se encuentra con el Señor resucitado en el camino de Damasco y es transformado en el apóstol de los gentiles. Tercero, Pedro es enviado a la casa de Cornelio, un centurión romano, y los primeros gentiles reciben el Espíritu Santo, lo que lleva a la iglesia a reconocer que también a los gentiles ha dado Dios arrepentimiento para vida. Y cuarto, en Antioquía de Siria nace la primera gran iglesia con muchos gentiles, y allí, dice Lucas, a los discípulos se les llamó cristianos por primera vez. Discípulo es mathētḗs[14], que Strong glosa como un aprendiz, un alumno. Antes de ser llamados cristianos, eran llamados discípulos: alumnos del Señor. Es lo que tú eres en esta escuela."
 ],
 [
 "h",
@@ -206,11 +198,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Después, Pablo volvió a Jerusalén con una ofrenda para los pobres, fue arrestado en el templo, y pasó dos años preso en Cesarea. Apeló al César, y fue enviado a Roma por mar, sufriendo un naufragio en la isla de Malta. Y el libro termina así. Escucha."
-],
-[
-"q",
-"«Y Pablo permaneció dos años enteros en una casa alquilada, y recibía a todos los que a él venían, predicando el reino de Dios y enseñando acerca del Señor Jesucristo, abiertamente y sin impedimento.» Así dice Hechos, capítulo veintiocho, versículos treinta al treinta y uno."
+"Después, Pablo volvió a Jerusalén con una ofrenda para los pobres, fue arrestado en el templo, y pasó dos años preso en Cesarea. Apeló al César, y fue enviado a Roma por mar, sufriendo un naufragio en la isla de Malta. Y el libro termina así. Y Pablo permaneció dos años enteros en una casa alquilada, y recibía a todos los que a él venían, predicando el reino de Dios y enseñando acerca del Señor Jesucristo, abiertamente y sin impedimento. Hechos 28:30-31."
 ],
 [
 "p",
@@ -230,7 +218,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Las cartas de Pablo se leían en las iglesias y circulaban de una a otra, como él mismo pidió a los colosenses: cuando esta carta haya sido leída entre vosotros, haced que también se lea en la iglesia de los laodicenses. Y muy pronto fueron reconocidas como Escritura. Pedro, en su segunda carta, habla de las epístolas de Pablo y dice que los indoctos e inconstantes las tuercen, como también las otras Escrituras. Fíjate en esa frase: las otras Escrituras. Pedro pone las cartas de Pablo al mismo nivel que el Antiguo Testamento."
+"Las cartas de Pablo se leían en las iglesias y circulaban de una a otra, como él mismo pidió a los colosenses: cuando esta carta haya sido leída entre vosotros, haced que también se lea en la iglesia de los laodicenses. Y muy pronto fueron reconocidas como Escritura. Pedro, en su segunda carta, habla de las epístolas de Pablo y dice que los indoctos e inconstantes las tuercen, como también las otras Escrituras. en esa frase: las otras Escrituras. Pedro pone las cartas de Pablo al mismo nivel que el Antiguo Testamento."
 ],
 [
 "h",
@@ -258,15 +246,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Yo Juan, vuestro hermano, y copartícipe vuestro en la tribulación, en el reino y en la paciencia de Jesucristo, estaba en la isla llamada Patmos, por causa de la palabra de Dios y el testimonio de Jesucristo.» Así dice Apocalipsis, capítulo uno, versículo nueve."
+"«Yo Juan, vuestro hermano, y copartícipe vuestro en la tribulación, en el reino y en la paciencia de Jesucristo, estaba en la isla llamada Patmos, por causa de la palabra de Dios y el testimonio de Jesucristo» Apocalipsis 1:9."
 ],
 [
 "p",
-"Yo Juan, vuestro hermano, y copartícipe vuestro en la tribulación, en el reino y en la paciencia de Jesucristo. El título del libro, Apocalipsis, es apokálypsis, ge seiscientos dos, que Strong explica como revelación, descubrimiento, quitar el velo. No es un libro para esconder, sino para revelar. Y lo que revela, ante todo, es a Jesucristo: el primer versículo dice que es la revelación de Jesucristo. Contiene cartas a siete iglesias de Asia, visiones del trono de Dios y del Cordero inmolado, juicios sobre un mundo rebelde, la caída de Babilonia la grande, la segunda venida de Cristo, el juicio final, y la nueva Jerusalén que desciende del cielo. Y termina, como el Antiguo Testamento, con una promesa y una espera. Escucha."
+"Yo Juan, vuestro hermano, y copartícipe vuestro en la tribulación, en el reino y en la paciencia de Jesucristo. El título del libro, Apocalipsis, es apokálypsis[15], que Strong glosa como revelación, descubrimiento, quitar el velo. No es un libro para esconder, sino para revelar. Y lo que revela, ante todo, es a Jesucristo: el primer versículo dice que es la revelación de Jesucristo. Contiene cartas a siete iglesias de Asia, visiones del trono de Dios y del Cordero inmolado, juicios sobre un mundo rebelde, la caída de Babilonia la grande, la segunda venida de Cristo, el juicio final, y la nueva Jerusalén que desciende del cielo. Y termina, como el Antiguo Testamento, con una promesa y una espera. Escucha."
 ],
 [
 "q",
-"«El que da testimonio de estas cosas dice: Ciertamente vengo en breve. Amén; sí, ven, Señor Jesús. La gracia de nuestro Señor Jesucristo sea con todos vosotros. Amén.» Así dice Apocalipsis, capítulo veintidós, versículos veinte al veintiuno."
+"«El que da testimonio de estas cosas dice: Ciertamente vengo en breve. Amén; sí, ven, Señor Jesús. La gracia de nuestro Señor Jesucristo sea con todos vosotros. Amén» Apocalipsis 22:20-21."
 ],
 [
 "p",
@@ -310,11 +298,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El mismo ejercicio funciona con las cartas a los tesalonicenses. En Hechos diecisiete, Pablo llega a Tesalónica después de salir de Filipos, predica tres sábados en la sinagoga, y tiene que huir de noche por la oposición. Ahora escucha lo que escribe poco después a esa iglesia."
+"El mismo ejercicio funciona con las cartas a los tesalonicenses. En Hechos diecisiete, Pablo llega a Tesalónica después de salir de Filipos, predica tres sábados en la sinagoga, y tiene que huir de noche por la oposición. lo que escribe poco después a esa iglesia."
 ],
 [
 "q",
-"«pues habiendo antes padecido y sido ultrajados en Filipos, como sabéis, tuvimos denuedo en nuestro Dios para anunciaros el evangelio de Dios en medio de gran oposición.» Así dice primera de Tesalonicenses, capítulo dos, versículo dos."
+"«pues habiendo antes padecido y sido ultrajados en Filipos, como sabéis, tuvimos denuedo en nuestro Dios para anunciaros el evangelio de Dios en medio de gran oposición» 1 Tesalonicenses 2:2."
 ],
 [
 "p",
@@ -330,15 +318,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Salieron Jesús y sus discípulos por las aldeas de Cesarea de Filipo. Y en el camino preguntó a sus discípulos, diciéndoles: ¿Quién dicen los hombres que soy yo? Ellos respondieron: Unos, Juan el Bautista; otros, Elías; y otros, alguno de los profetas. Entonces él les dijo: Y vosotros, ¿quién decís que soy? Respondiendo Pedro, le dijo: Tú eres el Cristo.» Así dice Marcos, capítulo ocho, versículos veintisiete al veintinueve."
+"«Salieron Jesús y sus discípulos por las aldeas de Cesarea de Filipo. Y en el camino preguntó a sus discípulos, diciéndoles: ¿Quién dicen los hombres que soy yo? Ellos respondieron: Unos, Juan el Bautista; otros, Elías; y otros, alguno de los profetas. Entonces él les dijo: Y vosotros, ¿quién decís que soy? Respondiendo Pedro, le dijo: Tú eres el Cristo» Marcos 8:27-29."
 ],
 [
 "p",
-"Ahora escucha a Lucas."
+"a Lucas."
 ],
 [
 "q",
-"«Aconteció que mientras Jesús oraba aparte, estaban con él los discípulos; y les preguntó, diciendo: ¿Quién dice la gente que soy yo? Ellos respondieron: Unos, Juan el Bautista; otros, Elías; y otros, que algún profeta de los antiguos ha resucitado. El les dijo: ¿Y vosotros, quién decís que soy? Entonces respondiendo Pedro, dijo: El Cristo de Dios.» Así dice Lucas, capítulo nueve, versículos dieciocho al veinte."
+"«Aconteció que mientras Jesús oraba aparte, estaban con él los discípulos; y les preguntó, diciendo: ¿Quién dice la gente que soy yo? Ellos respondieron: Unos, Juan el Bautista; otros, Elías; y otros, que algún profeta de los antiguos ha resucitado. El les dijo: ¿Y vosotros, quién decís que soy? Entonces respondiendo Pedro, dijo: El Cristo de Dios» Lucas 9:18-20."
 ],
 [
 "p",
@@ -346,11 +334,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Viniendo Jesús a la región de Cesarea de Filipo, preguntó a sus discípulos, diciendo: ¿Quién dicen los hombres que es el Hijo del Hombre? Ellos dijeron: Unos, Juan el Bautista; otros, Elías; y otros, Jeremías, o alguno de los profetas. El les dijo: Y vosotros, ¿quién decís que soy yo? Respondiendo Simón Pedro, dijo: Tú eres el Cristo, el Hijo del Dios viviente. Entonces le respondió Jesús: Bienaventurado eres, Simón, hijo de Jonás, porque no te lo reveló carne ni sangre, sino mi Padre que está en los cielos.» Así dice Mateo, capítulo dieciséis, versículos trece al diecisiete."
+"«Viniendo Jesús a la región de Cesarea de Filipo, preguntó a sus discípulos, diciendo: ¿Quién dicen los hombres que es el Hijo del Hombre? Ellos dijeron: Unos, Juan el Bautista; otros, Elías; y otros, Jeremías, o alguno de los profetas. El les dijo: Y vosotros, ¿quién decís que soy yo? Respondiendo Simón Pedro, dijo: Tú eres el Cristo, el Hijo del Dios viviente. Entonces le respondió Jesús: Bienaventurado eres, Simón, hijo de Jonás, porque no te lo reveló carne ni sangre, sino mi Padre que está en los cielos» Mateo 16:13-17."
 ],
 [
 "p",
-"Fíjate en lo que aprendemos al compararlos. Los tres coinciden en lo esencial: la pregunta sobre lo que dice la gente, las respuestas de Juan el Bautista, Elías y los profetas, la segunda pregunta, y vosotros, ¿quién decís que soy?, y la confesión de Pedro. Pero cada uno añade un detalle. Marcos nos dice que la conversación ocurrió en el camino, por las aldeas de Cesarea de Filipo. Lucas nos dice algo que los otros no mencionan: que ocurrió mientras Jesús oraba aparte. Lucas presta especial atención a la oración del Señor en los momentos decisivos de su vida. Mateo añade el nombre de Jeremías entre las opiniones de la gente, y la confesión completa de Pedro: tú eres el Cristo, el Hijo del Dios viviente; y además la respuesta del Señor: bienaventurado eres, Simón, hijo de Jonás, porque no te lo reveló carne ni sangre, sino mi Padre que está en los cielos."
+"en lo que aprendemos al compararlos. Los tres coinciden en lo esencial: la pregunta sobre lo que dice la gente, las respuestas de Juan el Bautista, Elías y los profetas, la segunda pregunta, y vosotros, ¿quién decís que soy?, y la confesión de Pedro. Pero cada uno añade un detalle. Marcos nos dice que la conversación ocurrió en el camino, por las aldeas de Cesarea de Filipo. Lucas nos dice algo que los otros no mencionan: que ocurrió mientras Jesús oraba aparte. Lucas presta especial atención a la oración del Señor en los momentos decisivos de su vida. Mateo añade el nombre de Jeremías entre las opiniones de la gente, y la confesión completa de Pedro: tú eres el Cristo, el Hijo del Dios viviente; y además la respuesta del Señor: bienaventurado eres, Simón, hijo de Jonás, porque no te lo reveló carne ni sangre, sino mi Padre que está en los cielos."
 ],
 [
 "p",
@@ -370,11 +358,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Pablo y Timoteo, siervos de Jesucristo, a todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos: Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo.» Así dice Filipenses, capítulo uno, versículos uno al dos."
+"«Pablo y Timoteo, siervos de Jesucristo, a todos los santos en Cristo Jesús que están en Filipos, con los obispos y diáconos: Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo» Filipenses 1:1-2."
 ],
 [
 "p",
-"En el mundo antiguo, una carta comenzaba con tres elementos: el nombre del remitente, el nombre del destinatario y un saludo. Pablo sigue esa forma, pero la llena de contenido cristiano. El remitente no es solo Pablo, sino Pablo y Timoteo, siervos de Jesucristo. Los destinatarios no son solo los habitantes de Filipos, sino los santos en Cristo Jesús. Y el saludo, que en las cartas griegas era una sola palabra, alegrarse, se convierte en gracia y paz. Gracia es járis, ge cinco mil cuatrocientos ochenta y cinco, el favor inmerecido de Dios; y paz es eirḗnē, ge mil quinientos quince, que traduce el shalom hebreo, la plenitud y el bienestar que vienen de la reconciliación con Dios. Pablo une el saludo griego transformado y el saludo hebreo, y los dos vienen de Dios nuestro Padre y del Señor Jesucristo."
+"En el mundo antiguo, una carta comenzaba con tres elementos: el nombre del remitente, el nombre del destinatario y un saludo. Pablo sigue esa forma, pero la llena de contenido cristiano. El remitente no es solo Pablo, sino Pablo y Timoteo, siervos de Jesucristo. Los destinatarios no son solo los habitantes de Filipos, sino los santos en Cristo Jesús. Y el saludo, que en las cartas griegas era una sola palabra, alegrarse, se convierte en gracia y paz. Gracia es járis[16], el favor inmerecido de Dios; y paz es eirḗnē[17], que traduce el shalom hebreo, la plenitud y el bienestar que vienen de la reconciliación con Dios. Pablo une el saludo griego transformado y el saludo hebreo, y los dos vienen de Dios nuestro Padre y del Señor Jesucristo."
 ],
 [
 "p",
@@ -382,11 +370,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y un consejo que te servirá para todo el Nuevo Testamento: busca la frase de propósito. Muchos libros dicen, en algún lugar, por qué fueron escritos. Ya escuchamos a Juan en su evangelio: estas se han escrito para que creáis que Jesús es el Cristo. Y escuchamos a Lucas: para que conozcas bien la verdad. Ahora escucha a Juan en su primera carta."
+"Y un consejo que te servirá para todo el Nuevo Testamento: busca la frase de propósito. Muchos libros dicen, en algún lugar, por qué fueron escritos. Ya escuchamos a Juan en su evangelio: estas se han escrito para que creáis que Jesús es el Cristo. Y escuchamos a Lucas: para que conozcas bien la verdad. a Juan en su primera carta."
 ],
 [
 "q",
-"«Estas cosas os he escrito a vosotros que creéis en el nombre del Hijo de Dios, para que sepáis que tenéis vida eterna, y para que creáis en el nombre del Hijo de Dios.» Así dice primera de Juan, capítulo cinco, versículo trece."
+"«Estas cosas os he escrito a vosotros que creéis en el nombre del Hijo de Dios, para que sepáis que tenéis vida eterna, y para que creáis en el nombre del Hijo de Dios» 1 Juan 5:13."
 ],
 [
 "p",
@@ -394,7 +382,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Esto te escribo, aunque tengo la esperanza de ir pronto a verte, para que si tardo, sepas cómo debes conducirte en la casa de Dios, que es la iglesia del Dios viviente, columna y baluarte de la verdad.» Así dice primera de Timoteo, capítulo tres, versículos catorce al quince."
+"«Esto te escribo, aunque tengo la esperanza de ir pronto a verte, para que si tardo, sepas cómo debes conducirte en la casa de Dios, que es la iglesia del Dios viviente, columna y baluarte de la verdad» 1 Timoteo 3:14-15."
 ],
 [
 "p",
@@ -418,11 +406,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y tened entendido que la paciencia de nuestro Señor es para salvación; como también nuestro amado hermano Pablo, según la sabiduría que le ha sido dada, os ha escrito, casi en todas sus epístolas, hablando en ellas de estas cosas; entre las cuales hay algunas difíciles de entender, las cuales los indoctos e inconstantes tuercen, como también las otras Escrituras, para su propia perdición.» Así dice segunda de Pedro, capítulo tres, versículos quince al dieciséis."
+"«Y tened entendido que la paciencia de nuestro Señor es para salvación; como también nuestro amado hermano Pablo, según la sabiduría que le ha sido dada, os ha escrito, casi en todas sus epístolas, hablando en ellas de estas cosas; entre las cuales hay algunas difíciles de entender, las cuales los indoctos e inconstantes tuercen, como también las otras Escrituras, para su propia perdición» 2 Pedro 3:15-16."
 ],
 [
 "p",
-"Fíjate en la última frase: las cuales los indoctos e inconstantes tuercen, como también las otras Escrituras. Pedro pone las cartas de Pablo al lado de las otras Escrituras. Es decir, ya en vida de los apóstoles, sus escritos eran reconocidos como Escritura, con la misma autoridad que la ley y los profetas. Y fíjate también en la honestidad de Pedro: reconoce que en esas cartas hay algunas cosas difíciles de entender. No dice que sean oscuras en todo, sino en algunas cosas; y el peligro no está en las cartas, sino en los indoctos e inconstantes que las tuercen. Es la misma doctrina de la claridad que estudiamos en el día doce: lo necesario está claro, lo difícil se estudia con humildad, y lo que se tuerce, se tuerce para perdición."
+"en la última frase: las cuales los indoctos e inconstantes tuercen, como también las otras Escrituras. Pedro pone las cartas de Pablo al lado de las otras Escrituras. Es decir, ya en vida de los apóstoles, sus escritos eran reconocidos como Escritura, con la misma autoridad que la ley y los profetas. Y fíjate también en la honestidad de Pedro: reconoce que en esas cartas hay algunas cosas difíciles de entender. No dice que sean oscuras en todo, sino en algunas cosas; y el peligro no está en las cartas, sino en los indoctos e inconstantes que las tuercen. Es la misma doctrina de la claridad que estudiamos en el día doce: lo necesario está claro, lo difícil se estudia con humildad, y lo que se tuerce, se tuerce para perdición."
 ],
 [
 "p",
@@ -438,7 +426,55 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso"
+"Status quaestionis. ¿Qué une a los veintisiete?"
+],
+[
+"p",
+"No un género literario único, ni un solo autor humano, sino el cumplimiento del tiempo en el Hijo y el testimonio del Espíritu por medio de apóstoles y profetas. El canon del Nuevo Testamento no es una antología de genios religiosos: es el depósito del evangelio recibido. Por eso el panorama doctoral no compite con el módulo ocho; lo prepara, como el día quince prepara los módulos del Antiguo."
+],
+[
+"h",
+"Adopción y herederos"
+],
+[
+"p",
+"Gálatas 4 no se detiene en el envío. Sigue: Y por cuanto sois hijos, Dios envió a vuestros corazones el Espíritu de su Hijo, el cual clama: ¡Abba, Padre! Así que ya no eres esclavo, sino hijo; y si hijo, también heredero de Dios por medio de Cristo. Gálatas 4:6-7. El panorama del Nuevo Testamento, leído bajo este nervio, termina en filiación y herencia, no en un organigrama de libros. Los Evangelios muestran al Hijo; Hechos, la misión de los adoptados; las epístolas, la vida de la casa; el Apocalipsis, la herencia consumada. Quien enseña el Nuevo Testamento sin adopción puede describir iglesias; no puede explicar por qué clamamos ¡Abba!."
+],
+[
+"h",
+"El cumplimiento del tiempo, no el catálogo"
+],
+[
+"p",
+"Gálatas 4:4-5 no es el pretexto para enumerar veintisiete libros. Es el nervio: Pero cuando vino el cumplimiento del tiempo, Dios envió a su Hijo, nacido de mujer y nacido bajo la ley, para que redimiese a los que estaban bajo la ley, a fin de que recibiésemos la adopción de hijos. Gálatas 4:4-5. El cumplimiento del tiempo (to plḗrōma tou chrónou) es el acto de Dios, no el azar de los imperios. Nacido de mujer: verdadera humanidad. Nacido bajo la ley: verdadero Israelita que cumple lo que nosotros quebrantamos. Para redimir: el fin. Para la adopción: el fruto. Evangelios, Hechos, epístolas y Apocalipsis sirven a esta tesis: el Hijo enviado, la redención hecha, la adopción dada, la esperanza guardada hasta que Él vuelva. El panorama del Nuevo Testamento, si es doctoral, no inventaría un índice: ordenaría el corpus bajo el cumplimiento."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que envía al Hijo en el tiempo cumplido."
+],
+[
+"p",
+"Convicción de pecado: estar bajo la ley como deudor, si no has sido redimido."
+],
+[
+"p",
+"Arrepentimiento y conversión: recibir la adopción, no solo admirar la historia."
+],
+[
+"p",
+"Mantenerse firme: leer el Nuevo Testamento como cumplimiento, no como secuela suelta."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -526,7 +562,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -546,67 +582,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué la fecha del nacimiento de Cristo se sitúa antes del año uno?"
+"Primera pregunta. ¿Por qué la fecha del nacimiento de Cristo se sitúa antes del año uno? Pausa para responder. Respuesta: porque nació poco antes de la muerte de Herodes el Grande, hacia el año cuatro antes de Cristo, y el calendario se estableció siglos después con un error de cálculo."
 ],
 [
 "p",
-"Respuesta: porque nació poco antes de la muerte de Herodes el Grande, hacia el año cuatro antes de Cristo, y el calendario se estableció siglos después con un error de cálculo."
+"Segunda pregunta. ¿Qué enseña Juan veinte, treinta y treinta y uno sobre el propósito de su evangelio y sobre la suficiencia? Pausa para responder. Respuesta: que lo escrito tiene el propósito de que creamos que Jesús es el Cristo y tengamos vida; y que, aunque no se escribió todo lo que hizo, lo escrito basta."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué enseña Juan veinte, treinta y treinta y uno sobre el propósito de su evangelio y sobre la suficiencia?"
+"Tercera pregunta. ¿Qué cuatro acontecimientos decisivos ocurren en Hechos ocho al doce? Pausa para responder. Respuesta: la predicación de Felipe en Samaria y al eunuco, la conversión de Saulo, la conversión de Cornelio y los primeros gentiles, y el nacimiento de la iglesia de Antioquía."
 ],
 [
 "p",
-"Respuesta: que lo escrito tiene el propósito de que creamos que Jesús es el Cristo y tengamos vida; y que, aunque no se escribió todo lo que hizo, lo escrito basta."
+"Cuarta pregunta. ¿Adónde llegó Pablo en su segundo viaje misionero por primera vez? Pausa para responder. Respuesta: a Europa, a ciudades como Filipos, Tesalónica, Berea, Atenas y Corinto."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué cuatro acontecimientos decisivos ocurren en Hechos ocho al doce?"
+"Quinta pregunta. ¿Qué muestra segunda de Pedro tres, dieciséis sobre las cartas de Pablo? Pausa para responder. Respuesta: que ya eran reconocidas como Escritura, porque Pedro las pone junto a las otras Escrituras."
 ],
 [
 "p",
-"Respuesta: la predicación de Felipe en Samaria y al eunuco, la conversión de Saulo, la conversión de Cornelio y los primeros gentiles, y el nacimiento de la iglesia de Antioquía."
+"Sexta pregunta. ¿Por qué fue escrita la carta a los Hebreos? Pausa para responder. Respuesta: para creyentes judíos tentados a volver al judaísmo, mostrando que Cristo es superior a los ángeles, a Moisés, al sacerdocio de Aarón y a los sacrificios antiguos."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Adónde llegó Pablo en su segundo viaje misionero por primera vez?"
+"Séptima pregunta. ¿Qué significa apokálypsis, y qué revela ante todo el último libro? Pausa para responder. Respuesta: revelación, quitar el velo; revela ante todo a Jesucristo."
 ],
 [
 "p",
-"Respuesta: a Europa, a ciudades como Filipos, Tesalónica, Berea, Atenas y Corinto."
-],
-[
-"p",
-"Quinta pregunta. ¿Qué muestra segunda de Pedro tres, dieciséis sobre las cartas de Pablo?"
-],
-[
-"p",
-"Respuesta: que ya eran reconocidas como Escritura, porque Pedro las pone junto a las otras Escrituras."
-],
-[
-"p",
-"Sexta pregunta. ¿Por qué fue escrita la carta a los Hebreos?"
-],
-[
-"p",
-"Respuesta: para creyentes judíos tentados a volver al judaísmo, mostrando que Cristo es superior a los ángeles, a Moisés, al sacerdocio de Aarón y a los sacrificios antiguos."
-],
-[
-"p",
-"Séptima pregunta. ¿Qué significa apokálypsis, y qué revela ante todo el último libro?"
-],
-[
-"p",
-"Respuesta: revelación, quitar el velo; revela ante todo a Jesucristo."
-],
-[
-"p",
-"Octava pregunta. Resume la Biblia entera en cinco frases sobre Cristo."
-],
-[
-"p",
-"Respuesta: en el Antiguo Testamento, Cristo es esperado; en los evangelios, manifestado; en los Hechos, proclamado; en las cartas, explicado; y en el Apocalipsis, esperado otra vez y finalmente consumado."
+"Octava pregunta. Resume la Biblia entera en cinco frases sobre Cristo. Pausa para responder. Respuesta: en el Antiguo Testamento, Cristo es esperado; en los evangelios, manifestado; en los Hechos, proclamado; en las cartas, explicado; y en el Apocalipsis, esperado otra vez y finalmente consumado."
 ],
 [
 "p",
@@ -622,7 +626,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra.» Así dice Hechos, capítulo uno, versículo ocho."
+"«pero recibiréis poder, cuando haya venido sobre vosotros el Espíritu Santo, y me seréis testigos en Jerusalén, en toda Judea, en Samaria, y hasta lo último de la tierra» Hechos 1:8."
 ],
 [
 "p",
@@ -654,11 +658,87 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Pero cuando vino el cumplimiento del tiempo, Dios envió a su Hijo, nacido de mujer y nacido bajo la ley, para que redimiese a los que estaban bajo la ley, a fin de que recibiésemos la adopción de hijos.» Así dice Gálatas, capítulo cuatro, versículos cuatro al cinco."
+"«Pero cuando vino el cumplimiento del tiempo, Dios envió a su Hijo, nacido de mujer y nacido bajo la ley, para que redimiese a los que estaban bajo la ley, a fin de que recibiésemos la adopción de hijos» Gálatas 4:4-5."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego plḗrōma, G4138."
+],
+[
+"p",
+"[2] Griego jrónos, G5550."
+],
+[
+"p",
+"[3] Griego exapostéllō, G1821."
+],
+[
+"p",
+"[4] Griego kairós, G2540."
+],
+[
+"p",
+"[5] Griego katapétasma, G2665."
+],
+[
+"p",
+"[6] Griego euangélion, G2098."
+],
+[
+"p",
+"[7] Griego akribōs, G199."
+],
+[
+"p",
+"[8] Griego diḗgesis, G1335."
+],
+[
+"p",
+"[9] Griego mártys, G3144."
+],
+[
+"p",
+"[10] Griego ekklēsía, G1577."
+],
+[
+"p",
+"[11] Griego rios, G2962."
+],
+[
+"p",
+"[12] Griego Jristós, G5547."
+],
+[
+"p",
+"[13] Griego metanoéō, G3340."
+],
+[
+"p",
+"[14] Griego mathētḗs, G3101."
+],
+[
+"p",
+"[15] Griego apokálypsis, G602."
+],
+[
+"p",
+"[16] Griego járis, G5485."
+],
+[
+"p",
+"[17] Griego eirḗnē, G1515."
 ]
 ];
 export default bloques;

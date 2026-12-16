@@ -2,7 +2,6 @@
  * Curso Experto Bíblico · Escuela Bíblica Cielo Efata.
  * El índice público lleva el título y la cita de los días 1 a 30.
  * El versículo, el párrafo de entrada y el cuerpo se cargan en el servidor.
- * Escritos hoy: los días 1 a 10. Los días 11 a 30 siguen como títulos.
  * Fuente: los txt de Drive (carpeta «Audios para ElevenLabs (txt)»). Texto bíblico: RVR1960.
  */
 export type DiaCurso = {

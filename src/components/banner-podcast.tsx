@@ -15,10 +15,50 @@ type Episodio = {
   sinopsis?: string;
 };
 
-/** Catálogo de RevelatiO, comprobado el 28 de noviembre de 2026. Exactamente nueve. */
+/** Catálogo de RevelatiO en la portada, comprobado el 7 de diciembre de 2026. Trece episodios. */
 const EPISODIOS: readonly Episodio[] = [
   {
     n: 1,
+    titulo: "Pánico profético versus escatología bíblica",
+    url: "https://revelatio.app/episodios/panico-profetico-versus-escatologia-biblica",
+    duracion: "10:40",
+    publicado: "7 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/panico-profetico-versus-escatologia-biblica.webp",
+    sinopsis:
+      "IA, ovnis, guerra e industria del miedo frente al cumplimiento en Cristo. Cierra con un llamado a apagar el espectáculo apocalíptico.",
+  },
+  {
+    n: 2,
+    titulo: "La exclusividad de Cristo como único mediador",
+    url: "https://revelatio.app/episodios/la-exclusividad-de-cristo-como-unico-mediador",
+    duracion: "14:21",
+    publicado: "7 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/la-exclusividad-de-cristo-como-unico-mediador.webp",
+    sinopsis:
+      "La humanidad se agolpa al borde del abismo cortando lianas. Judas 1:3 y la mediación única de Cristo frente a sistemas iniciáticos.",
+  },
+  {
+    n: 3,
+    titulo: "Sola Scriptura frente al esoterismo moderno",
+    url: "https://revelatio.app/episodios/sola-scriptura-frente-al-esoterismo-moderno",
+    duracion: "12:52",
+    publicado: "7 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/sola-scriptura-frente-al-esoterismo-moderno.webp",
+    sinopsis:
+      "La ruina arqueológica del principio: turistas y saqueadores construyen altares propios con piedras robadas. La evidencia manuscrita invita a leer la Biblia en sus propios términos.",
+  },
+  {
+    n: 4,
+    titulo: "¿Autoayuda o saqueo de la Biblia?",
+    url: "https://revelatio.app/episodios/autoayuda-o-saqueo-de-la-biblia",
+    duracion: "20:06",
+    publicado: "7 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/autoayuda-o-saqueo-de-la-biblia.webp",
+    sinopsis:
+      "Influencers y manuales de aeropuerto citan versículos para validar atracción, tarot o neurociencia popular. El debate pregunta si eso es iluminación o botín de un saqueo.",
+  },
+  {
+    n: 5,
     titulo: "Optimizar el ego o nacer de nuevo",
     url: "https://revelatio.app/episodios/optimizar-el-ego",
     duracion: "27:26",
@@ -28,7 +68,7 @@ const EPISODIOS: readonly Episodio[] = [
       "Llevamos siglos leyendo manuales para dominar a otros, y hoy leemos otros tantos para dominarnos a nosotros mismos: hábitos, rutinas y técnicas para gestionar el dolor. El debate pone a James Clear, Carnegie y Greene frente a la Escritura y pregunta si todo eso no sirve, al final, para anestesiar una bancarrota que no queremos mirar. La respuesta bíblica no es un yo mejorado, sino un arrepentimiento que humilla y una vida nueva que no fabricamos nosotros.",
   },
   {
-    n: 2,
+    n: 6,
     titulo: "Cuando Dios parece callar",
     url: "https://revelatio.app/episodios/cuando-dios-parece-callar",
     duracion: "21:27",
@@ -38,7 +78,7 @@ const EPISODIOS: readonly Episodio[] = [
       "Cuando dejamos de oír a Dios, queremos un diagnóstico tan claro como una radiografía, y el alma no funciona así. A partir de los diez obstáculos que describe Charles Stanley, el debate examina con honestidad si lo que nos ensordece es una voluntad que se resiste o una herida que todavía no sana. No se queda en la culpa ni en la terapia: deja abierta la pregunta de cómo vuelve a oír quien se siente lejos.",
   },
   {
-    n: 3,
+    n: 7,
     titulo: "El Kybalión a la luz de la Biblia",
     url: "https://revelatio.app/episodios/kybalion-a-la-luz-de-la-biblia",
     duracion: "21:07",
@@ -48,7 +88,7 @@ const EPISODIOS: readonly Episodio[] = [
       "«Lo que decretas se manifiesta», «somos uno con el universo», «la energía que vibras»: son frases que se repiten en las iglesias como si fueran Escritura. El debate las rastrea hasta el hermetismo del Kybalión y las pone al lado del Dios creador y de su gracia. La pregunta que queda es sobre qué cimiento edificamos: una alquimia mental que hay que dominar a solas, o la palabra de Dios, que permanece para siempre.",
   },
   {
-    n: 4,
+    n: 8,
     titulo: "Todo lo puedo, o el que me fortalece",
     url: "https://revelatio.app/episodios/todo-lo-puedo-o-el-que-me-fortalece",
     duracion: "13:05",
@@ -58,7 +98,7 @@ const EPISODIOS: readonly Episodio[] = [
       "El audio empieza con esa frase, dicha antes de un examen o de firmar un contrato, y la sitúa en Filipenses 4: contentamiento en la escasez y en la abundancia.",
   },
   {
-    n: 5,
+    n: 9,
     titulo: "Planes de bien, o la carta a los desterrados",
     url: "https://revelatio.app/episodios/planes-de-bien-o-la-carta-a-los-desterrados",
     duracion: "16:55",
@@ -68,7 +108,7 @@ const EPISODIOS: readonly Episodio[] = [
       "El audio empieza con esa cita enviada en una tarjeta a quien pierde el trabajo o tiene que irse, y la devuelve a la carta a los desterrados.",
   },
   {
-    n: 6,
+    n: 10,
     titulo: "El discernimiento espiritual no es intuición",
     url: "https://revelatio.app/episodios/el-discernimiento-espiritual-no-es-intuicion",
     duracion: "16:35",
@@ -76,7 +116,7 @@ const EPISODIOS: readonly Episodio[] = [
     arte: "https://revelatio.app/img/episodios/discernimiento.webp",
   },
   {
-    n: 7,
+    n: 11,
     titulo: "La kénosis desde las cadenas de Pablo",
     url: "https://revelatio.app/episodios/la-kenosis-desde-las-cadenas-de-pablo",
     duracion: "19:11",
@@ -84,7 +124,7 @@ const EPISODIOS: readonly Episodio[] = [
     arte: "https://revelatio.app/img/episodios/kenosis.webp",
   },
   {
-    n: 8,
+    n: 12,
     titulo: "El amor cristiano exige aborrecer el mal",
     url: "https://revelatio.app/episodios/el-amor-cristiano-exige-aborrecer-el-mal",
     duracion: "16:22",
@@ -92,7 +132,7 @@ const EPISODIOS: readonly Episodio[] = [
     arte: "https://revelatio.app/img/episodios/amor.webp",
   },
   {
-    n: 9,
+    n: 13,
     titulo: "Dios no es una máquina expendedora",
     url: "https://revelatio.app/episodios/dios-no-es-una-maquina-expendedora",
     duracion: "20:38",

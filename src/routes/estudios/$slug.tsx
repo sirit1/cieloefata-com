@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { createFileRoute, notFound, redirect, useRouterState } from "@tanstack/react-router";
 import { Aula } from "@/components/aula";
 import { CierreAula } from "@/components/cierre-aula";
@@ -11,7 +12,7 @@ import { ArticleJsonLd } from "@/components/json-ld";
 import { fechasArticulo, lineaFechas } from "@/lib/calendario";
 import { estudioTienePack } from "@/lib/catalogo";
 import { etiquetaEstudio } from "@/lib/etiquetas";
-import { pageHead, tituloEstudio } from "@/lib/seo";
+import { descripcionEstudio, llegadaDeHash, pageHead, tituloEstudio, tituloSeccion } from "@/lib/seo";
 import { InsigniaTipo } from "@/components/insignia-tipo";
 import { SelloVerdad } from "@/components/banner-verdad";
 
@@ -73,9 +74,9 @@ export const Route = createFileRoute("/estudios/$slug")({
     const study = loaderData?.study;
     return pageHead({
       path: `/estudios/${study?.slug ?? ""}`,
-      title: tituloEstudio(study?.ref ?? "Estudio"),
-      description: study ? `${study.ref}. ${study.ver}` : undefined,
-      detalle: study?.passage,
+      title: study ? tituloEstudio(study) : tituloSeccion("Estudio"),
+      description: study ? descripcionEstudio(study) : undefined,
+      exact: true,
       index: !study || estudioTienePack(study.slug),
       image: loaderData?.v2?.og ? loaderData.v2.og : study ? `/og/aulas/${study.slug}.jpg` : undefined,
       imageWidth: 1200,
@@ -87,7 +88,12 @@ export const Route = createFileRoute("/estudios/$slug")({
 function StudyPage() {
   const { study, parrafos, v2 } = Route.useLoaderData();
   const cita = useRouterState({ select: (s) => s.location.searchStr });
-  const llegada = new URLSearchParams(cita.startsWith("?") ? cita.slice(1) : cita).get("cita");
+  const porQuery = new URLSearchParams(cita.startsWith("?") ? cita.slice(1) : cita).get("cita");
+  const [porHash, setPorHash] = useState<string | null>(null);
+  useEffect(() => {
+    setPorHash(llegadaDeHash(window.location.hash));
+  }, []);
+  const llegada = (porQuery ?? porHash)?.trim() || null;
   const pasaje = llegada || study.ref;
   const fechas = fechasArticulo({
     clase: "estudio",
@@ -108,7 +114,7 @@ function StudyPage() {
       casa="estudio"
     >
       <ArticleJsonLd
-        headline={tituloEstudio(study.ref)}
+        headline={tituloEstudio(study)}
         path={`/estudios/${study.slug}`}
         published={fechas?.published}
         modified={fechas?.modified}

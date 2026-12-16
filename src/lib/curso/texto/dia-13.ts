@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 13 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 13. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -10,11 +14,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Los reformadores lo resumieron en una frase latina: Scriptura Scripturae interpres, que significa la Escritura es intérprete de la Escritura. Y la Confesión de Fe de Westminster lo dice así en el noveno párrafo de su primer capítulo: la regla infalible para interpretar la Biblia es la Biblia misma; y por tanto, cuando hay dificultad respecto al sentido verdadero y pleno de un pasaje cualquiera, cuyo significado no es múltiple, sino uno solo, este se puede buscar y establecer por otros pasajes que hablan con más claridad del asunto."
+"Los reformadores lo resumieron en una frase latina: Scriptura Scripturae interpres, que significa la Escritura es intérprete de la Escritura. Y la confesión histórica del siglo diecisiete lo dice así en el noveno párrafo de su primer capítulo: la regla infalible para interpretar la Biblia es la Biblia misma; y por tanto, cuando hay dificultad respecto al sentido verdadero y pleno de un pasaje cualquiera, cuyo significado no es múltiple, sino uno solo, este se puede buscar y establecer por otros pasajes que hablan con más claridad del asunto."
 ],
 [
 "p",
-"Fíjate en tres afirmaciones de esa frase. Primera, la regla infalible de interpretación no es un concilio, ni un maestro, ni la experiencia del lector, sino la Biblia misma. Los maestros ayudan, como vimos ayer; pero el juez final de lo que significa un pasaje es el resto de la Escritura. Segunda, cada pasaje tiene un sentido, no muchos. Un texto puede tener muchas aplicaciones, pero su significado es uno solo: el que el Espíritu Santo quiso darle por medio del autor humano. Y tercera, ese sentido se busca y se establece por otros pasajes que hablan con más claridad. La Biblia es como un gran edificio en el que cada ventana deja entrar luz a las habitaciones vecinas."
+"en tres afirmaciones de esa frase. Primera, la regla infalible de interpretación no es un concilio, ni un maestro, ni la experiencia del lector, sino la Biblia misma. Los maestros ayudan, como vimos ayer; pero el juez final de lo que significa un pasaje es el resto de la Escritura. Segunda, cada pasaje tiene un sentido, no muchos. Un texto puede tener muchas aplicaciones, pero su significado es uno solo: el que el Espíritu Santo quiso darle por medio del autor humano. Y tercera, ese sentido se busca y se establece por otros pasajes que hablan con más claridad. La Biblia es como un gran edificio en el que cada ventana deja entrar luz a las habitaciones vecinas."
 ],
 [
 "p",
@@ -34,31 +38,27 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Es la tarde del domingo de la resurrección. Dos discípulos, uno llamado Cleofas y otro cuyo nombre no conocemos, salen de Jerusalén hacia una aldea llamada Emaús, que estaba a unos once kilómetros, sesenta estadios según el texto. Caminan despacio, con el rostro triste, hablando entre sí de todo lo que había pasado. Habían seguido a Jesús de Nazaret, habían esperado que él fuera el que había de redimir a Israel, y lo habían visto morir crucificado. Esa misma mañana unas mujeres habían dicho que la tumba estaba vacía y que unos ángeles afirmaban que vivía; pero a ellos aquello les parecía una locura. Escucha."
+"Es la tarde del domingo de la resurrección. Dos discípulos, uno llamado Cleofas y otro cuyo nombre no conocemos, salen de Jerusalén hacia una aldea llamada Emaús, que estaba a unos once kilómetros, sesenta estadios según el texto. Caminan despacio, con el rostro triste, hablando entre sí de todo lo que había pasado. Habían seguido a Jesús de Nazaret, habían esperado que él fuera el que había de redimir a Israel, y lo habían visto morir crucificado. Esa misma mañana unas mujeres habían dicho que la tumba estaba vacía y que unos ángeles afirmaban que vivía; pero a ellos aquello les parecía una locura. Y he aquí, dos de ellos iban el mismo día a una aldea llamada Emaús, que estaba a sesenta estadios de Jerusalén. E iban hablando entre sí de todas aquellas cosas que habían acontecido. Sucedió que mientras hablaban y discutían entre sí, Jesús mismo se acercó, y caminaba con ellos. Mas los ojos de ellos estaban velados, para que no le conociesen. Y les dijo: ¿Qué pláticas son estas que tenéis entre vosotros mientras camináis, y por qué estáis tristes? Respondiendo uno de ellos, que se llamaba Cleofas, le dijo: ¿Eres tú el único forastero en Jerusalén que no has sabido las cosas que en ella han acontecido en estos días? Entonces él les dijo: Qué cosas? Y ellos le dijeron: De Jesús nazareno, que fue varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo; y cómo le entregaron los principales sacerdotes y nuestros gobernantes a sentencia de muerte, y le crucificaron. Pero nosotros esperábamos que él era el que había de redimir a Israel; y ahora, además de todo esto, hoy es ya el tercer día que esto ha acontecido. Lucas 24:13-21."
+],
+[
+"p",
+"en la frase nosotros esperábamos. Está en pasado. Es la frase de una esperanza muerta. Estos hombres conocían los hechos: sabían que Jesús había sido profeta poderoso en obra y en palabra, sabían que lo habían crucificado, sabían que la tumba estaba vacía. Lo que no sabían era el significado de esos hechos. Tenían todas las piezas del rompecabezas, pero no la imagen que las unía. Y el que caminaba junto a ellos, sin que lo reconocieran, era precisamente el que podía darles esa imagen."
+],
+[
+"p",
+"cómo responde el Señor."
 ],
 [
 "q",
-"«Y he aquí, dos de ellos iban el mismo día a una aldea llamada Emaús, que estaba a sesenta estadios de Jerusalén. E iban hablando entre sí de todas aquellas cosas que habían acontecido. Sucedió que mientras hablaban y discutían entre sí, Jesús mismo se acercó, y caminaba con ellos. Mas los ojos de ellos estaban velados, para que no le conociesen. Y les dijo: ¿Qué pláticas son estas que tenéis entre vosotros mientras camináis, y por qué estáis tristes? Respondiendo uno de ellos, que se llamaba Cleofas, le dijo: ¿Eres tú el único forastero en Jerusalén que no has sabido las cosas que en ella han acontecido en estos días? Entonces él les dijo: Qué cosas? Y ellos le dijeron: De Jesús nazareno, que fue varón profeta, poderoso en obra y en palabra delante de Dios y de todo el pueblo; y cómo le entregaron los principales sacerdotes y nuestros gobernantes a sentencia de muerte, y le crucificaron. Pero nosotros esperábamos que él era el que había de redimir a Israel; y ahora, además de todo esto, hoy es ya el tercer día que esto ha acontecido.» Así dice Lucas, capítulo veinticuatro, versículos trece al veintiuno."
+"«Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho! ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria? Y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían» Lucas 24:25-27."
 ],
 [
 "p",
-"Fíjate en la frase nosotros esperábamos. Está en pasado. Es la frase de una esperanza muerta. Estos hombres conocían los hechos: sabían que Jesús había sido profeta poderoso en obra y en palabra, sabían que lo habían crucificado, sabían que la tumba estaba vacía. Lo que no sabían era el significado de esos hechos. Tenían todas las piezas del rompecabezas, pero no la imagen que las unía. Y el que caminaba junto a ellos, sin que lo reconocieran, era precisamente el que podía darles esa imagen."
+"Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho. en que el Señor no les reprocha falta de información, sino lentitud de corazón para creer lo que ya estaba escrito. ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria? La cruz no había sido un accidente que destruyó el plan de Dios; era el plan de Dios, anunciado de antemano en las Escrituras. Y luego viene el versículo que da título a esta lección: y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían."
 ],
 [
 "p",
-"Escucha cómo responde el Señor."
-],
-[
-"q",
-"«Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho! ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria? Y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían.» Así dice Lucas, capítulo veinticuatro, versículos veinticinco al veintisiete."
-],
-[
-"p",
-"Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho. Fíjate en que el Señor no les reprocha falta de información, sino lentitud de corazón para creer lo que ya estaba escrito. ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria? La cruz no había sido un accidente que destruyó el plan de Dios; era el plan de Dios, anunciado de antemano en las Escrituras. Y luego viene el versículo que da título a esta lección: y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían."
-],
-[
-"p",
-"Declaraba es diermēneúō, ge mil trescientos veintinueve, que el diccionario de Strong explica como explicar a fondo, y por implicación traducir. Es un compuesto del verbo hermēneúō, de donde viene nuestra palabra hermenéutica, con un prefijo que significa a través de, de parte a parte. El Señor no tomó un versículo suelto; recorrió la Escritura de punta a punta, comenzando desde Moisés, siguiendo por todos los profetas, en todas las Escrituras. Fue la primera clase de hermenéutica cristiana, y el maestro era el autor mismo del libro."
+"Declaraba es diermēneúō[1], que en la concordancia de Strong se glosa como explicar a fondo, y por implicación traducir. Es un compuesto del verbo hermēneúō, de donde viene nuestra palabra hermenéutica, con un prefijo que significa a través de, de parte a parte. El Señor no tomó un versículo suelto; recorrió la Escritura de punta a punta, comenzando desde Moisés, siguiendo por todos los profetas, en todas las Escrituras. Fue la primera clase de hermenéutica cristiana, y el maestro era el autor mismo del libro."
 ],
 [
 "p",
@@ -69,24 +69,24 @@ const bloques: ["h" | "p" | "q", string][] = [
 "Esta escena enseña la primera lección sobre la Escritura que se interpreta a sí misma: la Biblia entera habla de Cristo, y cada parte se entiende a la luz de las demás. Los discípulos tenían el Antiguo Testamento, pero lo leían en fragmentos. El Señor les mostró el hilo que unía todos los fragmentos. Y ese hilo era él mismo."
 ],
 [
-"p",
+"h",
 "Segunda parte. ¿No ardía nuestro corazón?"
 ],
 [
 "p",
-"Cuando llegaron a la aldea, el Señor hizo como que iba más lejos. Pero ellos le obligaron a quedarse, diciendo: quédate con nosotros, porque se hace tarde, y el día ya ha declinado. Escucha lo que pasó en la mesa."
+"Cuando llegaron a la aldea, el Señor hizo como que iba más lejos. Pero ellos le obligaron a quedarse, diciendo: quédate con nosotros, porque se hace tarde, y el día ya ha declinado. lo que pasó en la mesa."
 ],
 [
 "q",
-"«Y aconteció que estando sentado con ellos a la mesa, tomó el pan y lo bendijo, lo partió, y les dio. Entonces les fueron abiertos los ojos, y le reconocieron; mas él se desapareció de su vista. Y se decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?» Así dice Lucas, capítulo veinticuatro, versículos treinta al treinta y dos."
+"«Y aconteció que estando sentado con ellos a la mesa, tomó el pan y lo bendijo, lo partió, y les dio. Entonces les fueron abiertos los ojos, y le reconocieron; mas él se desapareció de su vista. Y se decían el uno al otro: ¿No ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras?» Lucas 24:30-32."
 ],
 [
 "p",
-"Les fueron abiertos los ojos, y le reconocieron. Y se dijeron el uno al otro: ¿no ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras? Ardía es kaíō, ge dos mil quinientos cuarenta y cinco, que el diccionario de Strong explica como encender, prender fuego, y por implicación consumir. Y abría es otra vez dianoígō, ge mil doscientos setenta y dos, el verbo que aprendimos ayer, que significa abrir completamente, exponer."
+"Les fueron abiertos los ojos, y le reconocieron. Y se dijeron el uno al otro: ¿no ardía nuestro corazón en nosotros, mientras nos hablaba en el camino, y cuando nos abría las Escrituras? Ardía es kaíō[2], que en la concordancia de Strong se glosa como encender, prender fuego, y por implicación consumir. Y abría es otra vez dianoígō[3], el verbo que aprendimos ayer, que significa abrir completamente, exponer."
 ],
 [
 "p",
-"Fíjate en el paralelo: les fueron abiertos los ojos, y él les abría las Escrituras. Las dos cosas van juntas. Cuando la Escritura se abre, los ojos se abren; y cuando los ojos se abren, se ve a Cristo. Y fíjate también en el efecto: el corazón ardía. El estudio de la Escritura comparando Escritura con Escritura no es un ejercicio frío de referencias cruzadas. Cuando se hace como lo hizo el Señor, con Cristo en el centro, enciende el corazón. Muchos creyentes piensan que el estudio serio de la Biblia mata la devoción. El camino de Emaús enseña lo contrario: nunca ardió tanto el corazón de aquellos hombres como cuando el Señor les explicó la Biblia de principio a fin."
+"en el paralelo: les fueron abiertos los ojos, y él les abría las Escrituras. Las dos cosas van juntas. Cuando la Escritura se abre, los ojos se abren; y cuando los ojos se abren, se ve a Cristo. Y fíjate también en el efecto: el corazón ardía. El estudio de la Escritura comparando Escritura con Escritura no es un ejercicio frío de referencias cruzadas. Cuando se hace como lo hizo el Señor, con Cristo en el centro, enciende el corazón. Muchos creyentes piensan que el estudio serio de la Biblia mata la devoción. El camino de Emaús enseña lo contrario: nunca ardió tanto el corazón de aquellos hombres como cuando el Señor les explicó la Biblia de principio a fin."
 ],
 [
 "p",
@@ -106,11 +106,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a ver la regla de la Escritura que se interpreta a sí misma en una situación de combate. Al principio de su ministerio, el Señor Jesús fue llevado por el Espíritu al desierto para ser tentado por el diablo. Ya sabes que respondió a cada tentación con una cita de Deuteronomio. Pero en la segunda tentación ocurre algo especial: el diablo también cita la Biblia. Escucha."
-],
-[
-"q",
-"«Entonces el diablo le llevó a la santa ciudad, y le puso sobre el pináculo del templo, y le dijo: Si eres Hijo de Dios, échate abajo; porque escrito está: A sus ángeles mandará acerca de ti, y, En sus manos te sostendrán, Para que no tropieces con tu pie en piedra. Jesús le dijo: Escrito está también: No tentarás al Señor tu Dios.» Así dice Mateo, capítulo cuatro, versículos cinco al siete."
+"Ahora vamos a ver la regla de la Escritura que se interpreta a sí misma en una situación de combate. Al principio de su ministerio, el Señor Jesús fue llevado por el Espíritu al desierto para ser tentado por el diablo. Ya sabes que respondió a cada tentación con una cita de Deuteronomio. Pero en la segunda tentación ocurre algo especial: el diablo también cita la Biblia. Entonces el diablo le llevó a la santa ciudad, y le puso sobre el pináculo del templo, y le dijo: Si eres Hijo de Dios, échate abajo; porque escrito está: A sus ángeles mandará acerca de ti, y, En sus manos te sostendrán, Para que no tropieces con tu pie en piedra. Jesús le dijo: Escrito está también: No tentarás al Señor tu Dios. Mateo 4:5-7."
 ],
 [
 "p",
@@ -118,7 +114,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"¿Y cómo responde el Señor? No discute el sentido del salmo con argumentos de su propia autoridad, aunque podía hacerlo. Responde con otra Escritura: escrito está también: no tentarás al Señor tu Dios. Esa pequeña palabra también es una lección completa de hermenéutica. En griego es pálin, ge tres mil ochocientos veinticinco, que el diccionario de Strong explica como de nuevo, otra vez, y como conjunción además, por otra parte. Y escrito está es una forma de gráphō, ge mil ciento veinticinco, el verbo escribir, en un tiempo que indica algo escrito en el pasado que sigue vigente hasta hoy: está escrito y permanece escrito."
+"¿Y cómo responde el Señor? No discute el sentido del salmo con argumentos de su propia autoridad, aunque podía hacerlo. Responde con otra Escritura: escrito está también: no tentarás al Señor tu Dios. Esa pequeña palabra también es una lección completa de hermenéutica. En griego es pálin[4], que en la concordancia de Strong se glosa como de nuevo, otra vez, y como conjunción además, por otra parte. Y escrito está es una forma de gráphō[5], el verbo escribir, en un tiempo que indica algo escrito en el pasado que sigue vigente hasta hoy: está escrito y permanece escrito."
 ],
 [
 "p",
@@ -134,15 +130,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En su segundo viaje misionero, el apóstol Pablo llegó a Tesalónica, predicó tres sábados en la sinagoga, y tuvo que huir de noche por la persecución. Los hermanos lo enviaron a una ciudad cercana, Berea. Y allí ocurrió algo que Lucas registra con admiración. Escucha."
-],
-[
-"q",
-"«Inmediatamente, los hermanos enviaron de noche a Pablo y a Silas hasta Berea. Y ellos, habiendo llegado, entraron en la sinagoga de los judíos. Y éstos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así. Así que creyeron muchos de ellos, y mujeres griegas de distinción, y no pocos hombres.» Así dice Hechos, capítulo diecisiete, versículos diez al doce."
+"En su segundo viaje misionero, el apóstol Pablo llegó a Tesalónica, predicó tres sábados en la sinagoga, y tuvo que huir de noche por la persecución. Los hermanos lo enviaron a una ciudad cercana, Berea. Y allí ocurrió algo que Lucas registra con admiración. Inmediatamente, los hermanos enviaron de noche a Pablo y a Silas hasta Berea. Y ellos, habiendo llegado, entraron en la sinagoga de los judíos. Y éstos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así. Así que creyeron muchos de ellos, y mujeres griegas de distinción, y no pocos hombres. Hechos 17:10-12."
 ],
 [
 "p",
-"Estos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así. Escudriñar es anakrínō, ge trescientos cincuenta, que ya vimos ayer en primera de Corintios dos: escudriñar, investigar, examinar, como un juez que interroga a un testigo. Y fíjate en las dos actitudes que Lucas une. Primera, recibieron la palabra con toda solicitud, es decir, con entusiasmo, con avidez. No eran escépticos fríos que buscaban defectos en el predicador. Segunda, escudriñaban cada día las Escrituras para comprobar lo que oían. No eran crédulos que aceptaban cualquier cosa porque la decía un apóstol."
+"Estos eran más nobles que los que estaban en Tesalónica, pues recibieron la palabra con toda solicitud, escudriñando cada día las Escrituras para ver si estas cosas eran así. Escudriñar es anakrínō[6], que ya vimos ayer en primera de Corintios dos: escudriñar, investigar, examinar, como un juez que interroga a un testigo. Y fíjate en las dos actitudes que Lucas une. Primera, recibieron la palabra con toda solicitud, es decir, con entusiasmo, con avidez. No eran escépticos fríos que buscaban defectos en el predicador. Segunda, escudriñaban cada día las Escrituras para comprobar lo que oían. No eran crédulos que aceptaban cualquier cosa porque la decía un apóstol."
 ],
 [
 "p",
@@ -162,19 +154,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El apóstol Pablo, en primera de Corintios dos, explica cómo él y los demás apóstoles comunicaban la verdad de Dios. Escucha."
-],
-[
-"q",
-"«Y nosotros no hemos recibido el espíritu del mundo, sino el Espíritu que proviene de Dios, para que sepamos lo que Dios nos ha concedido, lo cual también hablamos, no con palabras enseñadas por sabiduría humana, sino con las que enseña el Espíritu, acomodando lo espiritual a lo espiritual.» Así dice primera de Corintios, capítulo dos, versículos doce al trece."
+"El apóstol Pablo, en primera de Corintios dos, explica cómo él y los demás apóstoles comunicaban la verdad de Dios. Y nosotros no hemos recibido el espíritu del mundo, sino el Espíritu que proviene de Dios, para que sepamos lo que Dios nos ha concedido, lo cual también hablamos, no con palabras enseñadas por sabiduría humana, sino con las que enseña el Espíritu, acomodando lo espiritual a lo espiritual. 1 Corintios 2:12-13."
 ],
 [
 "p",
-"Lo cual también hablamos, no con palabras enseñadas por sabiduría humana, sino con las que enseña el Espíritu, acomodando lo espiritual a lo espiritual. Acomodando es synkrínō, ge cuatro mil setecientos noventa y tres, que el diccionario de Strong explica como juzgar una cosa en conexión con otra, es decir, combinar ideas espirituales con expresiones apropiadas, o comparar. El sentido exacto de este versículo se discute entre los intérpretes fieles: algunos entienden que Pablo habla de combinar verdades espirituales con palabras espirituales, es decir, de cómo el Espíritu le dio las palabras adecuadas para expresar la revelación; otros entienden que habla de comparar las cosas espirituales entre sí, o de explicar las verdades espirituales a hombres espirituales. Conviene ser honestos: este versículo se refiere en primer lugar a la manera en que los apóstoles recibieron y comunicaron la revelación, y no es un texto directo sobre el método de interpretación. Pero muestra un principio que sí está en la base de nuestra regla: las cosas del Espíritu se entienden en conexión con las demás cosas del Espíritu, y no con la sabiduría humana como clave."
+"Lo cual también hablamos, no con palabras enseñadas por sabiduría humana, sino con las que enseña el Espíritu, acomodando lo espiritual a lo espiritual. Acomodando es synkrínō[7], que en la concordancia de Strong se glosa como juzgar una cosa en conexión con otra, es decir, combinar ideas espirituales con expresiones apropiadas, o comparar. El sentido exacto de este versículo se discute entre los intérpretes fieles: algunos entienden que Pablo habla de combinar verdades espirituales con palabras espirituales, es decir, de cómo el Espíritu le dio las palabras adecuadas para expresar la revelación; otros entienden que habla de comparar las cosas espirituales entre sí, o de explicar las verdades espirituales a hombres espirituales. Conviene ser honestos: este versículo se refiere en primer lugar a la manera en que los apóstoles recibieron y comunicaron la revelación, y no es un texto directo sobre el método de interpretación. Pero muestra un principio que sí está en la base de nuestra regla: las cosas del Espíritu se entienden en conexión con las demás cosas del Espíritu, y no con la sabiduría humana como clave."
 ],
 [
 "p",
-"Y ya que estamos hablando de honestidad, quiero mostrarte un ejemplo de cómo la regla de hoy nos protege incluso cuando usamos versículos que parecen hablar de ella. Muchos predicadores han citado Isaías veintiocho, diez como un modelo de estudio bíblico: mandato sobre mandato, renglón tras renglón, línea sobre línea, un poquito allí, otro poquito allá. Mandato es tsav, hache seis mil seiscientos setenta y tres, que Strong explica como un mandato, una orden. Pero si lees el contexto, desde el versículo siete, descubrirás que estas palabras están en boca de los sacerdotes y profetas borrachos de Jerusalén, que se burlaban de Isaías como si les hablara a niños recién destetados. Es una burla, no un método. Y el versículo trece dice que la palabra de Jehová les sería así, mandato sobre mandato, para que vayan y caigan de espaldas. Es decir, el que desprecia la palabra clara de Dios la recibirá como un balbuceo incomprensible, en juicio. Fíjate en lo que acaba de ocurrir: leer el contexto nos ha impedido usar mal un versículo. Esa es exactamente la disciplina que la regla de hoy nos enseña."
+"Y ya que estamos hablando de honestidad, quiero mostrarte un ejemplo de cómo la regla de hoy nos protege incluso cuando usamos versículos que parecen hablar de ella. Muchos predicadores han citado Isaías veintiocho, diez como un modelo de estudio bíblico: mandato sobre mandato, renglón tras renglón, línea sobre línea, un poquito allí, otro poquito allá. Mandato es tsav[8], que Strong glosa como un mandato, una orden. Pero si lees el contexto, desde el versículo siete, descubrirás que estas palabras están en boca de los sacerdotes y profetas borrachos de Jerusalén, que se burlaban de Isaías como si les hablara a niños recién destetados. Es una burla, no un método. Y el versículo trece dice que la palabra de Jehová les sería así, mandato sobre mandato, para que vayan y caigan de espaldas. Es decir, el que desprecia la palabra clara de Dios la recibirá como un balbuceo incomprensible, en juicio. en lo que acaba de ocurrir: leer el contexto nos ha impedido usar mal un versículo. Esa es exactamente la disciplina que la regla de hoy nos enseña."
 ],
 [
 "h",
@@ -182,15 +170,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El apóstol Pablo, en Romanos doce, hablando de los dones, dice que el que tiene el don de profecía debe usarlo conforme a la medida de la fe. Escucha."
-],
-[
-"q",
-"«De manera que, teniendo diferentes dones, según la gracia que nos es dada, si el de profecía, úsese conforme a la medida de la fe;» Así dice Romanos, capítulo doce, versículo seis."
+"El apóstol Pablo, en Romanos doce, hablando de los dones, dice que el que tiene el don de profecía debe usarlo conforme a la medida de la fe. De manera que, teniendo diferentes dones, según la gracia que nos es dada, si el de profecía, úsese conforme a la medida de la fe; Romanos 12:6."
 ],
 [
 "p",
-"La expresión conforme a la medida de la fe traduce en griego katá tēn analogían tēs písteōs. Analogía es ge trescientos cincuenta y seis, que el diccionario de Strong explica sencillamente como proporción. Literalmente, Pablo dice según la proporción de la fe. Los intérpretes discuten si aquí la fe significa la fe subjetiva del que profetiza, es decir, la medida de fe que Dios le dio, o la fe objetiva, el cuerpo de doctrina creído por la iglesia. Pero de esta expresión tomaron los teólogos el nombre de un principio que sí está enseñado en toda la Biblia: la analogía de la fe, es decir, que toda interpretación debe guardar proporción y armonía con el conjunto de la verdad revelada."
+"La expresión conforme a la medida de la fe traduce en griego katá tēn analogían tēs písteōs. Analogía es [16], que el diccionario de Strong explica sencillamente como proporción. Literalmente, Pablo dice según la proporción de la fe. Los intérpretes discuten si aquí la fe significa la fe subjetiva del que profetiza, es decir, la medida de fe que Dios le dio, o la fe objetiva, el cuerpo de doctrina creído por la iglesia. Pero de esta expresión tomaron los teólogos el nombre de un principio que sí está enseñado en toda la Biblia: la analogía de la fe, es decir, que toda interpretación debe guardar proporción y armonía con el conjunto de la verdad revelada."
 ],
 [
 "p",
@@ -222,15 +206,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Veamos cómo lo hicieron los apóstoles en un momento decisivo. En Hechos quince, la iglesia de Jerusalén se reunió para resolver si los gentiles que creían debían circuncidarse y guardar la ley de Moisés. Pedro contó cómo Dios había dado el Espíritu Santo a los gentiles en casa de Cornelio. Pablo y Bernabé contaron las señales que Dios había hecho entre los gentiles. Y entonces Jacobo, el hermano del Señor, tomó la palabra. Escucha."
-],
-[
-"q",
-"«Y cuando ellos callaron, Jacobo respondió diciendo: Varones hermanos, oídme. Simón ha contado cómo Dios visitó por primera vez a los gentiles, para tomar de ellos pueblo para su nombre. Y con esto concuerdan las palabras de los profetas, como está escrito: Después de esto volveré Y reedificaré el tabernáculo de David, que está caído; Y repararé sus ruinas, Y lo volveré a levantar, Para que el resto de los hombres busque al Señor, Y todos los gentiles, sobre los cuales es invocado mi nombre,» Así dice Hechos, capítulo quince, versículos trece al diecisiete."
+"Veamos cómo lo hicieron los apóstoles en un momento decisivo. En Hechos quince, la iglesia de Jerusalén se reunió para resolver si los gentiles que creían debían circuncidarse y guardar la ley de Moisés. Pedro contó cómo Dios había dado el Espíritu Santo a los gentiles en casa de Cornelio. Pablo y Bernabé contaron las señales que Dios había hecho entre los gentiles. Y entonces Jacobo, el hermano del Señor, tomó la palabra. Y cuando ellos callaron, Jacobo respondió diciendo: Varones hermanos, oídme. Simón ha contado cómo Dios visitó por primera vez a los gentiles, para tomar de ellos pueblo para su nombre. Y con esto concuerdan las palabras de los profetas, como está escrito: Después de esto volveré Y reedificaré el tabernáculo de David, que está caído; Y repararé sus ruinas, Y lo volveré a levantar, Para que el resto de los hombres busque al Señor, Y todos los gentiles, sobre los cuales es invocado mi nombre, Hechos 15:13-17."
 ],
 [
 "p",
-"Fíjate en el método. Jacobo no decidió el asunto solamente por la experiencia de Pedro ni por las señales de Pablo. Dijo: y con esto concuerdan las palabras de los profetas, como está escrito. Concuerdan es symphōnéō, ge cuatro mil ochocientos cincuenta y seis, que el diccionario de Strong explica como estar en armonía, concordar. De ahí viene nuestra palabra sinfonía. Jacobo citó Amós nueve, la promesa de que Dios reedificaría el tabernáculo caído de David para que el resto de los hombres busque al Señor, y todos los gentiles sobre los cuales es invocado su nombre. Los acontecimientos se interpretaron a la luz de la Escritura, y la Escritura se entendió a la luz de su cumplimiento. La Confesión de Westminster cita precisamente este pasaje como prueba de que la Escritura se interpreta con la Escritura."
+"en el método. Jacobo no decidió el asunto solamente por la experiencia de Pedro ni por las señales de Pablo. Dijo: y con esto concuerdan las palabras de los profetas, como está escrito. Concuerdan es symphōnéō[9], que en la concordancia de Strong se glosa como estar en armonía, concordar. De ahí viene nuestra palabra sinfonía. Jacobo citó Amós nueve, la promesa de que Dios reedificaría el tabernáculo caído de David para que el resto de los hombres busque al Señor, y todos los gentiles sobre los cuales es invocado su nombre. Los acontecimientos se interpretaron a la luz de la Escritura, y la Escritura se entendió a la luz de su cumplimiento. Aquella confesión histórica cita precisamente este pasaje como prueba de que la Escritura se interpreta con la Escritura."
 ],
 [
 "p",
@@ -270,7 +250,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Pero toda herramienta puede usarse mal, y conviene conocer los peligros. El primero es el que podríamos llamar versiculitis: saltar de un versículo a otro por una palabra en común, sin leer ningún contexto, y construir así una doctrina con piezas sueltas. Que dos versículos usen la misma palabra no significa que hablen de lo mismo. El segundo peligro es imponer a la Biblia un sistema previo y usar la regla de hoy solo para confirmar lo que ya pensábamos, escogiendo los pasajes que nos convienen y olvidando los demás. La analogía de la fe es la armonía de toda la Escritura, no la armonía de nuestras opiniones favoritas. Y el tercer peligro es olvidar el carácter progresivo de la revelación, y leer en un texto antiguo, sin más, todo lo que se reveló siglos después, como si el autor original ya lo supiera todo. El buen intérprete distingue lo que el autor humano entendió de lo que el Autor divino estaba preparando."
+"Pero toda herramienta puede usarse mal, y conviene conocer los peligros. El primero es el que podríamos llamar lectura fragmentaria: saltar de un versículo a otro por una palabra en común, sin leer ningún contexto, y construir así una doctrina con piezas sueltas. Que dos versículos usen la misma palabra no significa que hablen de lo mismo. El segundo peligro es imponer a la Biblia un sistema previo y usar la regla de hoy solo para confirmar lo que ya pensábamos, escogiendo los pasajes que nos convienen y olvidando los demás. La analogía de la fe es la armonía de toda la Escritura, no la armonía de nuestras opiniones favoritas. Y el tercer peligro es olvidar el carácter progresivo de la revelación, y leer en un texto antiguo, sin más, todo lo que se reveló siglos después, como si el autor original ya lo supiera todo. El buen intérprete distingue lo que el autor humano entendió de lo que el Autor divino estaba preparando."
 ],
 [
 "p",
@@ -282,7 +262,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios. Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.» Así dice Juan, capítulo tres, versículos cinco al seis."
+"«Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios. Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es» Juan 3:5-6."
 ],
 [
 "p",
@@ -290,11 +270,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primer paso, el contexto inmediato. El versículo tres dice nacer de nuevo; el versículo cinco dice nacer de agua y del Espíritu; y el versículo seis y el ocho hablan solo del que es nacido del Espíritu. Es decir, el énfasis del pasaje está en la obra del Espíritu. Además, la expresión de nuevo es ánōthen, ge quinientos nueve, que el diccionario de Strong explica como de arriba, y por implicación de nuevo. Es un nacimiento que viene de arriba, de Dios."
+"Primer paso, el contexto inmediato. El versículo tres dice nacer de nuevo; el versículo cinco dice nacer de agua y del Espíritu; y el versículo seis y el ocho hablan solo del que es nacido del Espíritu. Es decir, el énfasis del pasaje está en la obra del Espíritu. Además, la expresión de nuevo es ánōthen[10], que en la concordancia de Strong se glosa como de arriba, y por implicación de nuevo. Es un nacimiento que viene de arriba, de Dios."
 ],
 [
 "p",
-"Segundo paso, una pista que el mismo Señor nos da. En el versículo diez, él le dice a Nicodemo: ¿eres tú maestro de Israel, y no sabes esto? Maestro es didáskalos, ge mil trescientos veinte, instructor. El Señor esperaba que un maestro de las Escrituras hebreas entendiera de qué hablaba. Es decir, la clave de agua y Espíritu debía estar en el Antiguo Testamento, la Biblia que Nicodemo enseñaba."
+"Segundo paso, una pista que el mismo Señor nos da. En el versículo diez, él le dice a Nicodemo: ¿eres tú maestro de Israel, y no sabes esto? Maestro es didáskalos[11], instructor. El Señor esperaba que un maestro de las Escrituras hebreas entendiera de qué hablaba. Es decir, la clave de agua y Espíritu debía estar en el Antiguo Testamento, la Biblia que Nicodemo enseñaba."
 ],
 [
 "p",
@@ -302,11 +282,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Esparciré sobre vosotros agua limpia, y seréis limpiados de todas vuestras inmundicias; y de todos vuestros ídolos os limpiaré. Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne. Y pondré dentro de vosotros mi Espíritu, y haré que andéis en mis estatutos, y guardéis mis preceptos, y los pongáis por obra.» Así dice Ezequiel, capítulo treinta y seis, versículos veinticinco al veintisiete."
+"«Esparciré sobre vosotros agua limpia, y seréis limpiados de todas vuestras inmundicias; y de todos vuestros ídolos os limpiaré. Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros; y quitaré de vuestra carne el corazón de piedra, y os daré un corazón de carne. Y pondré dentro de vosotros mi Espíritu, y haré que andéis en mis estatutos, y guardéis mis preceptos, y los pongáis por obra» Ezequiel 36:25-27."
 ],
 [
 "p",
-"Esparciré sobre vosotros agua limpia, y seréis limpiados de todas vuestras inmundicias. Limpia es tahor, hache dos mil ochocientos ochenta y nueve, puro, y limpiados es el verbo taher, hache dos mil ochocientos noventa y uno, ser puro, quedar limpio. Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros. Y pondré dentro de vosotros mi Espíritu, donde Espíritu es rúaj, hache siete mil trescientos siete, la palabra que significa viento, aliento y espíritu, la misma que vimos en el día cinco. Fíjate además en que el Señor, en Juan tres, ocho, usa la imagen del viento que sopla de donde quiere; en griego, la misma palabra pneûma sirve para viento y para espíritu, como rúaj en hebreo."
+"Esparciré sobre vosotros agua limpia, y seréis limpiados de todas vuestras inmundicias. Limpia es tahor[12], puro, y limpiados es el verbo taher[13], ser puro, quedar limpio. Os daré corazón nuevo, y pondré espíritu nuevo dentro de vosotros. Y pondré dentro de vosotros mi Espíritu, donde Espíritu es rúaj[14], la palabra que significa viento, aliento y espíritu, la misma que vimos en el día cinco. además en que el Señor, en Juan tres, ocho, usa la imagen del viento que sopla de donde quiere; en griego, la misma palabra pneûma sirve para viento y para espíritu, como rúaj en hebreo."
 ],
 [
 "p",
@@ -330,11 +310,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Escudriñad las Escrituras; porque a vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí; y no queréis venir a mí para que tengáis vida.» Así dice Juan, capítulo cinco, versículos treinta y nueve al cuarenta."
+"«Escudriñad las Escrituras; porque a vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí; y no queréis venir a mí para que tengáis vida» Juan 5:39-40."
 ],
 [
 "p",
-"Escudriñad las Escrituras; porque a vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí; y no queréis venir a mí para que tengáis vida. Escudriñar es ereunáō, ge dos mil cuarenta y cinco, que el diccionario de Strong explica como buscar, y en sentido figurado investigar. Estos hombres escudriñaban las Escrituras con una diligencia admirable. Contaban sus letras, conocían de memoria pasajes enteros, discutían cada detalle de la ley. Y sin embargo no veían de quién hablaban. Escudriñaban el mapa y no querían ir al lugar que el mapa señalaba."
+"Escudriñad las Escrituras; porque a vosotros os parece que en ellas tenéis la vida eterna; y ellas son las que dan testimonio de mí; y no queréis venir a mí para que tengáis vida. Escudriñar es ereunáō[15], que en la concordancia de Strong se glosa como buscar, y en sentido figurado investigar. Estos hombres escudriñaban las Escrituras con una diligencia admirable. Contaban sus letras, conocían de memoria pasajes enteros, discutían cada detalle de la ley. Y sin embargo no veían de quién hablaban. Escudriñaban el mapa y no querían ir al lugar que el mapa señalaba."
 ],
 [
 "p",
@@ -350,11 +330,67 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Recapitulemos el camino de hoy. Aprendimos la regla de los reformadores, la Escritura es intérprete de la Escritura, y la frase de la Confesión de Westminster: la regla infalible para interpretar la Biblia es la Biblia misma. Distinguimos la analogía de la Escritura, que compara pasajes sobre el mismo asunto, y la analogía de la fe, que asegura que ninguna interpretación puede contradecir la doctrina clara de muchos pasajes. Caminamos a Emaús con dos discípulos tristes, a quienes el Señor, comenzando desde Moisés y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían, y vimos cómo les ardía el corazón. En el pináculo del templo aprendimos que escrito está también, y que ningún versículo debe usarse contra otro. En Berea vimos a los nobles que escudriñaban cada día las Escrituras para comprobar lo que oían. Con Isaías veintiocho vimos cómo el contexto impide usar mal un versículo. Aplicamos la analogía de la fe a la fe y las obras, a la deidad del Hijo, a un pasaje oscuro y al lenguaje figurado. Vimos cómo el Nuevo Testamento interpreta al Antiguo, con Jacobo en el concilio de Jerusalén. Aprendimos cinco herramientas y tres peligros. Y terminamos con Cristo, de quien dan testimonio todas las Escrituras."
+"Recapitulemos el camino de hoy. Aprendimos la regla bíblica: la Escritura es intérprete de la Escritura, y la frase de aquella confesión histórica: la regla infalible para interpretar la Biblia es la Biblia misma. Distinguimos la analogía de la Escritura, que compara pasajes sobre el mismo asunto, y la analogía de la fe, que asegura que ninguna interpretación puede contradecir la doctrina clara de muchos pasajes. Caminamos a Emaús con dos discípulos tristes, a quienes el Señor, comenzando desde Moisés y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían, y vimos cómo les ardía el corazón. En el pináculo del templo aprendimos que escrito está también, y que ningún versículo debe usarse contra otro. En Berea vimos a los nobles que escudriñaban cada día las Escrituras para comprobar lo que oían. Con Isaías veintiocho vimos cómo el contexto impide usar mal un versículo. Aplicamos la analogía de la fe a la fe y las obras, a la deidad del Hijo, a un pasaje oscuro y al lenguaje figurado. Vimos cómo el Nuevo Testamento interpreta al Antiguo, con Jacobo en el concilio de Jerusalén. Aprendimos cinco herramientas y tres peligros. Y terminamos con Cristo, de quien dan testimonio todas las Escrituras."
 ],
 [
 "h",
-"Repaso"
+"Status quaestionis. ¿Quién tiene la última palabra sobre un texto?"
+],
+[
+"p",
+"Si la última palabra la tiene el predicador carismático, la Escritura queda de adorno. Si la tiene el sentimiento, el texto se vuelve espejo. Si la tiene una tradición que no se deja examinar, se ha añadido otra norma. La respuesta de esta lección es más severa y más libre a la vez: la última palabra la tiene la Escritura misma, leída en su lengua, su contexto y su canon, con la analogía de la fe, bajo la iluminación del Espíritu, en la comunión de los santos que escudriñan. Emaús autoriza el método; Berea lo eclesializa; el desierto lo defiende contra el diablo citador."
+],
+[
+"h",
+"Hechos 15 como caso eclesial"
+],
+[
+"p",
+"En Jerusalén, cuando se discute si los gentiles deben circuncidarse para ser salvos, Jacobo no impone una ocurrencia de mesa. Cita a los profetas: Y con esto concuerdan las palabras de los profetas, como está escrito: Hechos 15:15. El concilio oye la experiencia de Pedro y Pablo, y la somete al texto. La Escritura tiene la última palabra en la asamblea. Ese es el mismo espíritu de Emaús y de Berea, ahora en forma de decisión pastoral. Quien hoy quiera resolver un texto oscuro inventando una revelación privada, o torciendo un versículo contra el claro testimonio del canon, se aparta de este camino. La hermenéutica doctoral no es más hábil que la apostólica: es más humilde delante del mismo libro."
+],
+[
+"h",
+"Ejercicio doctoral. Un caso hasta el final: el tentador y Deuteronomio"
+],
+[
+"p",
+"La regla —la Escritura se interpreta con la Escritura— no se aprende de memoria sola; se camina. Tomemos el caso que el mismo Señor dejó en el desierto. El tentador cita el Salmo: Al diablo le dijo: Si eres Hijo de Dios, échate abajo; porque escrito está: A sus ángeles mandará acerca de ti, y, en sus manos te sostendrán, para que no tropieces con tu pie en piedra. Mateo 4:6. Hay cita. Hay «escrito está». Y hay abuso: se arranca la promesa de su contexto de confianza y se convierte en un salto que tienta a Dios. Jesús no responde con una experiencia, ni con un silencio místico. Responde con otra Escritura: Jesús le dijo: Escrito está también: No tentarás al Señor tu Dios. Mateo 4:7. El «también» es el nervio. Una Escritura juzga el uso de otra. El claro manda sobre el retorcido. El contexto del pacto —no tentarás— encierra la promesa del Salmo dentro de la obediencia. Así se hace, en miniatura, lo que en Emaús se hace a lo largo: comenzando desde Moisés y siguiendo por los profetas, se declara lo que de Él dicen. Quien solo acumula citas sin analogía puede, como el tentador, hablar Biblia contra Biblia. Quien deja que la Escritura se interprete a sí misma, corta derecho."
+],
+[
+"p",
+"—A. S."
+],
+[
+"p",
+"Hay que distinguir aquí, con cuidado, dos reglas que a veces se confunden en el oído. La analogía de la Escritura dice que un pasaje se lee a la luz de otros pasajes: el claro ilumina al oscuro, el conjunto encierra al fragmento, el uso que el Espíritu hace del Antiguo en el Nuevo no es un accidente. La analogía de la fe dice que ninguna interpretación puede contradecir el cuerpo de la doctrina que la misma Escritura enseña con claridad: un Dios, un mediador, justificación por la fe, resurrección. No son dos biblias; son dos movimientos del mismo respeto al texto. En Emaús, el Señor no inventa un tercer testamento: abre el entendimiento para que comprendan las Escrituras que ya tenían. El corazón que arde no arde por una técnica; arde porque el texto, bien leído, conduce a Cristo."
+],
+[
+"p",
+"Los de Berea quedan como el contrapunto eclesial de esa misma regla. Recibieron la palabra con solicitud, escudriñando cada día si estas cosas eran así. Escudriñar no es desconfiar del apóstol por deporte; es honrar la Escritura por encima del predicador. Pablo mismo se somete a ese examen. La autoridad del maestro es real y es derivada. Cuando el día treinta vuelva sobre esta regla, no habrá que bautizarla con el nombre de una confesión: bastará llamarla por lo que es, Escritura que interpreta Escritura."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que se da a conocer en todo el canon, no en un versículo aislado."
+],
+[
+"p",
+"Convicción de pecado: haber citado para ganar, no para oír."
+],
+[
+"p",
+"Arrepentimiento y conversión: volver al camino de Emaús, donde el texto conduce a Cristo."
+],
+[
+"p",
+"Mantenerse firme: escudriñar cada día, como los de Berea, si estas cosas son así."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -366,7 +402,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Segunda pregunta. ¿Por qué un pasaje tiene un solo sentido, según la Confesión de Westminster? Respuesta: porque su significado es el que el Espíritu Santo quiso darle por medio del autor humano; puede tener muchas aplicaciones, pero un solo sentido."
+"Segunda pregunta. ¿Por qué un pasaje tiene un solo sentido, según aquella confesión histórica? Respuesta: porque su significado es el que el Espíritu Santo quiso darle por medio del autor humano; puede tener muchas aplicaciones, pero un solo sentido."
 ],
 [
 "p",
@@ -442,7 +478,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -462,67 +498,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué la Escritura puede interpretarse a sí misma?"
+"Primera pregunta. ¿Por qué la Escritura puede interpretarse a sí misma? Pausa para responder. Respuesta: porque tiene un solo Autor divino que no se contradice; lo que dice en un lugar ilumina y no se opone a lo que dice en otro."
 ],
 [
 "p",
-"Respuesta: porque tiene un solo Autor divino que no se contradice; lo que dice en un lugar ilumina y no se opone a lo que dice en otro."
+"Segunda pregunta. ¿Qué textos del Antiguo Testamento remiten al Mesías según las referencias de Lucas veinticuatro, veintisiete en el Tesoro del conocimiento bíblico? Nombra al menos tres. Pausa para responder. Respuesta: entre otros, Génesis tres, quince; Génesis cuarenta y nueve, diez; Deuteronomio dieciocho, quince; Isaías cincuenta y tres; Miqueas cinco, dos; y Zacarías nueve, nueve."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué textos del Antiguo Testamento remiten al Mesías según las referencias de Lucas veinticuatro, veintisiete en el Tesoro del conocimiento bíblico? Nombra al menos tres."
+"Tercera pregunta. ¿Qué enseña la palabra también en Mateo cuatro, siete? Pausa para responder. Respuesta: que un versículo debe leerse junto con los demás; el Salmo noventa y uno no puede significar algo que contradiga Deuteronomio seis, dieciséis."
 ],
 [
 "p",
-"Respuesta: entre otros, Génesis tres, quince; Génesis cuarenta y nueve, diez; Deuteronomio dieciocho, quince; Isaías cincuenta y tres; Miqueas cinco, dos; y Zacarías nueve, nueve."
+"Cuarta pregunta. ¿Cómo debemos escuchar un sermón según el ejemplo de Berea? Pausa para responder. Respuesta: con avidez y con la Biblia abierta, buscando los pasajes, leyendo el contexto y comprobando que el predicador dice lo que el texto dice."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué enseña la palabra también en Mateo cuatro, siete?"
+"Quinta pregunta. ¿Cómo ayudan los pasajes claros cuando un texto oscuro no tiene paralelo, como el de los que se bautizan por los muertos? Pausa para responder. Respuesta: ponen un cerco alrededor del pasaje oscuro; aunque no lo expliquen del todo, impiden interpretaciones que contradigan la enseñanza clara, como Hebreos nueve, veintisiete."
 ],
 [
 "p",
-"Respuesta: que un versículo debe leerse junto con los demás; el Salmo noventa y uno no puede significar algo que contradiga Deuteronomio seis, dieciséis."
+"Sexta pregunta. ¿Cómo se entiende el Padre mayor es que yo a la luz de la analogía de la fe? Pausa para responder. Respuesta: a la luz de la encarnación: el Hijo, que es Dios, tomó forma de siervo y se sujetó voluntariamente al Padre, como enseñan Juan uno, Juan diez, treinta y Filipenses dos."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Cómo debemos escuchar un sermón según el ejemplo de Berea?"
+"Séptima pregunta. ¿Qué es la lectura fragmentaria y por qué es peligrosa? Pausa para responder. Respuesta: es saltar de versículo en versículo por una palabra en común, sin leer el contexto, y construir doctrinas con piezas sueltas; es peligrosa porque dos versículos con la misma palabra no siempre hablan de lo mismo."
 ],
 [
 "p",
-"Respuesta: con avidez y con la Biblia abierta, buscando los pasajes, leyendo el contexto y comprobando que el predicador dice lo que el texto dice."
-],
-[
-"p",
-"Quinta pregunta. ¿Cómo ayudan los pasajes claros cuando un texto oscuro no tiene paralelo, como el de los que se bautizan por los muertos?"
-],
-[
-"p",
-"Respuesta: ponen un cerco alrededor del pasaje oscuro; aunque no lo expliquen del todo, impiden interpretaciones que contradigan la enseñanza clara, como Hebreos nueve, veintisiete."
-],
-[
-"p",
-"Sexta pregunta. ¿Cómo se entiende el Padre mayor es que yo a la luz de la analogía de la fe?"
-],
-[
-"p",
-"Respuesta: a la luz de la encarnación: el Hijo, que es Dios, tomó forma de siervo y se sujetó voluntariamente al Padre, como enseñan Juan uno, Juan diez, treinta y Filipenses dos."
-],
-[
-"p",
-"Séptima pregunta. ¿Qué es la versiculitis y por qué es peligrosa?"
-],
-[
-"p",
-"Respuesta: es saltar de versículo en versículo por una palabra en común, sin leer el contexto, y construir doctrinas con piezas sueltas; es peligrosa porque dos versículos con la misma palabra no siempre hablan de lo mismo."
-],
-[
-"p",
-"Octava pregunta. ¿En qué termina siempre la regla de que la Escritura se interpreta con la Escritura?"
-],
-[
-"p",
-"Respuesta: en Cristo, porque todas las Escrituras dan testimonio de él, y él es el hilo que une Génesis con Apocalipsis."
+"Octava pregunta. ¿En qué termina siempre la regla de que la Escritura se interpreta con la Escritura? Pausa para responder. Respuesta: en Cristo, porque todas las Escrituras dan testimonio de él, y él es el hilo que une Génesis con Apocalipsis."
 ],
 [
 "h",
@@ -534,7 +538,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho! ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria? Y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían.» Así dice Lucas, capítulo veinticuatro, versículos veinticinco al veintisiete."
+"«Entonces él les dijo: ¡Oh insensatos, y tardos de corazón para creer todo lo que los profetas han dicho! ¿No era necesario que el Cristo padeciera estas cosas, y que entrara en su gloria? Y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían» Lucas 24:25-27."
 ],
 [
 "p",
@@ -562,11 +566,83 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían.» Así dice Lucas, capítulo veinticuatro, versículo veintisiete."
+"«Y comenzando desde Moisés, y siguiendo por todos los profetas, les declaraba en todas las Escrituras lo que de él decían» Lucas 24:27."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego diermēneúō, G1329."
+],
+[
+"p",
+"[2] Griego kaíō, G2545."
+],
+[
+"p",
+"[3] Griego dianoígō, G1272."
+],
+[
+"p",
+"[4] Griego pálin, G3825."
+],
+[
+"p",
+"[5] Griego gráphō, G1125."
+],
+[
+"p",
+"[6] Griego anakrínō, G350."
+],
+[
+"p",
+"[7] Griego synkrínō, G4793."
+],
+[
+"p",
+"[8] Hebreo tsav, H6673."
+],
+[
+"p",
+"[9] Griego symphōnéō, G4856."
+],
+[
+"p",
+"[10] Griego ánōthen, G509."
+],
+[
+"p",
+"[11] Griego didáskalos, G1320."
+],
+[
+"p",
+"[12] Hebreo tahor, H2889."
+],
+[
+"p",
+"[13] Hebreo taher, H2891."
+],
+[
+"p",
+"[14] Hebreo rúaj, H7307."
+],
+[
+"p",
+"[15] Griego ereunáō, G2045."
+],
+[
+"p",
+"[16] Griego Strong G356."
 ]
 ];
 export default bloques;

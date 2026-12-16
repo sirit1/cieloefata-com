@@ -6,16 +6,19 @@ import { SeguirActo } from "@/components/seguir-acto";
 import { Volver } from "@/components/volver";
 import { estudioSemanaSlug, tratadoMesSlug } from "@/lib/calendario";
 import { esTratado, PARA_QUIEN } from "@/lib/clasificacion";
-import { ESTUDIOS_DRIVE } from "@/lib/catalogo";
-import { ESTUDIOS_INDICE, indiceEstudio, type IndiceEstudio } from "@/lib/estudios-indice";
+import { indiceEstudio, type IndiceEstudio } from "@/lib/estudios-indice";
 import { etiquetaEstudio, etiquetaTratado } from "@/lib/etiquetas";
+import { brevesDelIndice, enlacesEstudios, estudiosDelIndice } from "@/lib/listados";
 import { LABORATORIOS } from "@/lib/verdad";
-import { TRATADOS_INDICE } from "@/lib/tratados-indice";
 
+import { BreadcrumbJsonLd, ColeccionJsonLd } from "@/components/json-ld";
 import { Subir } from "@/components/subir";
 import { pageHead, tituloSeccion } from "@/lib/seo";
 import { InsigniaTipo } from "@/components/insignia-tipo";
 import { portadaV2 } from "@/lib/libros/v2";
+
+const DESCRIPCION_ESTUDIOS =
+  "Estudios bíblicos: un pasaje completo, leído con el método V.E.R.D.A.D., hasta un paso concreto de obediencia.";
 
 function Miniatura({ slug }: { slug: string }) {
   const src = portadaV2(slug);
@@ -31,8 +34,7 @@ export const Route = createFileRoute("/estudios/")({
     pageHead({
       path: "/estudios",
       title: tituloSeccion("Estudios"),
-      description:
-        "Estudios bíblicos: un pasaje completo, leído con el método V.E.R.D.A.D., hasta un paso concreto de obediencia.",
+      description: DESCRIPCION_ESTUDIOS,
       detalle:
         "Cada estudio recorre un pasaje completo con el método V.E.R.D.A.D. —Ver, Entorno, Revelación, Doctrina, Argumento y Decisión—. Primero leemos el capítulo entero; después lo estudiamos juntos hasta llegar a un paso concreto de obediencia, que conviene compartir con alguien de confianza.",
     }),
@@ -41,13 +43,8 @@ export const Route = createFileRoute("/estudios/")({
 function EstudiosPage() {
   const slugSemana = estudioSemanaSlug();
   const semana = indiceEstudio(slugSemana);
-  const publicados = [
-    ...ESTUDIOS_DRIVE.map((slug) => indiceEstudio(slug)).filter(
-      (s): s is IndiceEstudio => Boolean(s),
-    ),
-    ...ESTUDIOS_INDICE.filter((s) => Boolean(s.obraHref)),
-  ].filter((s) => !esTratado(s.slug));
-  const breves = TRATADOS_INDICE.filter((t) => !esTratado(t.slug));
+  const publicados = estudiosDelIndice();
+  const breves = brevesDelIndice();
   const mes = breves.find((t) => t.slug === tratadoMesSlug());
   const labs = LABORATORIOS.map((lab) => ({
     lab,
@@ -56,6 +53,18 @@ function EstudiosPage() {
 
   return (
     <main id="contenido" className="casa-estudios pb-20">
+      <ColeccionJsonLd
+        name="Estudios bíblicos de Cielo Efata"
+        path="/estudios"
+        description={DESCRIPCION_ESTUDIOS}
+        items={enlacesEstudios()}
+      />
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Cielo Efata", path: "/" },
+          { name: "Estudios bíblicos", path: "/estudios" },
+        ]}
+      />
       <div className="mx-auto max-w-[1240px] px-4 pt-6">
         <Volver />
       </div>
@@ -68,7 +77,7 @@ function EstudiosPage() {
       <header className="casa-portada">
         <div className="izq">
           <p className="kicker">Estudios</p>
-          <h1>Estudios bíblicos</h1>
+          <h1>Estudios bíblicos de Cielo Efata</h1>
           <p className="casa-una-linea">{PARA_QUIEN.estudio}</p>
         </div>
         <div className="der">

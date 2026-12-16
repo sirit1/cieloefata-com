@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 17 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 17. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -26,35 +30,27 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El Señor Jesús va de camino hacia Jerusalén. Al pasar por una aldea, que por el evangelio de Juan sabemos que era Betania, a unos tres kilómetros de la ciudad, una mujer llamada Marta lo recibe en su casa. Y con el Señor vienen sus discípulos: trece hombres hambrientos, por lo menos. Escucha."
+"El Señor Jesús va de camino hacia Jerusalén. Al pasar por una aldea, que por el evangelio de Juan sabemos que era Betania, a unos tres kilómetros de la ciudad, una mujer llamada Marta lo recibe en su casa. Y con el Señor vienen sus discípulos: trece hombres hambrientos, por lo menos. Aconteció que yendo de camino, entró en una aldea; y una mujer llamada Marta le recibió en su casa. Esta tenía una hermana que se llamaba María, la cual, sentándose a los pies de Jesús, oía su palabra. Pero Marta se preocupaba con muchos quehaceres, y acercándose, dijo: Señor, ¿no te da cuidado que mi hermana me deje servir sola? Dile, pues, que me ayude. Lucas 10:38-40."
+],
+[
+"p",
+"en las dos hermanas. María, sentándose a los pies de Jesús, oía su palabra. Sentarse a los pies de un maestro era, en aquel tiempo, la postura del discípulo. Pablo dirá que fue instruido a los pies de Gamaliel. María toma el lugar del alumno ante el Maestro. Marta, en cambio, se preocupaba con muchos quehaceres. Preocuparse es perispáō[1], que en la concordancia de Strong se glosa como arrastrar de un lado a otro, y en sentido figurado distraer con cuidados. Marta no estaba haciendo nada malo; estaba sirviendo al Señor. Pero su servicio la arrastraba de un lado a otro, y la apartaba de él. Y entonces se acerca y se queja, no solo de su hermana, sino del mismo Señor: ¿no te da cuidado que mi hermana me deje servir sola? la respuesta."
 ],
 [
 "q",
-"«Aconteció que yendo de camino, entró en una aldea; y una mujer llamada Marta le recibió en su casa. Esta tenía una hermana que se llamaba María, la cual, sentándose a los pies de Jesús, oía su palabra. Pero Marta se preocupaba con muchos quehaceres, y acercándose, dijo: Señor, ¿no te da cuidado que mi hermana me deje servir sola? Dile, pues, que me ayude.» Así dice Lucas, capítulo diez, versículos treinta y ocho al cuarenta."
+"«Respondiendo Jesús, le dijo: Marta, Marta, afanada y turbada estás con muchas cosas. Pero sólo una cosa es necesaria; y María ha escogido la buena parte, la cual no le será quitada» Lucas 10:41-42."
 ],
 [
 "p",
-"Fíjate en las dos hermanas. María, sentándose a los pies de Jesús, oía su palabra. Sentarse a los pies de un maestro era, en aquel tiempo, la postura del discípulo. Pablo dirá que fue instruido a los pies de Gamaliel. María toma el lugar del alumno ante el Maestro. Marta, en cambio, se preocupaba con muchos quehaceres. Preocuparse es perispáō, ge cuatro mil cuarenta y nueve, que el diccionario de Strong explica como arrastrar de un lado a otro, y en sentido figurado distraer con cuidados. Marta no estaba haciendo nada malo; estaba sirviendo al Señor. Pero su servicio la arrastraba de un lado a otro, y la apartaba de él. Y entonces se acerca y se queja, no solo de su hermana, sino del mismo Señor: ¿no te da cuidado que mi hermana me deje servir sola? Escucha la respuesta."
-],
-[
-"q",
-"«Respondiendo Jesús, le dijo: Marta, Marta, afanada y turbada estás con muchas cosas. Pero sólo una cosa es necesaria; y María ha escogido la buena parte, la cual no le será quitada.» Así dice Lucas, capítulo diez, versículos cuarenta y uno al cuarenta y dos."
+"Marta, Marta. El Señor la llama dos veces por su nombre, con ternura. Afanada y turbada estás con muchas cosas. Afanada es merimnáō[2], estar ansioso, la misma palabra del Sermón del monte: no os afanéis por el día de mañana. Y turbada, en el texto recibido que sigue esta escuela, es tyrbázō[3], que Strong glosa como enturbiar, agitar, como el agua que se pone turbia cuando la remueven. Así estaba el alma de Marta: turbia, agitada por muchas cosas. Esta es la lectura del texto recibido en las ediciones de Estienne de mil quinientos cincuenta y de Scrivener de mil ochocientos noventa y cuatro, que siguen también la mayoría de los manuscritos. Las ediciones críticas modernas leen aquí otra palabra, thorybázō, emparentada con thorybéō[4], alborotarse, estar en tumulto. El sentido es casi el mismo: un alma revuelta y alborotada."
 ],
 [
 "p",
-"Marta, Marta. El Señor la llama dos veces por su nombre, con ternura. Afanada y turbada estás con muchas cosas. Afanada es merimnáō, ge tres mil trescientos nueve, estar ansioso, la misma palabra del Sermón del monte: no os afanéis por el día de mañana. Y turbada, en el texto recibido que sigue esta escuela, es tyrbázō, ge cinco mil ciento ochenta y dos, que Strong explica como enturbiar, agitar, como el agua que se pone turbia cuando la remueven. Así estaba el alma de Marta: turbia, agitada por muchas cosas. Esta es la lectura del texto recibido en las ediciones de Estienne de mil quinientos cincuenta y de Scrivener de mil ochocientos noventa y cuatro, que siguen también la mayoría de los manuscritos. Las ediciones críticas modernas leen aquí otra palabra, thorybázō, emparentada con thorybéō, ge dos mil trescientos cincuenta, alborotarse, estar en tumulto. El sentido es casi el mismo: un alma revuelta y alborotada."
+"Pero solo una cosa es necesaria. Y María ha escogido la buena parte, la cual no le será quitada. Parte es merís[5], porción, la parte que le toca a uno en una herencia. Es la misma idea del salmista: Jehová es la porción de mi herencia. Matthew Henry comenta que la piedad seria es la única cosa necesaria, porque nada sin ella nos hará verdadero bien en este mundo, y nada más que ella irá con nosotros al otro. Y añade una observación sobre la reprensión del Señor: la hizo llamándola por su nombre, porque las reprensiones hacen más bien cuando son personales, aplicadas a personas y casos concretos."
 ],
 [
 "p",
-"Pero solo una cosa es necesaria. Y María ha escogido la buena parte, la cual no le será quitada. Parte es merís, ge tres mil trescientos diez, porción, la parte que le toca a uno en una herencia. Es la misma idea del salmista: Jehová es la porción de mi herencia. Matthew Henry comenta que la piedad seria es la única cosa necesaria, porque nada sin ella nos hará verdadero bien en este mundo, y nada más que ella irá con nosotros al otro. Y añade una observación sobre la reprensión del Señor: la hizo llamándola por su nombre, porque las reprensiones hacen más bien cuando son personales, aplicadas a personas y casos concretos."
-],
-[
-"p",
-"Y fíjate en que la palabra afanada, merimnáō, aparece otra vez en una de las cartas más alegres del Nuevo Testamento, escrita por Pablo desde la prisión. Escucha."
-],
-[
-"q",
-"«Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús.» Así dice Filipenses, capítulo cuatro, versículos seis al siete."
+"Y fíjate en que la palabra afanada, merimnáō, aparece otra vez en una de las cartas más alegres del Nuevo Testamento, escrita por Pablo desde la prisión. Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús. Filipenses 4:6-7."
 ],
 [
 "p",
@@ -62,15 +58,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros.» Así dice primera de Pedro, capítulo cinco, versículo siete."
+"«echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros» 1 Pedro 5:7."
 ],
 [
 "p",
-"Echando toda vuestra ansiedad sobre él. Ansiedad es mérimna, ge tres mil trescientos ocho, el sustantivo de la misma familia, que Strong explica como solicitud, preocupación. Y la razón no es una técnica, sino una persona: porque él tiene cuidado de vosotros. Marta estaba afanada porque sentía que todo dependía de ella; María estaba en paz porque estaba a los pies del que tiene cuidado de todo. La vida devocional no es un lujo para los que tienen tiempo libre; es el remedio de Dios para el alma afanada."
+"Echando toda vuestra ansiedad sobre él. Ansiedad es mérimna[6], el sustantivo de la misma familia, que Strong glosa como solicitud, preocupación. Y la razón no es una técnica, sino una persona: porque él tiene cuidado de vosotros. Marta estaba afanada porque sentía que todo dependía de ella; María estaba en paz porque estaba a los pies del que tiene cuidado de todo. La vida devocional no es un lujo para los que tienen tiempo libre; es el remedio de Dios para el alma afanada."
 ],
 [
 "p",
-"Ahora escucha esto como estudiante de la Biblia. Hay una manera de estudiar la Escritura que se parece más a Marta que a María. Se puede estar muy ocupado con la Biblia, con sus palabras hebreas, sus números Strong, sus mapas y sus fechas, y estar afanado y turbado, arrastrado de un lado a otro, sin sentarse nunca a los pies del Señor para oír su palabra. El estudio es servicio, y es bueno. Pero si el servicio nos aparta del Señor del servicio, hemos perdido la buena parte. Este curso no quiere formar Martas cargadas de datos, sino Marías que, sentadas a los pies del Maestro, oyen su palabra."
+"esto como estudiante de la Biblia. Hay una manera de estudiar la Escritura que se parece más a Marta que a María. Se puede estar muy ocupado con la Biblia, con sus palabras hebreas, sus números Strong, sus mapas y sus fechas, y estar afanado y turbado, arrastrado de un lado a otro, sin sentarse nunca a los pies del Señor para oír su palabra. El estudio es servicio, y es bueno. Pero si el servicio nos aparta del Señor del servicio, hemos perdido la buena parte. Este curso no quiere formar Martas cargadas de datos, sino Marías que, sentadas a los pies del Maestro, oyen su palabra."
 ],
 [
 "h",
@@ -82,11 +78,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Levantándose muy de mañana, siendo aún muy oscuro, salió y se fue a un lugar desierto, y allí oraba. Y le buscó Simón, y los que con él estaban; y hallándole, le dijeron: Todos te buscan. El les dijo: Vamos a los lugares vecinos, para que predique también allí; porque para esto he venido.» Así dice Marcos, capítulo uno, versículos treinta y cinco al treinta y ocho."
+"«Levantándose muy de mañana, siendo aún muy oscuro, salió y se fue a un lugar desierto, y allí oraba. Y le buscó Simón, y los que con él estaban; y hallándole, le dijeron: Todos te buscan. El les dijo: Vamos a los lugares vecinos, para que predique también allí; porque para esto he venido» Marcos 1:35-38."
 ],
 [
 "p",
-"Levantándose muy de mañana, siendo aún muy oscuro, salió y se fue a un lugar desierto, y allí oraba. Orar es proseújomai, ge cuatro mil trescientos treinta y seis, que Strong explica como orar a Dios, suplicar, adorar. Y fíjate en el tiempo del verbo en el original: allí oraba, en una forma que indica una acción continuada. No fue una oración rápida antes de salir. Fue un tiempo prolongado de comunión con el Padre."
+"Levantándose muy de mañana, siendo aún muy oscuro, salió y se fue a un lugar desierto, y allí oraba. Orar es proseújomai[7], que Strong glosa como orar a Dios, suplicar, adorar. Y fíjate en el tiempo del verbo en el original: allí oraba, en una forma que indica una acción continuada. No fue una oración rápida antes de salir. Fue un tiempo prolongado de comunión con el Padre."
 ],
 [
 "p",
@@ -98,35 +94,27 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Lucas añade que esto no fue un hecho aislado. Escucha."
+"Lucas añade que esto no fue un hecho aislado. Pero su fama se extendía más y más; y se reunía mucha gente para oírle, y para que les sanase de sus enfermedades. Mas él se apartaba a lugares desiertos, y oraba. Lucas 5:15-16."
+],
+[
+"p",
+"Mas él se apartaba a lugares desiertos, y oraba. Apartarse es hypojōréō[8], retirarse en silencio. Y otra vez, en el original, la forma del verbo indica una costumbre: se apartaba una y otra vez. Cuanto más crecía su fama, más se retiraba a orar. Si el Hijo de Dios, que no tenía pecado, necesitaba retirarse a solas con el Padre, ¿cuánto más nosotros?"
+],
+[
+"p",
+"Y fue precisamente al ver al Señor orando que los discípulos le hicieron una petición. Aconteció que estaba Jesús orando en un lugar, y cuando terminó, uno de sus discípulos le dijo: Señor, enséñanos a orar, como también Juan enseñó a sus discípulos. Lucas 11:1."
+],
+[
+"p",
+"Señor, enséñanos a orar. en que no le dijeron: enséñanos a predicar, ni enséñanos a hacer milagros. Lo que más los impresionaba de su Maestro era su vida de oración. Y el Señor les dio un modelo que, en el Sermón del monte, aparece así."
 ],
 [
 "q",
-"«Pero su fama se extendía más y más; y se reunía mucha gente para oírle, y para que les sanase de sus enfermedades. Mas él se apartaba a lugares desiertos, y oraba.» Así dice Lucas, capítulo cinco, versículos quince al dieciséis."
+"«Vosotros, pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre. Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra. El pan nuestro de cada día, dánoslo hoy. Y perdónanos nuestras deudas, como también nosotros perdonamos a nuestros deudores. Y no nos metas en tentación, mas líbranos del mal; porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén» Mateo 6:9-13."
 ],
 [
 "p",
-"Mas él se apartaba a lugares desiertos, y oraba. Apartarse es hypojōréō, ge cinco mil doscientos noventa y ocho, retirarse en silencio. Y otra vez, en el original, la forma del verbo indica una costumbre: se apartaba una y otra vez. Cuanto más crecía su fama, más se retiraba a orar. Si el Hijo de Dios, que no tenía pecado, necesitaba retirarse a solas con el Padre, ¿cuánto más nosotros?"
-],
-[
-"p",
-"Y fue precisamente al ver al Señor orando que los discípulos le hicieron una petición. Escucha."
-],
-[
-"q",
-"«Aconteció que estaba Jesús orando en un lugar, y cuando terminó, uno de sus discípulos le dijo: Señor, enséñanos a orar, como también Juan enseñó a sus discípulos.» Así dice Lucas, capítulo once, versículo uno."
-],
-[
-"p",
-"Señor, enséñanos a orar. Fíjate en que no le dijeron: enséñanos a predicar, ni enséñanos a hacer milagros. Lo que más los impresionaba de su Maestro era su vida de oración. Y el Señor les dio un modelo que, en el Sermón del monte, aparece así."
-],
-[
-"q",
-"«Vosotros, pues, oraréis así: Padre nuestro que estás en los cielos, santificado sea tu nombre. Venga tu reino. Hágase tu voluntad, como en el cielo, así también en la tierra. El pan nuestro de cada día, dánoslo hoy. Y perdónanos nuestras deudas, como también nosotros perdonamos a nuestros deudores. Y no nos metas en tentación, mas líbranos del mal; porque tuyo es el reino, y el poder, y la gloria, por todos los siglos. Amén.» Así dice Mateo, capítulo seis, versículos nueve al trece."
-],
-[
-"p",
-"Vosotros, pues, oraréis así. El Señor no dice: repetiréis estas palabras y nada más, sino: oraréis así, de esta manera. El Padrenuestro es una oración para decir, y también un modelo para ordenar todas nuestras oraciones. Fíjate en su orden. Primero vienen tres peticiones por Dios: santificado sea tu nombre, venga tu reino, hágase tu voluntad. Después vienen tres peticiones por nosotros: el pan de cada día, el perdón de nuestras deudas, y la protección en la tentación. Primero Dios, después nosotros. Muchas veces nuestra oración es al revés: comenzamos con nuestras necesidades, y si queda tiempo, mencionamos la gloria de Dios."
+"Vosotros, pues, oraréis así. El Señor no dice: repetiréis estas palabras y nada más, sino: oraréis así, de esta manera. El Padrenuestro es una oración para decir, y también un modelo para ordenar todas nuestras oraciones. en su orden. Primero vienen tres peticiones por Dios: santificado sea tu nombre, venga tu reino, hágase tu voluntad. Después vienen tres peticiones por nosotros: el pan de cada día, el perdón de nuestras deudas, y la protección en la tentación. Primero Dios, después nosotros. Muchas veces nuestra oración es al revés: comenzamos con nuestras necesidades, y si queda tiempo, mencionamos la gloria de Dios."
 ],
 [
 "p",
@@ -138,15 +126,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a Jerusalén, a los primeros años de la iglesia. La iglesia crece rápidamente, y surge un problema: las viudas de los judíos de habla griega son desatendidas en la distribución diaria de alimentos. Es un problema real, de justicia y de amor. Y los apóstoles tienen que decidir qué hacer. Escucha."
-],
-[
-"q",
-"«Entonces los doce convocaron a la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, para servir a las mesas. Buscad, pues, hermanos, de entre vosotros a siete varones de buen testimonio, llenos del Espíritu Santo y de sabiduría, a quienes encarguemos de este trabajo. Y nosotros persistiremos en la oración y en el ministerio de la palabra.» Así dice Hechos, capítulo seis, versículos dos al cuatro."
+"Ahora vamos a Jerusalén, a los primeros años de la iglesia. La iglesia crece rápidamente, y surge un problema: las viudas de los judíos de habla griega son desatendidas en la distribución diaria de alimentos. Es un problema real, de justicia y de amor. Y los apóstoles tienen que decidir qué hacer. Entonces los doce convocaron a la multitud de los discípulos, y dijeron: No es justo que nosotros dejemos la palabra de Dios, para servir a las mesas. Buscad, pues, hermanos, de entre vosotros a siete varones de buen testimonio, llenos del Espíritu Santo y de sabiduría, a quienes encarguemos de este trabajo. Y nosotros persistiremos en la oración y en el ministerio de la palabra. Hechos 6:2-4."
 ],
 [
 "p",
-"No es justo que nosotros dejemos la palabra de Dios, para servir a las mesas. Fíjate en que los apóstoles no desprecian el servicio a las mesas. Al contrario, piden hombres de buen testimonio, llenos del Espíritu Santo y de sabiduría, para ese trabajo. Pero reconocen que su llamamiento es otro, y que si lo descuidan, la iglesia entera sufrirá. Y nosotros persistiremos en la oración y en el ministerio de la palabra. Persistir es proskarteréō, ge cuatro mil trescientos cuarenta y dos, que Strong explica como dedicarse con empeño, perseverar, ser constantemente diligente. Es la misma palabra de Hechos dos, cuarenta y dos: perseveraban en la doctrina de los apóstoles y en las oraciones."
+"No es justo que nosotros dejemos la palabra de Dios, para servir a las mesas. en que los apóstoles no desprecian el servicio a las mesas. Al contrario, piden hombres de buen testimonio, llenos del Espíritu Santo y de sabiduría, para ese trabajo. Pero reconocen que su llamamiento es otro, y que si lo descuidan, la iglesia entera sufrirá. Y nosotros persistiremos en la oración y en el ministerio de la palabra. Persistir es proskarteréō[9], que Strong glosa como dedicarse con empeño, perseverar, ser constantemente diligente. Es la misma palabra de Hechos dos, cuarenta y dos: perseveraban en la doctrina de los apóstoles y en las oraciones."
 ],
 [
 "p",
@@ -158,11 +142,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a Babilonia, unos sesenta años después de que Daniel fuera llevado cautivo siendo un joven. Daniel es ya un anciano, uno de los tres gobernadores del imperio persa bajo el rey Darío. Sus enemigos, envidiosos, no encuentran ninguna falta en él, y dicen: no hallaremos contra este Daniel ocasión alguna para acusarle, si no la hallamos contra él en relación con la ley de su Dios. Y convencen al rey de firmar un edicto: durante treinta días, nadie podrá orar a ningún dios u hombre fuera del rey, bajo pena de ser echado en el foso de los leones. Escucha lo que hizo Daniel."
+"Ahora vamos a Babilonia, unos sesenta años después de que Daniel fuera llevado cautivo siendo un joven. Daniel es ya un anciano, uno de los tres gobernadores del imperio persa bajo el rey Darío. Sus enemigos, envidiosos, no encuentran ninguna falta en él, y dicen: no hallaremos contra este Daniel ocasión alguna para acusarle, si no la hallamos contra él en relación con la ley de su Dios. Y convencen al rey de firmar un edicto: durante treinta días, nadie podrá orar a ningún dios u hombre fuera del rey, bajo pena de ser echado en el foso de los leones. lo que hizo Daniel."
 ],
 [
 "q",
-"«Cuando Daniel supo que el edicto había sido firmado, entró en su casa, y abiertas las ventanas de su cámara que daban hacia Jerusalén, se arrodillaba tres veces al día, y oraba y daba gracias delante de su Dios, como lo solía hacer antes.» Así dice Daniel, capítulo seis, versículo diez."
+"«Cuando Daniel supo que el edicto había sido firmado, entró en su casa, y abiertas las ventanas de su cámara que daban hacia Jerusalén, se arrodillaba tres veces al día, y oraba y daba gracias delante de su Dios, como lo solía hacer antes» Daniel 6:10."
 ],
 [
 "p",
@@ -174,15 +158,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y antes de dejar a Daniel, mira el contraste más doloroso de los evangelios. La noche en que el Señor fue entregado, en el huerto de Getsemaní, oró en agonía, y sus discípulos se durmieron. Escucha."
-],
-[
-"q",
-"«Vino luego a sus discípulos, y los halló durmiendo, y dijo a Pedro: ¿Así que no habéis podido velar conmigo una hora? Velad y orad, para que no entréis en tentación; el espíritu a la verdad está dispuesto, pero la carne es débil.» Así dice Mateo, capítulo veintiséis, versículos cuarenta al cuarenta y uno."
+"Y antes de dejar a Daniel, mira el contraste más doloroso de los evangelios. La noche en que el Señor fue entregado, en el huerto de Getsemaní, oró en agonía, y sus discípulos se durmieron. Vino luego a sus discípulos, y los halló durmiendo, y dijo a Pedro: ¿Así que no habéis podido velar conmigo una hora? Velad y orad, para que no entréis en tentación; el espíritu a la verdad está dispuesto, pero la carne es débil. Mateo 26:40-41."
 ],
 [
 "p",
-"¿Así que no habéis podido velar conmigo una hora? Velar es grēgoreúō, ge mil ciento veintisiete, que Strong explica como mantenerse despierto, vigilar. Y el Señor une las dos cosas: velad y orad, para que no entréis en tentación. Pedro había prometido esa misma noche que nunca lo negaría. Pero durmió cuando debía orar, y negó cuando debía confesar. Daniel oró cuando venía la prueba, y estuvo firme en el foso de los leones. Pedro durmió antes de la prueba, y cayó en el patio del sumo sacerdote. Y fíjate en la compasión del Señor: el espíritu a la verdad está dispuesto, pero la carne es débil. No se burla de su debilidad; le explica por qué necesita orar."
+"¿Así que no habéis podido velar conmigo una hora? Velar es grēgoreúō[10], que Strong glosa como mantenerse despierto, vigilar. Y el Señor une las dos cosas: velad y orad, para que no entréis en tentación. Pedro había prometido esa misma noche que nunca lo negaría. Pero durmió cuando debía orar, y negó cuando debía confesar. Daniel oró cuando venía la prueba, y estuvo firme en el foso de los leones. Pedro durmió antes de la prueba, y cayó en el patio del sumo sacerdote. Y fíjate en la compasión del Señor: el espíritu a la verdad está dispuesto, pero la carne es débil. No se burla de su debilidad; le explica por qué necesita orar."
 ],
 [
 "p",
@@ -198,15 +178,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«En cuanto a lo sacrificado a los ídolos, sabemos que todos tenemos conocimiento. El conocimiento envanece, pero el amor edifica. Y si alguno se imagina que sabe algo, aún no sabe nada como debe saberlo. Pero si alguno ama a Dios, es conocido por él.» Así dice primera de Corintios, capítulo ocho, versículos uno al tres."
+"«En cuanto a lo sacrificado a los ídolos, sabemos que todos tenemos conocimiento. El conocimiento envanece, pero el amor edifica. Y si alguno se imagina que sabe algo, aún no sabe nada como debe saberlo. Pero si alguno ama a Dios, es conocido por él» 1 Corintios 8:1-3."
 ],
 [
 "p",
-"El conocimiento envanece, pero el amor edifica. Envanecer es physióō, ge cinco mil cuatrocientos cuarenta y ocho, que el diccionario de Strong explica como inflar, y en sentido figurado hacer orgulloso, altivo. Es la imagen de un globo: se hincha, ocupa mucho espacio, pero por dentro está vacío. El conocimiento sin amor hace eso. Y el amor, en cambio, edifica: construye, levanta una casa piedra sobre piedra."
+"El conocimiento envanece, pero el amor edifica. Envanecer es physióō[11], que en la concordancia de Strong se glosa como inflar, y en sentido figurado hacer orgulloso, altivo. Es la imagen de un globo: se hincha, ocupa mucho espacio, pero por dentro está vacío. El conocimiento sin amor hace eso. Y el amor, en cambio, edifica: construye, levanta una casa piedra sobre piedra."
 ],
 [
 "p",
-"Fíjate en que Pablo no desprecia el conocimiento. Él mismo era el hombre más instruido de los apóstoles, y escribió las cartas más profundas del Nuevo Testamento. Lo que dice es que el conocimiento sin amor es peligroso. Y añade algo todavía más profundo: si alguno se imagina que sabe algo, aún no sabe nada como debe saberlo. Pero si alguno ama a Dios, es conocido por él. Lo más importante no es cuánto sabes tú de Dios, sino que Dios te conozca a ti, en el sentido bíblico de conocer: tener una relación de amor y de pacto."
+"en que Pablo no desprecia el conocimiento. Él mismo era el hombre más instruido de los apóstoles, y escribió las cartas más profundas del Nuevo Testamento. Lo que dice es que el conocimiento sin amor es peligroso. Y añade algo todavía más profundo: si alguno se imagina que sabe algo, aún no sabe nada como debe saberlo. Pero si alguno ama a Dios, es conocido por él. Lo más importante no es cuánto sabes tú de Dios, sino que Dios te conozca a ti, en el sentido bíblico de conocer: tener una relación de amor y de pacto."
 ],
 [
 "p",
@@ -214,11 +194,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Yo conozco tus obras, y tu arduo trabajo y paciencia; y que no puedes soportar a los malos, y has probado a los que se dicen ser apóstoles, y no lo son, y los has hallado mentirosos; y has sufrido, y has tenido paciencia, y has trabajado arduamente por amor de mi nombre, y no has desmayado. Pero tengo contra ti, que has dejado tu primer amor. Recuerda, por tanto, de dónde has caído, y arrepiéntete, y haz las primeras obras; pues si no, vendré pronto a ti, y quitaré tu candelero de su lugar, si no te hubieres arrepentido.» Así dice Apocalipsis, capítulo dos, versículos dos al cinco."
+"«Yo conozco tus obras, y tu arduo trabajo y paciencia; y que no puedes soportar a los malos, y has probado a los que se dicen ser apóstoles, y no lo son, y los has hallado mentirosos; y has sufrido, y has tenido paciencia, y has trabajado arduamente por amor de mi nombre, y no has desmayado. Pero tengo contra ti, que has dejado tu primer amor. Recuerda, por tanto, de dónde has caído, y arrepiéntete, y haz las primeras obras; pues si no, vendré pronto a ti, y quitaré tu candelero de su lugar, si no te hubieres arrepentido» Apocalipsis 2:2-5."
 ],
 [
 "p",
-"Yo conozco tus obras, y tu arduo trabajo y paciencia; y que no puedes soportar a los malos, y has probado a los que se dicen ser apóstoles, y no lo son. Éfeso era una iglesia ortodoxa, trabajadora, perseverante, que sabía distinguir a los falsos maestros. Era la iglesia donde Pablo había enseñado durante tres años, y donde Timoteo había sido pastor. Pero tengo contra ti, que has dejado tu primer amor. Primer es prōtos, ge cuatro mil cuatrocientos trece, que Strong explica como el primero en tiempo, en lugar, en orden o en importancia. El primer amor no es solo el amor del principio, sino el amor que debe estar en primer lugar. Y el remedio que da el Señor tiene tres pasos: recuerda de dónde has caído, arrepiéntete, y haz las primeras obras."
+"Yo conozco tus obras, y tu arduo trabajo y paciencia; y que no puedes soportar a los malos, y has probado a los que se dicen ser apóstoles, y no lo son. Éfeso era una iglesia sana en la doctrina, trabajadora, perseverante, que sabía distinguir a los falsos maestros. Era la iglesia donde Pablo había enseñado durante tres años, y donde Timoteo había sido pastor. Pero tengo contra ti, que has dejado tu primer amor. Primer es prōtos[12], que Strong glosa como el primero en tiempo, en lugar, en orden o en importancia. El primer amor no es solo el amor del principio, sino el amor que debe estar en primer lugar. Y el remedio que da el Señor tiene tres pasos: recuerda de dónde has caído, arrepiéntete, y haz las primeras obras."
 ],
 [
 "p",
@@ -250,7 +230,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Dios, Dios mío eres tú; De madrugada te buscaré; Mi alma tiene sed de ti, mi carne te anhela, En tierra seca y árida donde no hay aguas,» Así dice Salmos, capítulo sesenta y tres, versículo uno."
+"«Dios, Dios mío eres tú; De madrugada te buscaré; Mi alma tiene sed de ti, mi carne te anhela, En tierra seca y árida donde no hay aguas,» Salmos 63:1."
 ],
 [
 "p",
@@ -286,7 +266,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Jehová es mi pastor; nada me faltará.» Así dice Salmos, capítulo veintitrés, versículo uno."
+"«Jehová es mi pastor; nada me faltará» Salmos 23:1."
 ],
 [
 "p",
@@ -298,7 +278,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Hay algo que debemos añadir antes de hablar de las disciplinas, porque sin ello todo lo demás sería esfuerzo humano. El que nos enseña la Escritura no es, en último término, el maestro de esta escuela, ni los comentaristas, ni los diccionarios, sino el mismo Autor de la Escritura. La noche antes de su muerte, el Señor prometió a sus discípulos: el Consolador, el Espíritu Santo, a quien el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todo lo que yo os he dicho. Consolador es paráklētos, ge tres mil ochocientos setenta y cinco, que Strong explica como intercesor, consolador: el que es llamado a estar al lado de uno para ayudarlo. Y enseñará es didáskō, ge mil trescientos veintiuno, el verbo enseñar, de donde viene didáskalos, maestro."
+"Hay algo que debemos añadir antes de hablar de las disciplinas, porque sin ello todo lo demás sería esfuerzo humano. El que nos enseña la Escritura no es, en último término, el maestro de esta escuela, ni los comentaristas, ni los diccionarios, sino el mismo Autor de la Escritura. La noche antes de su muerte, el Señor prometió a sus discípulos: el Consolador, el Espíritu Santo, a quien el Padre enviará en mi nombre, él os enseñará todas las cosas, y os recordará todo lo que yo os he dicho. Consolador es paráklētos[13], que Strong glosa como intercesor, consolador: el que es llamado a estar al lado de uno para ayudarlo. Y enseñará es didáskō[14], el verbo enseñar, de donde viene didáskalos, maestro."
 ],
 [
 "p",
@@ -306,11 +286,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«no ceso de dar gracias por vosotros, haciendo memoria de vosotros en mis oraciones, para que el Dios de nuestro Señor Jesucristo, el Padre de gloria, os dé espíritu de sabiduría y de revelación en el conocimiento de él, alumbrando los ojos de vuestro entendimiento, para que sepáis cuál es la esperanza a que él os ha llamado, y cuáles las riquezas de la gloria de su herencia en los santos,» Así dice Efesios, capítulo uno, versículos dieciséis al dieciocho."
+"«no ceso de dar gracias por vosotros, haciendo memoria de vosotros en mis oraciones, para que el Dios de nuestro Señor Jesucristo, el Padre de gloria, os dé espíritu de sabiduría y de revelación en el conocimiento de él, alumbrando los ojos de vuestro entendimiento, para que sepáis cuál es la esperanza a que él os ha llamado, y cuáles las riquezas de la gloria de su herencia en los santos,» Efesios 1:16-18."
 ],
 [
 "p",
-"Fíjate en que Pablo escribe a creyentes que ya tenían el evangelio, y sin embargo ora para que Dios les dé espíritu de sabiduría y de revelación en el conocimiento de él. Conocimiento es epígnōsis, ge mil novecientos veintidós, que Strong explica como reconocimiento, discernimiento pleno: no un conocimiento superficial, sino profundo y personal. Y añade: alumbrando los ojos de vuestro entendimiento. Alumbrar es phōtízō, ge cinco mil cuatrocientos sesenta y uno, iluminar, hacer brillar. El corazón tiene ojos, y esos ojos necesitan luz. Aprende a orar esta oración de Pablo por ti mismo y por tus compañeros de estudio. Es una de las mejores oraciones que un estudiante de la Biblia puede hacer antes de abrir el libro."
+"en que Pablo escribe a creyentes que ya tenían el evangelio, y sin embargo ora para que Dios les dé espíritu de sabiduría y de revelación en el conocimiento de él. Conocimiento es epígnōsis[15], que Strong glosa como reconocimiento, discernimiento pleno: no un conocimiento superficial, sino profundo y personal. Y añade: alumbrando los ojos de vuestro entendimiento. Alumbrar es phōtízō[16], iluminar, hacer brillar. El corazón tiene ojos, y esos ojos necesitan luz. Aprende a orar esta oración de Pablo por ti mismo y por tus compañeros de estudio. Es una de las mejores oraciones que un estudiante de la Biblia puede hacer antes de abrir el libro."
 ],
 [
 "h",
@@ -322,7 +302,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La primera es la soledad. El Señor dijo en el Sermón del monte: cuando ores, entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto. Aposento es tameîon, ge cinco mil nueve, que Strong explica como un cuarto interior, en la planta baja de una casa oriental, usado como despensa o almacén. Era un cuarto interior, probablemente sin ventanas a la calle, donde uno podía estar a solas. El estudioso necesita un lugar y un tiempo donde nadie lo interrumpa, ni siquiera el teléfono. Apágalo, o déjalo en otro cuarto."
+"La primera es la soledad. El Señor dijo en el Sermón del monte: cuando ores, entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto. Aposento es tameîon[17], que Strong glosa como un cuarto interior, en la planta baja de una casa oriental, usado como despensa o almacén. Era un cuarto interior, probablemente sin ventanas a la calle, donde uno podía estar a solas. El estudioso necesita un lugar y un tiempo donde nadie lo interrumpa, ni siquiera el teléfono. Apágalo, o déjalo en otro cuarto."
 ],
 [
 "p",
@@ -330,11 +310,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Estad quietos, y conoced que yo soy Dios; Seré exaltado entre las naciones; enaltecido seré en la tierra.» Así dice Salmos, capítulo cuarenta y seis, versículo diez."
+"«Estad quietos, y conoced que yo soy Dios; Seré exaltado entre las naciones; enaltecido seré en la tierra» Salmos 46:10."
 ],
 [
 "p",
-"Estad quietos. El verbo hebreo es rafáh, hache siete mil quinientos tres, que Strong explica como aflojar, soltar, dejar caer. Es la imagen de unas manos que dejan de aferrarse, de unos brazos que dejan de pelear. Y fíjate en la consecuencia: y conoced que yo soy Dios. Hay un conocimiento de Dios que no llega mientras corremos, sino cuando nos detenemos. La soledad no es huida del mundo, sino el lugar donde soltamos las manos para recordar quién gobierna el mundo."
+"Estad quietos. El verbo hebreo es rafáh[18], que Strong glosa como aflojar, soltar, dejar caer. Es la imagen de unas manos que dejan de aferrarse, de unos brazos que dejan de pelear. Y fíjate en la consecuencia: y conoced que yo soy Dios. Hay un conocimiento de Dios que no llega mientras corremos, sino cuando nos detenemos. La soledad no es huida del mundo, sino el lugar donde soltamos las manos para recordar quién gobierna el mundo."
 ],
 [
 "p",
@@ -346,7 +326,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y considerémonos unos a otros para estimularnos al amor y a las buenas obras; no dejando de congregarnos, como algunos tienen por costumbre, sino exhortándonos; y tanto más, cuanto veis que aquel día se acerca.» Así dice Hebreos, capítulo diez, versículos veinticuatro al veinticinco."
+"«Y considerémonos unos a otros para estimularnos al amor y a las buenas obras; no dejando de congregarnos, como algunos tienen por costumbre, sino exhortándonos; y tanto más, cuanto veis que aquel día se acerca» Hebreos 10:24-25."
 ],
 [
 "p",
@@ -362,7 +342,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Por demás es que os levantéis de madrugada, y vayáis tarde a reposar, Y que comáis pan de dolores; Pues que a su amado dará Dios el sueño.» Así dice Salmos, capítulo ciento veintisiete, versículo dos."
+"«Por demás es que os levantéis de madrugada, y vayáis tarde a reposar, Y que comáis pan de dolores; Pues que a su amado dará Dios el sueño» Salmos 127:2."
 ],
 [
 "p",
@@ -378,7 +358,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Como el ciervo brama por las corrientes de las aguas, Así clama por ti, oh Dios, el alma mía. Mi alma tiene sed de Dios, del Dios vivo; ¿Cuándo vendré, y me presentaré delante de Dios?» Así dice Salmos, capítulo cuarenta y dos, versículos uno al dos."
+"«Como el ciervo brama por las corrientes de las aguas, Así clama por ti, oh Dios, el alma mía. Mi alma tiene sed de Dios, del Dios vivo; ¿Cuándo vendré, y me presentaré delante de Dios?» Salmos 42:1-2."
 ],
 [
 "p",
@@ -386,15 +366,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¿Por qué te abates, oh alma mía, Y te turbas dentro de mí? Espera en Dios; porque aún he de alabarle, Salvación mía y Dios mío.» Así dice Salmos, capítulo cuarenta y dos, versículo cinco."
+"«¿Por qué te abates, oh alma mía, Y te turbas dentro de mí? Espera en Dios; porque aún he de alabarle, Salvación mía y Dios mío» Salmos 42:5."
 ],
 [
 "p",
-"¿Por qué te abates, oh alma mía? Espera en Dios; porque aún he de alabarle. Fíjate en lo que hace el salmista: no se deja llevar por sus sentimientos, sino que les habla. Predica a su propia alma. Le recuerda quién es Dios, y le manda esperar."
+"¿Por qué te abates, oh alma mía? Espera en Dios; porque aún he de alabarle. en lo que hace el salmista: no se deja llevar por sus sentimientos, sino que les habla. Predica a su propia alma. Le recuerda quién es Dios, y le manda esperar."
 ],
 [
 "p",
-"Y en el Salmo setenta y siete, Asaf llega aún más lejos. Pregunta si el Señor lo ha desechado para siempre, si ha cesado su misericordia, si ha olvidado tener piedad. Y entonces dice: enfermedad mía es esta; traeré, pues, a la memoria los años de la diestra del Altísimo. Me acordaré de las obras de JAH. Acordarse es zakár, hache dos mil ciento cuarenta y dos, recordar, traer a la memoria. Cuando el presente parece vacío, el creyente recuerda las obras pasadas de Dios, y medita en ellas. Y así, poco a poco, el salmo pasa de la queja a la adoración."
+"Y en el Salmo setenta y siete, Asaf llega aún más lejos. Pregunta si el Señor lo ha desechado para siempre, si ha cesado su misericordia, si ha olvidado tener piedad. Y entonces dice: enfermedad mía es esta; traeré, pues, a la memoria los años de la diestra del Altísimo. Me acordaré de las obras de JAH. Acordarse es zakár[19], recordar, traer a la memoria. Cuando el presente parece vacío, el creyente recuerda las obras pasadas de Dios, y medita en ellas. Y así, poco a poco, el salmo pasa de la queja a la adoración."
 ],
 [
 "p",
@@ -410,11 +390,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«También les refirió Jesús una parábola sobre la necesidad de orar siempre, y no desmayar,» Así dice Lucas, capítulo dieciocho, versículo uno."
+"«También les refirió Jesús una parábola sobre la necesidad de orar siempre, y no desmayar,» Lucas 18:1."
 ],
 [
 "p",
-"La necesidad de orar siempre, y no desmayar. Desmayar es ekkakéō, ge mil quinientos setenta y tres, que el diccionario de Strong explica como volverse débil, decaer de ánimo, perder el corazón. Y la parábola es la de una viuda que acudía una y otra vez a un juez injusto, hasta que el juez le hizo justicia para que no lo siguiera molestando. Si un juez injusto cede ante la insistencia, ¿no hará justicia Dios a sus escogidos, que claman a él día y noche? La lección no es que Dios sea como el juez, sino todo lo contrario: si hasta el injusto responde, cuánto más el Padre que nos ama. El peligro no está en Dios, sino en nosotros: en desmayar."
+"La necesidad de orar siempre, y no desmayar. Desmayar es ekkakéō[20], que en la concordancia de Strong se glosa como volverse débil, decaer de ánimo, perder el corazón. Y la parábola es la de una viuda que acudía una y otra vez a un juez injusto, hasta que el juez le hizo justicia para que no lo siguiera molestando. Si un juez injusto cede ante la insistencia, ¿no hará justicia Dios a sus escogidos, que claman a él día y noche? La lección no es que Dios sea como el juez, sino todo lo contrario: si hasta el injusto responde, cuánto más el Padre que nos ama. El peligro no está en Dios, sino en nosotros: en desmayar."
 ],
 [
 "p",
@@ -422,19 +402,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Perseverad en la oración, velando en ella con acción de gracias;» Así dice Colosenses, capítulo cuatro, versículo dos."
+"«Perseverad en la oración, velando en ella con acción de gracias;» Colosenses 4:2."
 ],
 [
 "p",
-"Perseverad en la oración. Es proskarteréō, ge cuatro mil trescientos cuarenta y dos, ser constante, dedicarse con diligencia; el mismo verbo que usaron los apóstoles en Hechos seis: persistiremos en la oración y en el ministerio de la palabra. Y a los tesalonicenses les dice tres cosas en tres frases breves."
+"Perseverad en la oración. Es proskarteréō[9], ser constante, dedicarse con diligencia; el mismo verbo que usaron los apóstoles en Hechos seis: persistiremos en la oración y en el ministerio de la palabra. Y a los tesalonicenses les dice tres cosas en tres frases breves."
 ],
 [
 "q",
-"«Estad siempre gozosos. Orad sin cesar. Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.» Así dice primera de Tesalonicenses, capítulo cinco, versículos dieciséis al dieciocho."
+"«Estad siempre gozosos. Orad sin cesar. Dad gracias en todo, porque esta es la voluntad de Dios para con vosotros en Cristo Jesús» 1 Tesalonicenses 5:16-18."
 ],
 [
 "p",
-"Orad sin cesar. Sin cesar es adialeíptōs, ge ochenta y nueve, sin interrupción, sin omitir la ocasión oportuna. No significa que debamos estar todo el día con los ojos cerrados, sino que la vida entera se mantiene en conversación con Dios: el tiempo apartado de la mañana, y las oraciones breves del camino, del trabajo y de la noche. Nehemías, ante el rey, oró al Dios de los cielos antes de responder, en el espacio de un suspiro. El estudioso que ha aprendido a orar en su cuarto aprende también a orar en medio del día."
+"Orad sin cesar. Sin cesar es adialeíptōs[21], sin interrupción, sin omitir la ocasión oportuna. No significa que debamos estar todo el día con los ojos cerrados, sino que la vida entera se mantiene en conversación con Dios: el tiempo apartado de la mañana, y las oraciones breves del camino, del trabajo y de la noche. Nehemías, ante el rey, oró al Dios de los cielos antes de responder, en el espacio de un suspiro. El estudioso que ha aprendido a orar en su cuarto aprende también a orar en medio del día."
 ],
 [
 "p",
@@ -458,11 +438,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Permaneced en mí, y yo en vosotros. Como el pámpano no puede llevar fruto por sí mismo, si no permanece en la vid, así tampoco vosotros, si no permanecéis en mí. Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer.» Así dice Juan, capítulo quince, versículos cuatro al cinco."
+"«Permaneced en mí, y yo en vosotros. Como el pámpano no puede llevar fruto por sí mismo, si no permanece en la vid, así tampoco vosotros, si no permanecéis en mí. Yo soy la vid, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer» Juan 15:4-5."
 ],
 [
 "p",
-"Permaneced en mí, y yo en vosotros. Permanecer es ménō, ge tres mil trescientos seis, que Strong explica como quedarse, morar, seguir en un lugar, en un estado o en una relación. Es la palabra clave de este capítulo: aparece una y otra vez. El pámpano no da fruto esforzándose, sino permaneciendo en la vid. La savia de la vid pasa al pámpano, y el fruto aparece. Separados de mí nada podéis hacer."
+"Permaneced en mí, y yo en vosotros. Permanecer es ménō[22], que Strong glosa como quedarse, morar, seguir en un lugar, en un estado o en una relación. Es la palabra clave de este capítulo: aparece una y otra vez. El pámpano no da fruto esforzándose, sino permaneciendo en la vid. La savia de la vid pasa al pámpano, y el fruto aparece. Separados de mí nada podéis hacer."
 ],
 [
 "p",
@@ -470,7 +450,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Si permanecéis en mí, y mis palabras permanecen en vosotros, pedid todo lo que queréis, y os será hecho.» Así dice Juan, capítulo quince, versículo siete."
+"«Si permanecéis en mí, y mis palabras permanecen en vosotros, pedid todo lo que queréis, y os será hecho» Juan 15:7."
 ],
 [
 "p",
@@ -490,7 +470,59 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso"
+"Status quaestionis. ¿Devoción o estudio?"
+],
+[
+"p",
+"La pregunta está mal hecha si se plantea como elección. La Escritura conoce el escudriñar que no quiere venir a Cristo, y conoce también el celo sin conocimiento. A los pies del Maestro, María estudia con el oído, y ese oído es ya adoración. El estudioso que desprecia la oración trata a Dios como objeto. El devoto que desprecia el texto trata a Dios como eco de sí mismo. Esta lección sostiene los dos oficios unidos."
+],
+[
+"h",
+"Doctrina sana y primer amor"
+],
+[
+"p",
+"Cuando el Señor habla a Éfeso en el Apocalipsis, alaba las obras, el trabajo y la paciencia, y el no tolerar a los malos; y aun así le dice que ha dejado el primer amor. Una iglesia puede ser sana en la doctrina y estar enferma en el afecto. La vida devocional del estudioso vigila ese flanco: el acierto doctrinal no sustituye el oír amoroso a los pies de Cristo. Por eso esta lección no celebra la pureza doctrinal como trofeo, sino la doctrina sana al servicio del amor que oye. Marta sin María se agota; María sin servicio verdadero se confunde; juntas, bajo la Palabra, sostienen la casa."
+],
+[
+"h",
+"Teología de la devoción bajo la Palabra"
+],
+[
+"p",
+"Sentarse a los pies de Jesús no es un folleto piadoso contra el estudio, ni el estudio es enemigo de María. Marta es reprendida no por servir, sino por estar turbada con muchas cosas cuando una sola es necesaria. La devoción del estudioso es oír la Palabra; la oración de Daniel 9 es confesión y petición ancladas en lo escrito; el ayuno y la vigilía no sustituyen al texto, lo acompañan. Ortodoxia aquí significa doctrina sana, no el nombre de una confesión viva. El peligro del día es la exhortación sin locus: «siéntate más». El locus es este: la fe viene por el oír, y el oír por la palabra de Dios; el estudioso que no ora se endurece; el que ora sin Escritura habla al aire. A los pies del Maestro, el rollo está abierto."
+],
+[
+"p",
+"—A. S."
+],
+[
+"p",
+"Daniel 9 merece aquí más que una mención piadosa. El profeta no inventa un lenguaje de oración: confiesa con las palabras de la ley y los profetas, alinea su rostro con la fidelidad de Dios a pesar de la vergüenza de Israel, y pide no por justicia propia. La devoción del estudioso tiene ese molde: la Escritura en la boca cuando se ora, la confesión sin maquillaje, la petición anclada en las misericordias. María oye; Daniel ora con el libro abierto en el corazón. Marta sirve, y el servicio es bueno, pero el texto no permite que la turbación de muchas cosas desplace la única necesaria. Estudio sin oración endurece; oración sin Escritura se disuelve en eco. La vida devocional del estudioso es, por tanto, un locus: oír la Palabra, orar la Palabra, obedecer la Palabra, y solo entonces enseñarla."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que se deja oír cuando nos sentamos a oír."
+],
+[
+"p",
+"Convicción de pecado: muchas cosas, y la única necesaria pospuesta."
+],
+[
+"p",
+"Arrepentimiento y conversión: elegir la buena parte, y no quitársela."
+],
+[
+"p",
+"Mantenerse firme: estudio y devoción como un solo oficio bajo la Palabra."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -578,7 +610,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -598,67 +630,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿En qué se parece a Marta un estudio de la Biblia sin devoción?"
+"Primera pregunta. ¿En qué se parece a Marta un estudio de la Biblia sin devoción? Pausa para responder. Respuesta: en que se puede estar muy ocupado con la Biblia, con sus palabras, mapas y fechas, y estar afanado y turbado, sin sentarse nunca a los pies del Señor a oír su palabra."
 ],
 [
 "p",
-"Respuesta: en que se puede estar muy ocupado con la Biblia, con sus palabras, mapas y fechas, y estar afanado y turbado, sin sentarse nunca a los pies del Señor a oír su palabra."
+"Segunda pregunta. ¿Qué palabra usa el texto recibido para turbada en Lucas diez, cuarenta y uno, y qué significa? Pausa para responder. Respuesta: tyrbázō, enturbiar, agitar, como el agua que se pone turbia cuando la remueven."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué palabra usa el texto recibido para turbada en Lucas diez, cuarenta y uno, y qué significa?"
+"Tercera pregunta. ¿Por qué el Señor se retiraba a orar cuanto más crecía su fama? Pausa para responder. Respuesta: porque su vida dependía de la comunión con el Padre, y la oración le daba dirección para seguir la voluntad del Padre y no la demanda de la gente."
 ],
 [
 "p",
-"Respuesta: tyrbázō, enturbiar, agitar, como el agua que se pone turbia cuando la remueven."
+"Cuarta pregunta. ¿Qué dos detalles de la oración de Daniel muestran que oraba conforme a la Escritura y no según las circunstancias? Pausa para responder. Respuesta: oraba hacia Jerusalén, como había pedido Salomón en la dedicación del templo, y daba gracias aun con el edicto firmado."
 ],
 [
 "p",
-"Tercera pregunta. ¿Por qué el Señor se retiraba a orar cuanto más crecía su fama?"
+"Quinta pregunta. ¿Qué es más importante según primera de Corintios ocho, tres: lo que sabemos de Dios o que Dios nos conozca? Pausa para responder. Respuesta: que Dios nos conozca; si alguno ama a Dios, es conocido por él."
 ],
 [
 "p",
-"Respuesta: porque su vida dependía de la comunión con el Padre, y la oración le daba dirección para seguir la voluntad del Padre y no la demanda de la gente."
+"Sexta pregunta. ¿Qué significa prōtos en la expresión primer amor? Pausa para responder. Respuesta: el primero en tiempo, en orden o en importancia; el primer amor es el que debe estar en primer lugar."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué dos detalles de la oración de Daniel muestran que oraba conforme a la Escritura y no según las circunstancias?"
+"Séptima pregunta. ¿Qué era el tameîon, el aposento de Mateo seis, seis? Pausa para responder. Respuesta: un cuarto interior de la casa, usado como despensa, sin ventanas, donde uno podía estar a solas."
 ],
 [
 "p",
-"Respuesta: oraba hacia Jerusalén, como había pedido Salomón en la dedicación del templo, y daba gracias aun con el edicto firmado."
-],
-[
-"p",
-"Quinta pregunta. ¿Qué es más importante según primera de Corintios ocho, tres: lo que sabemos de Dios o que Dios nos conozca?"
-],
-[
-"p",
-"Respuesta: que Dios nos conozca; si alguno ama a Dios, es conocido por él."
-],
-[
-"p",
-"Sexta pregunta. ¿Qué significa prōtos en la expresión primer amor?"
-],
-[
-"p",
-"Respuesta: el primero en tiempo, en orden o en importancia; el primer amor es el que debe estar en primer lugar."
-],
-[
-"p",
-"Séptima pregunta. ¿Qué era el tameîon, el aposento de Mateo seis, seis?"
-],
-[
-"p",
-"Respuesta: un cuarto interior de la casa, usado como despensa, sin ventanas, donde uno podía estar a solas."
-],
-[
-"p",
-"Octava pregunta. ¿Por qué el descanso es también una disciplina, según el Salmo ciento veintisiete?"
-],
-[
-"p",
-"Respuesta: porque levantarse temprano y acostarse tarde con ansiedad, como si todo dependiera de nosotros, es vano; Dios da el sueño a su amado, y obra mientras dormimos."
+"Octava pregunta. ¿Por qué el descanso es también una disciplina, según el Salmo ciento veintisiete? Pausa para responder. Respuesta: porque levantarse temprano y acostarse tarde con ansiedad, como si todo dependiera de nosotros, es vano; Dios da el sueño a su amado, y obra mientras dormimos."
 ],
 [
 "p",
@@ -674,7 +674,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Respondiendo Jesús, le dijo: Marta, Marta, afanada y turbada estás con muchas cosas. Pero sólo una cosa es necesaria; y María ha escogido la buena parte, la cual no le será quitada.» Así dice Lucas, capítulo diez, versículos cuarenta y uno al cuarenta y dos."
+"«Respondiendo Jesús, le dijo: Marta, Marta, afanada y turbada estás con muchas cosas. Pero sólo una cosa es necesaria; y María ha escogido la buena parte, la cual no le será quitada» Lucas 10:41-42."
 ],
 [
 "p",
@@ -706,11 +706,107 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Respondiendo Jesús, le dijo: Marta, Marta, afanada y turbada estás con muchas cosas. Pero sólo una cosa es necesaria; y María ha escogido la buena parte, la cual no le será quitada.» Así dice Lucas, capítulo diez, versículos cuarenta y uno al cuarenta y dos."
+"«Respondiendo Jesús, le dijo: Marta, Marta, afanada y turbada estás con muchas cosas. Pero sólo una cosa es necesaria; y María ha escogido la buena parte, la cual no le será quitada» Lucas 10:41-42."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego perispáō, G4049."
+],
+[
+"p",
+"[2] Griego merimnáō, G3309."
+],
+[
+"p",
+"[3] Griego tyrbázō, G5182."
+],
+[
+"p",
+"[4] Griego thorybéō, G2350."
+],
+[
+"p",
+"[5] Griego merís, G3310."
+],
+[
+"p",
+"[6] Griego mérimna, G3308."
+],
+[
+"p",
+"[7] Griego proseújomai, G4336."
+],
+[
+"p",
+"[8] Griego hypojōréō, G5298."
+],
+[
+"p",
+"[9] Griego proskarteréō, G4342."
+],
+[
+"p",
+"[10] Griego grēgoreúō, G1127."
+],
+[
+"p",
+"[11] Griego physióō, G5448."
+],
+[
+"p",
+"[12] Griego prōtos, G4413."
+],
+[
+"p",
+"[13] Griego paráklētos, G3875."
+],
+[
+"p",
+"[14] Griego didáskō, G1321."
+],
+[
+"p",
+"[15] Griego epígnōsis, G1922."
+],
+[
+"p",
+"[16] Griego phōtízō, G5461."
+],
+[
+"p",
+"[17] Griego on, G5009."
+],
+[
+"p",
+"[18] Hebreo rafáh, H7503."
+],
+[
+"p",
+"[19] Hebreo zakár, H2142."
+],
+[
+"p",
+"[20] Griego ekkakéō, G1573."
+],
+[
+"p",
+"[21] Griego adialeíptōs, G89."
+],
+[
+"p",
+"[22] Griego ménō, G3306."
 ]
 ];
 export default bloques;

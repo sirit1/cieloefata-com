@@ -8,7 +8,7 @@ import { ESTUDIOS_INDICE } from "@/lib/estudios-indice";
 import { parseRef } from "@/lib/leer";
 import { OBJECIONES } from "@/lib/objeciones";
 import { TRATADOS_INDICE } from "@/lib/tratados-indice";
-import { slugPregunta } from "@/lib/preguntas";
+import { rutaPregunta, slugPregunta } from "@/lib/versiculos-contexto";
 
 export const LIBROS_CANON = [
   "Génesis", "Éxodo", "Levítico", "Números", "Deuteronomio", "Josué", "Jueces", "Rut", "1 Samuel", "2 Samuel",
@@ -54,6 +54,18 @@ function libroCanon(ref: string): { libro: string; cap: number } | null {
   return { libro, cap: p.cap };
 }
 
+/** Piezas en el orden en que /pasajes las pinta: libro por libro, de Génesis a Apocalipsis. */
+export function enlacesPasajes(): { name: string; path: string }[] {
+  const mapa = indicePorPasaje();
+  const out: { name: string; path: string }[] = [];
+  for (const libro of LIBROS_CANON) {
+    const lista = mapa.get(libro);
+    if (!lista) continue;
+    for (const p of lista) out.push({ name: `${p.titulo} · ${p.ref}`, path: p.href });
+  }
+  return out;
+}
+
 export function indicePorPasaje(): Map<string, Pieza[]> {
   const mapa = new Map<string, Pieza[]>();
   const add = (ref: string, p: Omit<Pieza, "cap" | "ref">) => {
@@ -65,7 +77,7 @@ export function indicePorPasaje(): Map<string, Pieza[]> {
   };
   for (const s of ESTUDIOS_INDICE) add(s.ref, { clase: s.obraHref ? "libro" : "estudio", titulo: s.title, href: s.obraHref ?? `/estudios/${s.slug}` });
   for (const t of TRATADOS_INDICE) add(t.ref, { clase: "tratado", titulo: t.title, href: `/tratados/${t.slug}` });
-  for (const o of OBJECIONES) add(o.verse, { clase: "pregunta", titulo: `¿Qué significa ${o.verse}?`, href: `/preguntas/${slugPregunta(o)}` });
+  for (const o of OBJECIONES) add(o.verse, { clase: "pregunta", titulo: `¿Qué significa ${o.verse}?`, href: rutaPregunta(slugPregunta(o)) });
   for (const o of obras) add(o.pasaje, { clase: "libro", titulo: o.title, href: `/obras/${o.slug}` });
   for (const a of articulos) add(a.pasaje, { clase: "articulo", titulo: a.title, href: `/articulos/${a.slug}` });
   for (const lista of mapa.values()) lista.sort((a, b) => a.cap - b.cap || a.clase.localeCompare(b.clase));

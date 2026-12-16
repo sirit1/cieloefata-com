@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
+import { indicePorPasaje } from "./pasajes.ts";
 import { DESCRIPCION_VERSICULOS, VERSICULOS_CONTEXTO, faqJsonLd } from "./versiculos-contexto.ts";
 import { tratados } from "./tratados.ts";
 
@@ -11,6 +12,12 @@ test("cada versículo: título, descripción 120–160, OG, sitemap, tratado y r
   const titulos = new Set<string>();
   for (const v of VERSICULOS_CONTEXTO) {
     assert.ok(v.titulo.startsWith(`¿Qué significa ${v.ref}?`), v.slug);
+    if (v.slug === "filipenses-4-13") {
+      assert.match(v.titulo, /Contentarse en Cristo$/);
+      assert.match(v.description, /Cielo Efata/);
+      assert.match(v.description, /contentarse/);
+      assert.equal(v.description.startsWith("«"), false);
+    }
     assert.ok(!titulos.has(v.titulo));
     titulos.add(v.titulo);
     assert.ok(v.description.length >= 120 && v.description.length <= 160, `${v.slug} ${v.description.length}`);
@@ -23,10 +30,26 @@ test("cada versículo: título, descripción 120–160, OG, sitemap, tratado y r
     );
     assert.equal(v.verdad.palabras.every((p) => /^[HG]\d+$/.test(p.strong) && p.prosa.includes(p.strong)), true);
     assert.ok(v.texto && v.parrafo.versos.some((x) => x.t === v.texto), "el versículo está en su párrafo");
+    const propia = [...v.explicacion, ...v.reflexion].join(" ");
+    assert.ok(propia.length > 280, `${v.slug} ${propia.length}`);
+    assert.equal(propia.includes("«"), false, v.slug);
+    assert.equal(propia.includes("»"), false, v.slug);
+    assert.ok(v.faq.some((f) => f.q.startsWith("¿Cuál es la explicación")));
+    assert.ok(v.faq.some((f) => f.q.startsWith("¿Qué reflexión")));
+    assert.ok(v.relacionados.some((r) => r.href === "/obras/norma-normans-non-normata"));
     const faq = faqJsonLd(v);
     assert.equal(faq["@type"], "FAQPage");
     assert.equal(faq.mainEntity.length, v.faq.length);
   }
   assert.ok(sitemap.includes("https://www.cieloefata.com/versiculos</loc>"));
   assert.ok(DESCRIPCION_VERSICULOS.length >= 120 && DESCRIPCION_VERSICULOS.length <= 160);
+  const mapa = indicePorPasaje();
+  for (const [libro, href] of [
+    ["Jeremías", "/versiculos/jeremias-29-11"],
+    ["Filipenses", "/versiculos/filipenses-4-13"],
+  ] as const) {
+    const piezas = mapa.get(libro) ?? [];
+    assert.ok(piezas.some((p) => p.href === href), libro);
+    assert.equal(piezas.some((p) => p.href.startsWith("/preguntas/")), false, libro);
+  }
 });

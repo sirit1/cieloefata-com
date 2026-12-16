@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ObraV2Cuerpo } from "@/components/obra-v2";
+import { LeerCapitulo } from "@/components/leer-capitulo";
 import { ArticleJsonLd } from "@/components/json-ld";
 import { Volver } from "@/components/volver";
 import { pageHead } from "@/lib/seo";
@@ -40,6 +41,18 @@ function TrinidadPage() {
       <Volver />
       <p className="font-sans text-xs tracking-[0.2em] text-gold uppercase">Estudio de la Serie Cielo Efata</p>
       <h1 className="mt-3 font-serif text-4xl md:text-5xl">{TITLE}</h1>
+      <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <LeerCapitulo
+          ref="Deuteronomio 6:4"
+          desde={`/estudios/${SLUG}`}
+          label="Leer Deuteronomio 6 y preguntar en RevelatiO"
+        />
+        <LeerCapitulo
+          ref="Mateo 28:19"
+          desde={`/estudios/${SLUG}`}
+          label="Leer Mateo 28 y preguntar en RevelatiO"
+        />
+      </div>
       <p className="kicker mt-4">Dr. (h. c.) Alejandro Sirit · Editorial Cielo Efata</p>
       <p className="mt-8 text-sm leading-relaxed text-ink-soft">{VERSION}</p>
       <p className="mt-3 text-sm leading-relaxed text-ink-soft">{COPYRIGHT}</p>

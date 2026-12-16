@@ -21,6 +21,7 @@ const cargadores: Record<string, () => Promise<{ default: ObraV2 }>> = {
   "no-juzgueis": () => import("./no-juzgueis.ts"),
   "el-yugo-desigual-en-esta-era": () => import("./el-yugo-desigual-en-esta-era.ts"),
   "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales": () => import("./la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales.ts"),
+  "el-saqueo-perpetuo-de-la-escritura": () => import("./el-saqueo-perpetuo-de-la-escritura.ts"),
   "teologia-de-la-cruz": () => import("./teologia-de-la-cruz.ts"),
   "2-pedro-1": () => import("./2-pedro-1.ts"),
   "filipenses-2": () => import("./filipenses-2.ts"),

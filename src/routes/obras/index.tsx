@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Adquirir } from "@/components/adquirir";
 import { Cite } from "@/components/cite";
-import { CorpusJsonLd } from "@/components/json-ld";
+import { BreadcrumbJsonLd, CorpusJsonLd } from "@/components/json-ld";
 import { ConLemas } from "@/components/lema";
 import { LeerCapitulo } from "@/components/leer-capitulo";
 import { BtnArrow } from "@/components/motif";
@@ -37,6 +37,12 @@ function ObrasPage() {
   return (
     <main className="casa-libros">
       <CorpusJsonLd />
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Cielo Efata", path: "/" },
+          { name: "Los libros de Cielo Efata", path: "/obras" },
+        ]}
+      />
       <Volver />
       <nav className="casa-anclas" aria-label="En esta sección">
         <a href="#lectura-1">Para empezar</a>
@@ -51,7 +57,7 @@ function ObrasPage() {
           </a>
         ))}
       </nav>
-      <h1 className="mt-6">{CORPUS.title}</h1>
+      <h1 className="mt-6">{CORPUS.title} de Cielo Efata</h1>
       <p className="casa-una-linea mt-4">{linea}</p>
       <p className="kicker mt-4">Alejandro Sirit · Editorial Cielo Efata</p>
       {sigue ? (

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
+import { DIAS } from "./index.ts";
 import {
   CURSO_CUENTA,
   CURSO_DESCRIPCION,
@@ -9,32 +10,30 @@ import {
   CURSO_RITMO,
   CURSO_TITULO,
   alumnoConNombreYCorreo,
-  leccionAunNoEscrita,
   leccionCerradaPara,
-  leccionEscrita,
   leccionRequiereInscripcion,
   mensajeAuth,
   validarInscripcion,
 } from "./acceso.ts";
 
-const PROHIBIDO =
-  /lecciones abiertas|lecciones disponibles|30 lecciones|treinta lecciones|diez lecciones|primer módulo|está abierto|ya escrito|días 1 al 30|días uno al treinta/i;
+const PROHIBIDO = /lecciones abiertas|lecciones disponibles|30 lecciones|treinta lecciones|diez lecciones/i;
 
 describe("acceso al curso", () => {
-  it("deja el día 1 abierto, pide cuenta del 2 al 10 y no trata del 11 como lección escrita", () => {
-    assert.equal(leccionEscrita(1), true);
-    assert.equal(leccionEscrita(10), true);
-    assert.equal(leccionEscrita(11), false);
-    assert.equal(leccionAunNoEscrita(11), true);
-    assert.equal(leccionAunNoEscrita(30), true);
+  it("deja el día 1 abierto y pide cuenta del 2 al 30", () => {
+    assert.equal(DIAS.length, 30);
+    assert.deepEqual(
+      DIAS.map((d) => d.n),
+      Array.from({ length: 30 }, (_, i) => i + 1),
+    );
     assert.equal(leccionRequiereInscripcion(1), false);
     assert.equal(leccionRequiereInscripcion(2), true);
-    assert.equal(leccionRequiereInscripcion(10), true);
-    assert.equal(leccionRequiereInscripcion(11), false);
+    assert.equal(leccionRequiereInscripcion(11), true);
+    assert.equal(leccionRequiereInscripcion(30), true);
     assert.equal(leccionCerradaPara(1, true, null), false);
-    assert.equal(leccionCerradaPara(11, true, null), false);
     assert.equal(leccionCerradaPara(2, true, null), true);
-    assert.equal(leccionCerradaPara(2, true, { name: "Ana", email: "ana@iglesia.org" }), false);
+    assert.equal(leccionCerradaPara(11, true, null), true);
+    assert.equal(leccionCerradaPara(30, true, null), true);
+    assert.equal(leccionCerradaPara(30, true, { name: "Ana", email: "ana@iglesia.org" }), false);
     assert.equal(leccionCerradaPara(2, true, { name: "", email: "ana@iglesia.org" }), true);
     assert.equal(leccionCerradaPara(2, true, { name: "Ana", email: "" }), true);
     assert.equal(leccionCerradaPara(2, true, { name: "Dev User", email: "dev@example.com" }), true);
@@ -114,8 +113,14 @@ describe("acceso al curso", () => {
     }
     const indice = readFileSync(new URL("./index.ts", import.meta.url), "utf8");
     const apertura = readFileSync(new URL("./apertura.server.ts", import.meta.url), "utf8");
+    const curso = readFileSync(new URL("../../routes/curso/index.tsx", import.meta.url), "utf8");
+    const funciones = readFileSync(new URL("./leccion.functions.ts", import.meta.url), "utf8");
     assert.equal(indice.includes("el Dios de la Escritura no es mudo"), false);
     assert.equal(indice.includes("cortaplumas"), false);
+    assert.equal(indice.includes("aún no escrita"), false);
+    assert.equal(curso.includes("aún no escrita"), false);
+    assert.equal(funciones.includes("CURSO_ESCRITO_HASTA"), false);
     assert.equal(apertura.includes("el Dios de la Escritura no es mudo"), true);
+    assert.match(CURSO_CUENTA, /días dos al treinta del módulo uno/);
   });
 });

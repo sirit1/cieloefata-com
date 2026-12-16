@@ -1,8 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo } from "react";
+import { BreadcrumbJsonLd, ColeccionJsonLd } from "@/components/json-ld";
 import { Volver } from "@/components/volver";
-import { indicePorPasaje, LIBROS_CANON, NOMBRE_CLASE, slugLibro } from "@/lib/pasajes";
+import { enlacesPasajes, indicePorPasaje, LIBROS_CANON, NOMBRE_CLASE, slugLibro } from "@/lib/pasajes";
 import { pageHead, tituloSeccion } from "@/lib/seo";
+
+const DESCRIPCION_PASAJES =
+  "De Génesis a Apocalipsis: qué estudio, tratado, pregunta o libro de Cielo Efata trata cada libro y capítulo de la Biblia.";
 
 export const Route = createFileRoute("/pasajes")({
   component: PasajesPage,
@@ -10,8 +14,7 @@ export const Route = createFileRoute("/pasajes")({
     pageHead({
       path: "/pasajes",
       title: tituloSeccion("Explorar por pasaje"),
-      description:
-        "De Génesis a Apocalipsis: qué estudio, tratado, pregunta o libro de Cielo Efata trata cada libro y capítulo de la Biblia.",
+      description: DESCRIPCION_PASAJES,
     }),
 });
 
@@ -51,9 +54,21 @@ function PasajesPage() {
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-16 md:py-24">
+      <ColeccionJsonLd
+        name="Pasajes de Cielo Efata"
+        path="/pasajes"
+        description={DESCRIPCION_PASAJES}
+        items={enlacesPasajes()}
+      />
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Cielo Efata", path: "/" },
+          { name: "Pasajes", path: "/pasajes" },
+        ]}
+      />
       <Volver />
-      <p className="kicker">Explorar por pasaje</p>
-      <h1 className="hero-titulo mt-3 max-w-[16em]">¿Qué capítulo estás leyendo?</h1>
+      <p className="kicker">Cielo Efata · Explorar por pasaje</p>
+      <h1 className="hero-titulo mt-3 max-w-[16em]">¿Qué capítulo estás leyendo en Cielo Efata?</h1>
       <p className="mt-6 max-w-[40em] text-lg leading-relaxed">
         Se llega con un versículo, no con un título. Elige el libro de la Biblia y verás qué estudio,
         tratado, pregunta o libro de la casa trata ese capítulo. Los libros en gris todavía no tienen

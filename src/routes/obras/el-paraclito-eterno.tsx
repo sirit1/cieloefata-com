@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ObraV2Cuerpo } from "@/components/obra-v2";
+import { LeerCapitulo } from "@/components/leer-capitulo";
 import { LibroJsonLd } from "@/components/json-ld";
 import { BtnArrow } from "@/components/motif";
 import { Prosa } from "@/components/prosa";
@@ -42,6 +43,13 @@ function ParaclitoPage() {
       <p className="mt-2 font-sans text-sm tracking-wide text-gold">{p.subtitulo}</p>
       <p className="kicker mt-4">Alejandro Sirit · Editorial Cielo Efata</p>
       <p className="mt-2 font-sans text-sm tracking-wide text-gold">Capítulos ancla: {p.pasaje}</p>
+      <p className="mt-6">
+        <LeerCapitulo
+          ref={p.pasaje}
+          desde={`/obras/${p.slug}`}
+          label="Leer el capítulo y preguntar en RevelatiO"
+        />
+      </p>
 
       <Prosa texto={p.tesis} className="mt-10 text-xl leading-relaxed" />
 

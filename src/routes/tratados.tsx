@@ -44,7 +44,7 @@ function TratadosPage() {
     return d ? { slug, href, ...d } : null;
   }).filter((f) => f !== null);
   const destacado =
-    fichas.find((f) => f.slug === "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales") ??
+    fichas.find((f) => f.slug === "el-saqueo-perpetuo-de-la-escritura") ??
     fichas.at(-1);
   const resto = fichas.filter((f) => f.slug !== destacado?.slug);
 

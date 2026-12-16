@@ -153,6 +153,23 @@ export function ObraPage() {
       <p className="mt-10 text-lg leading-relaxed">
         <ConLemas>{obra.line}</ConLemas>
       </p>
+      {obra.significado ? (
+        <section className="mt-10" aria-label="Qué significa el título">
+          <h2 className="font-serif text-3xl">Qué significa</h2>
+          <p className="mt-4 text-lg leading-relaxed">{obra.significado}</p>
+          {obra.puentes?.length ? (
+            <ul className="mt-4 list-disc space-y-2 pl-6 leading-relaxed">
+              {obra.puentes.map((p) => (
+                <li key={p.href}>
+                  <a href={p.href} className="text-link underline">
+                    {p.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </section>
+      ) : null}
       {obra.thesis ? (
         <p className="casa-tesis">
           <ConLemas>{obra.thesis}</ConLemas>

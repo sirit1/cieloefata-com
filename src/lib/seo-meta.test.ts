@@ -15,6 +15,8 @@ import { entradaTratado, tratados, tratadosPublicados } from "./tratados.ts";
 import { parrafosDe } from "./libros/cargar.ts";
 import { fechasArticulo } from "./calendario.ts";
 import { ESTUDIOS_DRIVE, TRATADOS_DRIVE, estudioTienePack } from "./catalogo.ts";
+import { breadcrumbLd, coleccionLd } from "./datos-estructurados.ts";
+import { enlacesEstudios } from "./listados.ts";
 import {
   PERSONA_AUTOR,
   SITE_NAME,
@@ -22,6 +24,10 @@ import {
   SITE_TITLE,
   amazonDeObra,
   camposLibro,
+  canonicalUrl,
+  descripcionEstudio,
+  destinoSinCita,
+  llegadaDeHash,
   metaDescription,
   pageHead,
   tituloEstudio,
@@ -70,11 +76,7 @@ test("títulos únicos y descripciones de 120 a 160", async () => {
   note("/articulos", tituloSeccion("Artículos"), DESCRIPCION_ARTICULOS);
   for (const a of articulos) note(`/articulos/${a.slug}`, a.seoTitle, a.seoDescription);
   for (const study of studies) {
-    note(
-      `/estudios/${study.slug}`,
-      tituloEstudio(study.ref),
-      metaDescription(`${study.ref}. ${study.ver}`, study.passage),
-    );
+    note(`/estudios/${study.slug}`, tituloEstudio(study), descripcionEstudio(study));
   }
   for (const t of tratadosPublicados()) {
     const cuerpo = await parrafosDe(t.slug);
@@ -209,17 +211,19 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/este-mismo-jesus`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/el-yugo-desigual-en-esta-era`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales`), true);
+  assert.equal(locs.has(`${SITE_ORIGIN}/tratados/el-saqueo-perpetuo-de-la-escritura`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/juan-1`), false);
   assert.equal(locs.has(`${SITE_ORIGIN}/`), true);
   assert.equal(ESTUDIOS_DRIVE.length, 13);
   assert.equal(TRATADOS_DRIVE.length, 14);
-  assert.equal(tratados.length, 18);
-  // Solo las cuatro excepciones aprobadas se publican sin pack.
+  assert.equal(tratados.length, 19);
+  // Solo las excepciones aprobadas se publican sin pack.
   assert.deepEqual(tratados.filter((t) => t.soloEs).map((t) => t.slug), [
     "este-mismo-jesus",
     "no-juzgueis",
     "el-yugo-desigual-en-esta-era",
     "la-crianza-de-los-hijos-en-estos-tiempos-de-redes-sociales",
+    "el-saqueo-perpetuo-de-la-escritura",
   ]);
   assert.ok(locs.has(`${SITE_ORIGIN}/articulos`));
   for (const a of articulos) {
@@ -398,6 +402,36 @@ test("los estudios no atribuyen el texto bíblico a la RV 1909 ni al dominio pú
   assert.deepEqual(hallazgos, []);
 });
 
+test("el saqueo perpetuo conserva la Escritura marcada y los enlaces de Para oír", async () => {
+  const { default: obra } = await import("./libros/v2/el-saqueo-perpetuo-de-la-escritura.ts");
+  assert.equal(obra.slug, "el-saqueo-perpetuo-de-la-escritura");
+  assert.equal(obra.portada, "/tratados-v2/el-saqueo-perpetuo-de-la-escritura/portada.jpg");
+  assert.equal(obra.og, "/tratados-v2/el-saqueo-perpetuo-de-la-escritura/og.jpg");
+  assert.equal(obra.html.includes('<i class="escriptura">'), true);
+  assert.equal(obra.html.includes('<i class="escriptura dios">'), true);
+  assert.equal((obra.html.match(/<i class="escriptura">/g) ?? []).length, 54);
+  assert.equal((obra.html.match(/<i class="escriptura dios">/g) ?? []).length, 16);
+  assert.equal(obra.html.includes("Utilizado con permiso"), false);
+  assert.equal(obra.html.includes("Mapa teológico"), false);
+  assert.equal(obra.html.includes("mapa-teologico"), false);
+  assert.equal(obra.html.includes("Para oír"), true);
+  const urls = [
+    "https://revelatio.app/episodios/el-saqueo-perpetuo-de-la-escritura",
+    "https://revelatio.app/episodios/autoayuda-o-saqueo-de-la-biblia",
+    "https://revelatio.app/episodios/sola-scriptura-frente-al-esoterismo-moderno",
+    "https://revelatio.app/episodios/la-exclusividad-de-cristo-como-unico-mediador",
+    "https://revelatio.app/episodios/panico-profetico-versus-escatologia-biblica",
+  ];
+  let pos = -1;
+  for (const url of urls) {
+    const i = obra.html.indexOf(`href="${url}"`);
+    assert.ok(i > pos, url);
+    pos = i;
+  }
+  assert.equal(obra.html.includes("revelatio.app/episodios/"), true);
+  assert.equal((obra.html.match(/revelatio\.app\/episodios\/[a-z0-9-]+/g) ?? []).filter((u, i, a) => a.indexOf(u) === i).length, 5);
+});
+
 test("ningún texto del sitio antepone «Dr.» al nombre de Alejandro Sirit", () => {
   const raiz = new URL("../../", import.meta.url);
   const hallazgos: string[] = [];
@@ -415,4 +449,113 @@ test("ningún texto del sitio antepone «Dr.» al nombre de Alejandro Sirit", ()
   recorrer(new URL("src/", raiz));
   recorrer(new URL("public/", raiz));
   assert.deepEqual(hallazgos, []);
+});
+
+test("la ficha del estudio promete el pasaje y no pega el versículo", () => {
+  const prioridad = new Map<string, string>([
+    [
+      "2-pedro-1",
+      "Estudio de 2 Pedro 1:1–11: añadid a vuestra fe virtud, y la fe que no añade se vuelve estéril. Método V.E.R.D.A.D. Enlace al capítulo en RevelatiO.",
+    ],
+    [
+      "2-corintios-12",
+      "Estudio de 2 Corintios 12:1–10: la gracia basta y el aguijón permanece, para quien ruega que se quite. Método V.E.R.D.A.D. Enlace al capítulo en RevelatiO.",
+    ],
+  ]);
+  for (const study of studies) {
+    const desc = descripcionEstudio(study);
+    const title = tituloEstudio(study);
+    assert.ok(title.includes(study.title), title);
+    assert.ok(title.endsWith(`| ${SITE_NAME}`), title);
+    assert.ok(title.includes(study.ref), title);
+    assert.match(desc, /^Estudio de /);
+    assert.match(desc, /Método V\.E\.R\.D\.A\.D\. Enlace al capítulo en RevelatiO\.$/);
+    assert.equal(desc.includes(study.passage.slice(0, 48)), false, study.slug);
+    const head = pageHead({
+      path: `/estudios/${study.slug}`,
+      title,
+      description: desc,
+      exact: true,
+    });
+    assert.equal(metaDe(head, "description"), desc);
+    const esperado = prioridad.get(study.slug);
+    if (esperado) assert.equal(desc, esperado);
+  }
+  assert.throws(() => descripcionEstudio({ slug: "no-existe", ref: "Juan 1" }));
+});
+
+test("los listados llevan CollectionPage, ItemList y BreadcrumbList en www", () => {
+  const estudios = coleccionLd({
+    name: "Estudios bíblicos de Cielo Efata",
+    path: "/estudios",
+    description: "Estudios bíblicos.",
+    items: enlacesEstudios(),
+  });
+  const pasajes = coleccionLd({
+    name: "Pasajes de Cielo Efata",
+    path: "/pasajes",
+    description: "Pasajes.",
+    items: [{ name: "Añadid a vuestra fe · 2 Pedro 1:1–11", path: "/estudios/2-pedro-1" }],
+  });
+  const obras = breadcrumbLd([
+    { name: "Cielo Efata", path: "/" },
+    { name: "Los libros de Cielo Efata", path: "/obras" },
+  ]);
+  for (const pagina of [estudios, pasajes]) {
+    assert.equal(pagina["@type"], "CollectionPage");
+    assert.equal(pagina.mainEntity["@type"], "ItemList");
+    assert.equal(pagina.mainEntity.numberOfItems, pagina.mainEntity.itemListElement.length);
+    assert.ok(pagina.mainEntity.itemListElement.length > 0);
+    assert.equal(JSON.stringify(pagina).toLowerCase().includes("revelatio"), false);
+    assert.ok(String(pagina.url).startsWith(`${SITE_ORIGIN}/`));
+  }
+  assert.ok(estudios.mainEntity.itemListElement.some((i) => i.url === `${SITE_ORIGIN}/estudios/2-pedro-1`));
+  assert.ok(estudios.mainEntity.itemListElement.some((i) => i.url === `${SITE_ORIGIN}/estudios/2-corintios-12`));
+  assert.equal(pasajes.mainEntity.itemListElement[0]?.url, `${SITE_ORIGIN}/estudios/2-pedro-1`);
+  const rutas = [
+    new URL("../routes/estudios/index.tsx", import.meta.url),
+    new URL("../routes/obras/index.tsx", import.meta.url),
+    new URL("../routes/pasajes.tsx", import.meta.url),
+  ];
+  for (const ruta of rutas) {
+    const fuente = readFileSync(ruta, "utf8");
+    assert.equal(fuente.includes("<BreadcrumbJsonLd"), true, ruta.pathname);
+  }
+  assert.equal(readFileSync(rutas[0], "utf8").includes("<ColeccionJsonLd"), true);
+  assert.equal(readFileSync(rutas[2], "utf8").includes("<ColeccionJsonLd"), true);
+  assert.equal(readFileSync(rutas[1], "utf8").includes("<CorpusJsonLd"), true);
+  const migaEstudios = breadcrumbLd([
+    { name: "Cielo Efata", path: "/" },
+    { name: "Estudios bíblicos", path: "/estudios" },
+  ]);
+  const migaPasajes = breadcrumbLd([
+    { name: "Cielo Efata", path: "/" },
+    { name: "Pasajes", path: "/pasajes" },
+  ]);
+  for (const miga of [migaEstudios, migaPasajes, obras]) {
+    assert.equal(miga["@type"], "BreadcrumbList");
+    assert.equal(miga.itemListElement[0]?.item, `${SITE_ORIGIN}/`);
+    assert.equal(miga.itemListElement[0]?.name, "Cielo Efata");
+    assert.equal(JSON.stringify(miga).toLowerCase().includes("revelatio"), false);
+  }
+  assert.equal(migaEstudios.itemListElement[1]?.item, `${SITE_ORIGIN}/estudios`);
+  assert.equal(obras.itemListElement[1]?.item, `${SITE_ORIGIN}/obras`);
+  assert.equal(migaPasajes.itemListElement[1]?.item, `${SITE_ORIGIN}/pasajes`);
+});
+
+test("?cita= no es otra página: la canónica la ignora y el 301 la deja en el fragmento", () => {
+  const sucia = "/estudios/1-corintios-12-14?cita=1%20Corintios%2012";
+  assert.equal(canonicalUrl(sucia), `${SITE_ORIGIN}/estudios/1-corintios-12-14`);
+  assert.equal(
+    destinoSinCita("/estudios/1-corintios-12-14", "?cita=1%20Corintios%2012&otro=1"),
+    "/estudios/1-corintios-12-14?otro=1#desde=1%20Corintios%2012",
+  );
+  assert.equal(destinoSinCita("/estudios/2-pedro-1", ""), null);
+  assert.equal(llegadaDeHash("#desde=1%20Corintios%2012"), "1 Corintios 12");
+  assert.equal(llegadaDeHash("#otro"), null);
+  const norma = fichas.find((o) => o.slug === "norma-normans-non-normata");
+  assert.match(norma?.seoDescription ?? "", /norma que norma y no es normada/);
+  assert.match(norma?.seoTitle ?? "", /^Norma normans non normata:/);
+  assert.ok(norma?.puentes?.some((p) => p.href === "/versiculos/jeremias-29-11"));
+  assert.ok(norma?.puentes?.some((p) => p.href === "/versiculos/filipenses-4-13"));
 });

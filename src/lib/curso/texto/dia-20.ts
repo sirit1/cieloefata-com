@@ -1,5 +1,9 @@
-/** Generado desde el txt del Día 20 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 20. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
@@ -26,23 +30,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Pablo está preso en Roma por segunda vez. Esta vez no está en una casa alquilada, como al final del libro de los Hechos, sino, según la tradición antigua, en una prisión, y sabe que va a morir. Muchos lo han abandonado. Solo Lucas está con él. Y escribe su última carta a Timoteo, su hijo amado en la fe. Al final de esa carta, como quien entrega su testamento, le dice esto. Escucha."
-],
-[
-"q",
-"«Te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos en su manifestación y en su reino, que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina. Porque vendrá tiempo cuando no sufrirán la sana doctrina, sino que teniendo comezón de oír, se amontonarán maestros conforme a sus propias concupiscencias, y apartarán de la verdad el oído y se volverán a las fábulas. Pero tú sé sobrio en todo, soporta las aflicciones, haz obra de evangelista, cumple tu ministerio.» Así dice segunda de Timoteo, capítulo cuatro, versículos uno al cinco."
+"Pablo está preso en Roma por segunda vez. Esta vez no está en una casa alquilada, como al final del libro de los Hechos, sino, según la tradición antigua, en una prisión, y sabe que va a morir. Muchos lo han abandonado. Solo Lucas está con él. Y escribe su última carta a Timoteo, su hijo amado en la fe. Al final de esa carta, como quien entrega su testamento, le dice esto. Te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos en su manifestación y en su reino, que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina. Porque vendrá tiempo cuando no sufrirán la sana doctrina, sino que teniendo comezón de oír, se amontonarán maestros conforme a sus propias concupiscencias, y apartarán de la verdad el oído y se volverán a las fábulas. Pero tú sé sobrio en todo, soporta las aflicciones, haz obra de evangelista, cumple tu ministerio. 2 Timoteo 4:1-5."
 ],
 [
 "p",
-"Fíjate en la solemnidad del principio: te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos. Pablo no da un consejo; pone a Timoteo bajo juramento, en presencia del Juez de toda la tierra. Y el encargo es: que prediques la palabra. Predicar es kērýssō, ge dos mil setecientos ochenta y cuatro, que el diccionario de Strong explica como anunciar como heraldo, como un pregonero público, especialmente la verdad divina. Y de la misma familia es kḗryx, ge dos mil setecientos ochenta y tres, el heraldo."
+"en la solemnidad del principio: te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos. Pablo no da un consejo; pone a Timoteo bajo juramento, en presencia del Juez de toda la tierra. Y el encargo es: que prediques la palabra. Predicar es kērýssō[1], que en la concordancia de Strong se glosa como anunciar como heraldo, como un pregonero público, especialmente la verdad divina. Y de la misma familia es kḗryx[2], el heraldo."
 ],
 [
 "p",
-"En el mundo antiguo, el heraldo era el mensajero oficial del rey. Llegaba a una ciudad, se ponía en la plaza, tocaba la trompeta, y proclamaba el decreto del rey. No inventaba el mensaje, ni lo cambiaba según el gusto de los oyentes. Su autoridad dependía de que dijera exactamente lo que el rey había dicho. Así es el predicador cristiano: un heraldo del Rey. Su mensaje no es suyo; es la palabra. Y la palabra es lógos, ge tres mil cincuenta y seis, lo dicho, el mensaje de Dios."
+"En el mundo antiguo, el heraldo era el mensajero oficial del rey. Llegaba a una ciudad, se ponía en la plaza, tocaba la trompeta, y proclamaba el decreto del rey. No inventaba el mensaje, ni lo cambiaba según el gusto de los oyentes. Su autoridad dependía de que dijera exactamente lo que el rey había dicho. Así es el predicador cristiano: un heraldo del Rey. Su mensaje no es suyo; es la palabra. Y la palabra es lógos[3], lo dicho, el mensaje de Dios."
 ],
 [
 "p",
-"Y escucha cómo se debe predicar: que instes a tiempo y fuera de tiempo. Instar es ephístēmi, ge dos mil ciento ochenta y seis, estar sobre algo, estar listo, presente. Cuando conviene y cuando no conviene, cuando la gente quiere oír y cuando no quiere. Y después vienen tres verbos: redarguye, reprende, exhorta. Redargüir es elénchō, ge mil seiscientos cincuenta y uno, refutar, convencer de error. Reprender es epitimáō, ge dos mil ocho, censurar, amonestar. Y exhortar es parakaléō, ge tres mil ochocientos setenta, llamar al lado, animar, consolar. La predicación convence la mente, confronta la conciencia y consuela el corazón. Y todo esto, con toda paciencia y doctrina. Paciencia es makrothymía, ge tres mil ciento quince, longanimidad, el ánimo largo que no se cansa. Y doctrina es didajḗ, ge mil trescientos veintidós, enseñanza. La predicación no es solo emoción ni solo información; es enseñanza paciente."
+"Y escucha cómo se debe predicar: que instes a tiempo y fuera de tiempo. Instar es ephístēmi[4], estar sobre algo, estar listo, presente. Cuando conviene y cuando no conviene, cuando la gente quiere oír y cuando no quiere. Y después vienen tres verbos: redarguye, reprende, exhorta. Redargüir es elénchō[5], refutar, convencer de error. Reprender es epitimáō[6], censurar, amonestar. Y exhortar es parakaléō[7], llamar al lado, animar, consolar. La predicación convence la mente, confronta la conciencia y consuela el corazón. Y todo esto, con toda paciencia y doctrina. Paciencia es makrothymía[8], longanimidad, el ánimo largo que no se cansa. Y doctrina es didajḗ[9], enseñanza. La predicación no es solo emoción ni solo información; es enseñanza paciente."
 ],
 [
 "p",
@@ -50,15 +50,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y en la misma carta, un poco antes, Pablo le había dado a Timoteo otra instrucción que describe el trabajo del que enseña la palabra. Escucha."
-],
-[
-"q",
-"«Procura con diligencia presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse, que usa bien la palabra de verdad.» Así dice segunda de Timoteo, capítulo dos, versículo quince."
+"Y en la misma carta, un poco antes, Pablo le había dado a Timoteo otra instrucción que describe el trabajo del que enseña la palabra. Procura con diligencia presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse, que usa bien la palabra de verdad. 2 Timoteo 2:15."
 ],
 [
 "p",
-"Que usa bien la palabra de verdad. Usar bien es orthotoméō, ge tres mil setecientos dieciocho, que el diccionario de Strong explica como hacer un corte recto, y en sentido figurado, exponer correctamente. La imagen puede ser la del agricultor que traza un surco derecho, o la del constructor que abre un camino recto, o la del artesano que corta una pieza siguiendo la línea. Lo esencial es la rectitud: no torcer el texto, no hacerlo decir lo que no dice, sino trazar en línea recta lo que Dios dijo. Y fíjate en las palabras que rodean a esta: procura con diligencia, presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse. El público del predicador no es, en primer lugar, la congregación, sino Dios. Él es quien aprueba o desaprueba la obra."
+"Que usa bien la palabra de verdad. Usar bien es orthotoméō[10], que en la concordancia de Strong se glosa como hacer un corte recto, y en sentido figurado, exponer correctamente. La imagen puede ser la del agricultor que traza un surco derecho, o la del constructor que abre un camino recto, o la del artesano que corta una pieza siguiendo la línea. Lo esencial es la rectitud: no torcer el texto, no hacerlo decir lo que no dice, sino trazar en línea recta lo que Dios dijo. Y fíjate en las palabras que rodean a esta: procura con diligencia, presentarte a Dios aprobado, como obrero que no tiene de qué avergonzarse. El público del predicador no es, en primer lugar, la congregación, sino Dios. Él es quien aprueba o desaprueba la obra."
 ],
 [
 "p",
@@ -66,7 +62,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Ten cuidado de ti mismo y de la doctrina; persiste en ello, pues haciendo esto, te salvarás a ti mismo y a los que te oyeren.» Así dice primera de Timoteo, capítulo cuatro, versículo dieciséis."
+"«Ten cuidado de ti mismo y de la doctrina; persiste en ello, pues haciendo esto, te salvarás a ti mismo y a los que te oyeren» 1 Timoteo 4:16."
 ],
 [
 "p",
@@ -74,11 +70,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Hermanos míos, no os hagáis maestros muchos de vosotros, sabiendo que recibiremos mayor condenación.» Así dice Santiago, capítulo tres, versículo uno."
+"«Hermanos míos, no os hagáis maestros muchos de vosotros, sabiendo que recibiremos mayor condenación» Santiago 3:1."
 ],
 [
 "p",
-"No os hagáis maestros muchos de vosotros. Maestro es didáskalos, ge mil trescientos veinte, el que instruye. Santiago no desanima a los llamados, sino que recuerda la responsabilidad: el que enseña la palabra será juzgado con más rigor, porque habla en nombre de Dios. Esto no es para asustarte, sino para que te acerques al ministerio de la palabra con temor reverente, como Esdras, que, como aprendimos en el día uno, preparó su corazón para inquirir la ley de Jehová, para cumplirla, y para enseñar. Primero inquirir, después cumplir, y solo entonces enseñar."
+"No os hagáis maestros muchos de vosotros. Maestro es didáskalos[11], el que instruye. Santiago no desanima a los llamados, sino que recuerda la responsabilidad: el que enseña la palabra será juzgado con más rigor, porque habla en nombre de Dios. Esto no es para asustarte, sino para que te acerques al ministerio de la palabra con temor reverente, como Esdras, que, como aprendimos en el día uno, preparó su corazón para inquirir la ley de Jehová, para cumplirla, y para enseñar. Primero inquirir, después cumplir, y solo entonces enseñar."
 ],
 [
 "h",
@@ -86,15 +82,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Ahora vamos a ver al mejor predicador que ha existido, en su primer sermón en su propio pueblo. El Señor Jesús ha comenzado su ministerio en Galilea, y su fama se ha extendido. Y vuelve a Nazaret, donde se había criado. Escucha."
-],
-[
-"q",
-"«Vino a Nazaret, donde se había criado; y en el día de reposo entró en la sinagoga, conforme a su costumbre, y se levantó a leer. Y se le dio el libro del profeta Isaías; y habiendo abierto el libro, halló el lugar donde estaba escrito: Espíritu del Señor está sobre mí, Por cuanto me ha ungido para dar buenas nuevas a los pobres; Me ha enviado a sanar a los quebrantados de corazón; A pregonar libertad a los cautivos, Y vista a los ciegos; A poner en libertad a los oprimidos; A predicar el año agradable del Señor. Y enrollando el libro, lo dio al ministro, y se sentó; y los ojos de todos en la sinagoga estaban fijos en él. Y comenzó a decirles: Hoy se ha cumplido esta Escritura delante de vosotros.» Así dice Lucas, capítulo cuatro, versículos dieciséis al veintiuno."
+"Ahora vamos a ver al mejor predicador que ha existido, en su primer sermón en su propio pueblo. El Señor Jesús ha comenzado su ministerio en Galilea, y su fama se ha extendido. Y vuelve a Nazaret, donde se había criado. Vino a Nazaret, donde se había criado; y en el día de reposo entró en la sinagoga, conforme a su costumbre, y se levantó a leer. Y se le dio el libro del profeta Isaías; y habiendo abierto el libro, halló el lugar donde estaba escrito: Espíritu del Señor está sobre mí, Por cuanto me ha ungido para dar buenas nuevas a los pobres; Me ha enviado a sanar a los quebrantados de corazón; A pregonar libertad a los cautivos, Y vista a los ciegos; A poner en libertad a los oprimidos; A predicar el año agradable del Señor. Y enrollando el libro, lo dio al ministro, y se sentó; y los ojos de todos en la sinagoga estaban fijos en él. Y comenzó a decirles: Hoy se ha cumplido esta Escritura delante de vosotros. Lucas 4:16-21."
 ],
 [
 "p",
-"Fíjate en cinco detalles, porque cada uno enseña algo sobre la predicación. Primero, conforme a su costumbre. El Señor tenía la costumbre de estar en la sinagoga cada sábado, donde se leía la Escritura. La predicación nace de una vida que ama la palabra y el culto. Segundo, se levantó a leer. La lectura pública de la Escritura era el centro del culto, como vimos en el día catorce con primera de Timoteo cuatro, trece. Antes de explicar la palabra, hay que leerla, con reverencia y con claridad. Tercero, halló el lugar donde estaba escrito. El sermón partió de un texto concreto, Isaías sesenta y uno. No partió de una idea del predicador, sino de la Escritura. Cuarto, se sentó. En la sinagoga, el que enseñaba lo hacía sentado, y los ojos de todos estaban fijos en él. Y quinto, comenzó a decirles: hoy se ha cumplido esta Escritura delante de vosotros. Esa frase es el corazón de toda predicación: mostrar que la palabra escrita se cumple y se aplica hoy, aquí, delante de los oyentes. Y su aplicación central fue Cristo mismo: el Ungido del que hablaba Isaías era él."
+"en cinco detalles, porque cada uno enseña algo sobre la predicación. Primero, conforme a su costumbre. El Señor tenía la costumbre de estar en la sinagoga cada sábado, donde se leía la Escritura. La predicación nace de una vida que ama la palabra y el culto. Segundo, se levantó a leer. La lectura pública de la Escritura era el centro del culto, como vimos en el día catorce con primera de Timoteo cuatro, trece. Antes de explicar la palabra, hay que leerla, con reverencia y con claridad. Tercero, halló el lugar donde estaba escrito. El sermón partió de un texto concreto, Isaías sesenta y uno. No partió de una idea del predicador, sino de la Escritura. Cuarto, se sentó. En la sinagoga, el que enseñaba lo hacía sentado, y los ojos de todos estaban fijos en él. Y quinto, comenzó a decirles: hoy se ha cumplido esta Escritura delante de vosotros. Esa frase es el corazón de toda predicación: mostrar que la palabra escrita se cumple y se aplica hoy, aquí, delante de los oyentes. Y su aplicación central fue Cristo mismo: el Ungido del que hablaba Isaías era él."
 ],
 [
 "p",
@@ -106,11 +98,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y cuando terminó Jesús estas palabras, la gente se admiraba de su doctrina; porque les enseñaba como quien tiene autoridad, y no como los escribas.» Así dice Mateo, capítulo siete, versículos veintiocho al veintinueve."
+"«Y cuando terminó Jesús estas palabras, la gente se admiraba de su doctrina; porque les enseñaba como quien tiene autoridad, y no como los escribas» Mateo 7:28-29."
 ],
 [
 "p",
-"Les enseñaba como quien tiene autoridad, y no como los escribas. Autoridad es exousía, ge mil ochocientos cuarenta y nueve, que Strong explica como poder, capacidad, derecho, dominio. Los escribas enseñaban citando a otros maestros: el rabino tal dijo esto, el rabino cual dijo aquello. El Señor decía: pero yo os digo. Nosotros no tenemos esa autoridad en nosotros mismos, porque no somos el Hijo de Dios. Pero tenemos una autoridad prestada, cuando decimos lo que él dijo. Por eso el predicador fiel puede hablar con convicción, no porque esté seguro de sí mismo, sino porque está seguro del texto. Cuando sale del texto, pierde su autoridad; cuando permanece en él, habla con la autoridad del Rey."
+"Les enseñaba como quien tiene autoridad, y no como los escribas. Autoridad es exousía[12], que Strong glosa como poder, capacidad, derecho, dominio. Los escribas enseñaban citando a otros maestros: el rabino tal dijo esto, el rabino cual dijo aquello. El Señor decía: pero yo os digo. Nosotros no tenemos esa autoridad en nosotros mismos, porque no somos el Hijo de Dios. Pero tenemos una autoridad prestada, cuando decimos lo que él dijo. Por eso el predicador fiel puede hablar con convicción, no porque esté seguro de sí mismo, sino porque está seguro del texto. Cuando sale del texto, pierde su autoridad; cuando permanece en él, habla con la autoridad del Rey."
+],
+[
+"p",
+"Lucas 4 no es un adorno retórico: es el patrón. Jesús lee Isaías, se sienta, y declara el cumplimiento hoy. Predicar, en este sentido primero, es poner el hoy de la congregación bajo el entonces del texto, y ambos bajo Cristo. No es moralina suelta, ni anécdota que usa un versículo de gancho. La idea central nace del pasaje; los movimientos siguen al texto; la aplicación llega después del indicativo. Cuando Pablo renuncia a la excelencia de palabras, no renuncia a la claridad ni al argumento: renuncia a que la fe descanse en la habilidad del predicador. El repaso de esta decena —suficiencia, claridad, analogía, maná, los dos panoramas, devoción, Dios, Cristo— prepara al heraldó: no predicarás lo que no has oído, ni oirás de verdad si no te dejas juzgar por lo escrito."
 ],
 [
 "h",
@@ -126,7 +122,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Fíjate en que esto no es otra cosa que aplicar al púlpito todo lo que hemos aprendido. La suficiencia de la Escritura: el predicador no necesita añadir nada a la palabra. La claridad de la Escritura: el predicador puede y debe explicar lo que el texto dice. La Escritura que se interpreta a sí misma: el predicador lee cada versículo en su contexto y a la luz de toda la Biblia. La predicación expositiva es la consecuencia natural de la doctrina de la Escritura. El que cree que la Biblia es la palabra de Dios, suficiente y clara, querrá que la Biblia hable, y no él."
+"en que esto no es otra cosa que aplicar al púlpito todo lo que hemos aprendido. La suficiencia de la Escritura: el predicador no necesita añadir nada a la palabra. La claridad de la Escritura: el predicador puede y debe explicar lo que el texto dice. La Escritura que se interpreta a sí misma: el predicador lee cada versículo en su contexto y a la luz de toda la Biblia. La predicación expositiva es la consecuencia natural de la doctrina de la Escritura. El que cree que la Biblia es la palabra de Dios, suficiente y clara, querrá que la Biblia hable, y no él."
 ],
 [
 "p",
@@ -134,19 +130,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y leían en el libro de la ley de Dios claramente, y ponían el sentido, de modo que entendiesen la lectura.» Así dice Nehemías, capítulo ocho, versículo ocho."
+"«Y leían en el libro de la ley de Dios claramente, y ponían el sentido, de modo que entendiesen la lectura» Nehemías 8:8."
 ],
 [
 "p",
-"Fíjate en los tres verbos. Leían en el libro de la ley de Dios claramente. Claramente es parásh, hache seis mil quinientos sesenta y siete, que Strong explica como separar, distinguir, especificar. Es una lectura que distingue cada frase, sin prisa, de modo que se entienda. Y ponían el sentido. Sentido es sékel, hache siete mil novecientos veintidós, inteligencia, entendimiento. Los levitas no solo leían; explicaban. Y de modo que entendiesen la lectura. La meta no era impresionar al pueblo, sino que entendiera. Lectura clara, explicación del sentido, y entendimiento del oyente: ahí tienes, en un solo versículo, la definición bíblica de la predicación expositiva. Y fíjate en el resultado, en el versículo nueve: todo el pueblo lloraba oyendo las palabras de la ley. La palabra explicada llega al corazón."
+"en los tres verbos. Leían en el libro de la ley de Dios claramente. Claramente es parásh[13], que Strong glosa como separar, distinguir, especificar. Es una lectura que distingue cada frase, sin prisa, de modo que se entienda. Y ponían el sentido. Sentido es sékel[14], inteligencia, entendimiento. Los levitas no solo leían; explicaban. Y de modo que entendiesen la lectura. La meta no era impresionar al pueblo, sino que entendiera. Lectura clara, explicación del sentido, y entendimiento del oyente: ahí tienes, en un solo versículo, la definición bíblica de la predicación expositiva. Y fíjate en el resultado, en el versículo nueve: todo el pueblo lloraba oyendo las palabras de la ley. La palabra explicada llega al corazón."
 ],
 [
 "p",
-"Dios mismo lo dijo por Jeremías, en un tiempo lleno de falsos profetas que contaban sus propios sueños. Escucha."
-],
-[
-"q",
-"«El profeta que tuviere un sueño, cuente el sueño; y aquel a quien fuere mi palabra, cuente mi palabra verdadera. ¿Qué tiene que ver la paja con el trigo? dice Jehová. ¿No es mi palabra como fuego, dice Jehová, y como martillo que quebranta la piedra?» Así dice Jeremías, capítulo veintitrés, versículos veintiocho al veintinueve."
+"Dios mismo lo dijo por Jeremías, en un tiempo lleno de falsos profetas que contaban sus propios sueños. El profeta que tuviere un sueño, cuente el sueño; y aquel a quien fuere mi palabra, cuente mi palabra verdadera. ¿Qué tiene que ver la paja con el trigo? dice Jehová. ¿No es mi palabra como fuego, dice Jehová, y como martillo que quebranta la piedra? Jeremías 23:28-29."
 ],
 [
 "p",
@@ -158,15 +150,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Pablo llegó a Corinto en su segundo viaje misionero, después de Atenas, donde había hablado a los filósofos en el Areópago. Corinto era una ciudad rica, orgullosa, amante de la oratoria y de la sabiduría griega. Y Pablo recuerda así su llegada. Escucha."
-],
-[
-"q",
-"«Así que, hermanos, cuando fui a vosotros para anunciaros el testimonio de Dios, no fui con excelencia de palabras o de sabiduría. Pues me propuse no saber entre vosotros cosa alguna sino a Jesucristo, y a éste crucificado. Y estuve entre vosotros con debilidad, y mucho temor y temblor; y ni mi palabra ni mi predicación fue con palabras persuasivas de humana sabiduría, sino con demostración del Espíritu y de poder, para que vuestra fe no esté fundada en la sabiduría de los hombres, sino en el poder de Dios.» Así dice primera de Corintios, capítulo dos, versículos uno al cinco."
+"Pablo llegó a Corinto en su segundo viaje misionero, después de Atenas, donde había hablado a los filósofos en el Areópago. Corinto era una ciudad rica, orgullosa, amante de la oratoria y de la sabiduría griega. Y Pablo recuerda así su llegada. Así que, hermanos, cuando fui a vosotros para anunciaros el testimonio de Dios, no fui con excelencia de palabras o de sabiduría. Pues me propuse no saber entre vosotros cosa alguna sino a Jesucristo, y a éste crucificado. Y estuve entre vosotros con debilidad, y mucho temor y temblor; y ni mi palabra ni mi predicación fue con palabras persuasivas de humana sabiduría, sino con demostración del Espíritu y de poder, para que vuestra fe no esté fundada en la sabiduría de los hombres, sino en el poder de Dios. 1 Corintios 2:1-5."
 ],
 [
 "p",
-"No fui con excelencia de palabras o de sabiduría. Pues me propuse no saber entre vosotros cosa alguna sino a Jesucristo, y a este crucificado. Y estuve entre vosotros con debilidad, y mucho temor y temblor. Fíjate en lo que Pablo decidió. No decidió predicar mal, ni sin preparación; era el hombre más instruido de los apóstoles, y sus cartas muestran una lógica y una belleza extraordinarias. Lo que decidió fue que el centro de su predicación sería Cristo crucificado, y que no confiaría en las técnicas de persuasión de los oradores de su tiempo, sino en la demostración del Espíritu y de poder. ¿Para qué? Para que vuestra fe no esté fundada en la sabiduría de los hombres, sino en el poder de Dios."
+"No fui con excelencia de palabras o de sabiduría. Pues me propuse no saber entre vosotros cosa alguna sino a Jesucristo, y a este crucificado. Y estuve entre vosotros con debilidad, y mucho temor y temblor. en lo que Pablo decidió. No decidió predicar mal, ni sin preparación; era el hombre más instruido de los apóstoles, y sus cartas muestran una lógica y una belleza extraordinarias. Lo que decidió fue que el centro de su predicación sería Cristo crucificado, y que no confiaría en las técnicas de persuasión de los oradores de su tiempo, sino en la demostración del Espíritu y de poder. ¿Para qué? Para que vuestra fe no esté fundada en la sabiduría de los hombres, sino en el poder de Dios."
 ],
 [
 "p",
@@ -182,23 +170,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Antes de pasar a la práctica, miremos el primer sermón cristiano después de la resurrección, el de Pedro en el día de Pentecostés. Ya lo estudiamos en el día dieciséis por su contenido; ahora vamos a mirar su estructura, porque es un modelo para todo predicador. Escucha cómo comienza."
+"Antes de pasar a la práctica, miremos el primer sermón cristiano después de la resurrección, el de Pedro en el día de Pentecostés. Ya lo estudiamos en el día dieciséis por su contenido; ahora vamos a mirar su estructura, porque es un modelo para todo predicador. cómo comienza."
 ],
 [
 "q",
-"«Entonces Pedro, poniéndose en pie con los once, alzó la voz y les habló diciendo: Varones judíos, y todos los que habitáis en Jerusalén, esto os sea notorio, y oíd mis palabras. Porque éstos no están ebrios, como vosotros suponéis, puesto que es la hora tercera del día. Mas esto es lo dicho por el profeta Joel: Y en los postreros días, dice Dios, Derramaré de mi Espíritu sobre toda carne, Y vuestros hijos y vuestras hijas profetizarán; Vuestros jóvenes verán visiones, Y vuestros ancianos soñarán sueños;» Así dice Hechos, capítulo dos, versículos catorce al diecisiete."
+"«Entonces Pedro, poniéndose en pie con los once, alzó la voz y les habló diciendo: Varones judíos, y todos los que habitáis en Jerusalén, esto os sea notorio, y oíd mis palabras. Porque éstos no están ebrios, como vosotros suponéis, puesto que es la hora tercera del día. Mas esto es lo dicho por el profeta Joel: Y en los postreros días, dice Dios, Derramaré de mi Espíritu sobre toda carne, Y vuestros hijos y vuestras hijas profetizarán; Vuestros jóvenes verán visiones, Y vuestros ancianos soñarán sueños;» Hechos 2:14-17."
 ],
 [
 "p",
-"Fíjate en el orden. Primero, Pedro parte de la situación de los oyentes: estos no están ebrios, como vosotros suponéis. Toma la pregunta que la gente se hacía, ¿qué quiere decir esto?, y la responde. Segundo, va al texto: esto es lo dicho por el profeta Joel. La explicación de lo que pasaba no la dio con su opinión, sino con la Escritura. Tercero, lleva el texto a Cristo: a este Jesús, varón aprobado por Dios, lo crucificasteis, y Dios lo levantó. Y para probarlo, cita otros dos textos, el Salmo dieciséis y el Salmo ciento diez, mostrando que David no hablaba de sí mismo, sino del Mesías. Cuarto, llega a la conclusión: sepa, pues, ciertísimamente toda la casa de Israel, que a este Jesús a quien vosotros crucificasteis, Dios le ha hecho Señor y Cristo. Y quinto, la aplicación nace de la respuesta de los oyentes. Escucha."
-],
-[
-"q",
-"«Al oír esto, se compungieron de corazón, y dijeron a Pedro y a los otros apóstoles: Varones hermanos, ¿qué haremos?» Así dice Hechos, capítulo dos, versículo treinta y siete."
+"en el orden. Primero, Pedro parte de la situación de los oyentes: estos no están ebrios, como vosotros suponéis. Toma la pregunta que la gente se hacía, ¿qué quiere decir esto?, y la responde. Segundo, va al texto: esto es lo dicho por el profeta Joel. La explicación de lo que pasaba no la dio con su opinión, sino con la Escritura. Tercero, lleva el texto a Cristo: a este Jesús, varón aprobado por Dios, lo crucificasteis, y Dios lo levantó. Y para probarlo, cita otros dos textos, el Salmo dieciséis y el Salmo ciento diez, mostrando que David no hablaba de sí mismo, sino del Mesías. Cuarto, llega a la conclusión: sepa, pues, ciertísimamente toda la casa de Israel, que a este Jesús a quien vosotros crucificasteis, Dios le ha hecho Señor y Cristo. Y quinto, la aplicación nace de la respuesta de los oyentes. Al oír esto, se compungieron de corazón, y dijeron a Pedro y a los otros apóstoles: Varones hermanos, ¿qué haremos? Hechos 2:37."
 ],
 [
 "p",
-"Se compungieron de corazón, y dijeron: ¿qué haremos? Y Pedro respondió: arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo. Fíjate en que Pedro no contó chistes, ni anécdotas personales, ni usó técnicas para manipular las emociones. Partió de la necesidad, abrió la Escritura, mostró a Cristo, y llamó a la respuesta. Y el Espíritu Santo usó esa palabra para añadir a la iglesia unas tres mil personas en un solo día. Situación, texto, Cristo, conclusión y llamado: es el esqueleto de todo buen sermón."
+"Se compungieron de corazón, y dijeron: ¿qué haremos? Y Pedro respondió: arrepentíos, y bautícese cada uno de vosotros en el nombre de Jesucristo. en que Pedro no contó chistes, ni anécdotas personales, ni usó técnicas para manipular las emociones. Partió de la necesidad, abrió la Escritura, mostró a Cristo, y llamó a la respuesta. Y el Espíritu Santo usó esa palabra para añadir a la iglesia unas tres mil personas en un solo día. Situación, texto, Cristo, conclusión y llamado: es el esqueleto de todo buen sermón."
 ],
 [
 "h",
@@ -226,11 +210,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» Así dice Juan, capítulo tres, versículo dieciséis."
+"«Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna» Juan 3:16."
 ],
 [
 "p",
-"¿De qué habla este versículo? Del amor de Dios. Pero eso es demasiado amplio; hay cientos de versículos sobre el amor de Dios. Precisemos: ¿qué dice este versículo acerca del amor de Dios? Dice cuánto amó, de tal manera; a quién amó, al mundo; qué hizo, dio a su Hijo unigénito; y para qué lo dio, para que todo aquel que en él cree no se pierda, mas tenga vida eterna. Entonces, el tema es: el amor de Dios que da. Y el complemento es: dio a su Hijo para que todo el que cree tenga vida eterna. La idea central es: Dios amó tanto al mundo que dio a su Hijo, para que todo el que cree en él no perezca, sino que tenga vida eterna. Y la necesidad humana es clara: todo hombre, sin Cristo, se pierde. Fíjate en que la idea central y el versículo casi coinciden. Cuando el texto ya es claro y breve, la idea central no lo reemplaza: lo deja brillar."
+"¿De qué habla este versículo? Del amor de Dios. Pero eso es demasiado amplio; hay cientos de versículos sobre el amor de Dios. Precisemos: ¿qué dice este versículo acerca del amor de Dios? Dice cuánto amó, de tal manera; a quién amó, al mundo; qué hizo, dio a su Hijo unigénito; y para qué lo dio, para que todo aquel que en él cree no se pierda, mas tenga vida eterna. Entonces, el tema es: el amor de Dios que da. Y el complemento es: dio a su Hijo para que todo el que cree tenga vida eterna. La idea central es: Dios amó tanto al mundo que dio a su Hijo, para que todo el que cree en él no perezca, sino que tenga vida eterna. Y la necesidad humana es clara: todo hombre, sin Cristo, se pierde. en que la idea central y el versículo casi coinciden. Cuando el texto ya es claro y breve, la idea central no lo reemplaza: lo deja brillar."
 ],
 [
 "p",
@@ -282,11 +266,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y por último, el predicador debe recordar cómo quiere Dios que sea recibida su palabra. Escucha a Pablo."
+"Y por último, el predicador debe recordar cómo quiere Dios que sea recibida su palabra. a Pablo."
 ],
 [
 "q",
-"«Por lo cual también nosotros sin cesar damos gracias a Dios, de que cuando recibisteis la palabra de Dios que oísteis de nosotros, la recibisteis no como palabra de hombres, sino según es en verdad, la palabra de Dios, la cual actúa en vosotros los creyentes.» Así dice primera de Tesalonicenses, capítulo dos, versículo trece."
+"«Por lo cual también nosotros sin cesar damos gracias a Dios, de que cuando recibisteis la palabra de Dios que oísteis de nosotros, la recibisteis no como palabra de hombres, sino según es en verdad, la palabra de Dios, la cual actúa en vosotros los creyentes» 1 Tesalonicenses 2:13."
 ],
 [
 "p",
@@ -302,7 +286,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«a quien anunciamos, amonestando a todo hombre, y enseñando a todo hombre en toda sabiduría, a fin de presentar perfecto en Cristo Jesús a todo hombre;» Así dice Colosenses, capítulo uno, versículo veintiocho."
+"«a quien anunciamos, amonestando a todo hombre, y enseñando a todo hombre en toda sabiduría, a fin de presentar perfecto en Cristo Jesús a todo hombre;» Colosenses 1:28."
 ],
 [
 "p",
@@ -318,7 +302,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«y cómo nada que fuese útil he rehuido de anunciaros y enseñaros, públicamente y por las casas,» Así dice Hechos, capítulo veinte, versículo veinte."
+"«y cómo nada que fuese útil he rehuido de anunciaros y enseñaros, públicamente y por las casas,» Hechos 20:20."
 ],
 [
 "p",
@@ -326,11 +310,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«porque no he rehuido anunciaros todo el consejo de Dios.» Así dice Hechos, capítulo veinte, versículo veintisiete."
+"«porque no he rehuido anunciaros todo el consejo de Dios» Hechos 20:27."
 ],
 [
 "p",
-"Todo el consejo de Dios. Consejo es boulḗ, ge mil doce, que Strong explica como voluntad, propósito, designio. Pablo no predicó solo los temas que le gustaban, ni los que gustaban a sus oyentes. Predicó todo el propósito de Dios: la creación y la caída, la ley y la gracia, el juicio y la esperanza, la doctrina y la vida. Por eso la predicación expositiva, libro por libro, es tan saludable: obliga al predicador a tratar todo lo que Dios dijo, y no solo lo que él prefiere."
+"Todo el consejo de Dios. Consejo es boulḗ[15], que Strong glosa como voluntad, propósito, designio. Pablo no predicó solo los temas que le gustaban, ni los que gustaban a sus oyentes. Predicó todo el propósito de Dios: la creación y la caída, la ley y la gracia, el juicio y la esperanza, la doctrina y la vida. Por eso la predicación expositiva, libro por libro, es tan saludable: obliga al predicador a tratar todo lo que Dios dijo, y no solo lo que él prefiere."
 ],
 [
 "p",
@@ -338,7 +322,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Porque no nos predicamos a nosotros mismos, sino a Jesucristo como Señor, y a nosotros como vuestros siervos por amor de Jesús.» Así dice segunda de Corintios, capítulo cuatro, versículo cinco."
+"«Porque no nos predicamos a nosotros mismos, sino a Jesucristo como Señor, y a nosotros como vuestros siervos por amor de Jesús» 2 Corintios 4:5."
 ],
 [
 "p",
@@ -346,11 +330,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Si alguno habla, hable conforme a las palabras de Dios; si alguno ministra, ministre conforme al poder que Dios da, para que en todo sea Dios glorificado por Jesucristo, a quien pertenecen la gloria y el imperio por los siglos de los siglos. Amén.» Así dice primera de Pedro, capítulo cuatro, versículo once."
+"«Si alguno habla, hable conforme a las palabras de Dios; si alguno ministra, ministre conforme al poder que Dios da, para que en todo sea Dios glorificado por Jesucristo, a quien pertenecen la gloria y el imperio por los siglos de los siglos. Amén» 1 Pedro 4:11."
 ],
 [
 "p",
-"Si alguno habla, hable conforme a las palabras de Dios. Palabras es lógion, ge tres mil cincuenta y uno, que Strong explica como un dicho, especialmente un oráculo de Dios. El que habla en la iglesia debe hablar como quien entrega los oráculos de Dios, para que en todo sea Dios glorificado por Jesucristo."
+"Si alguno habla, hable conforme a las palabras de Dios. Palabras es lógion[16], que Strong glosa como un dicho, especialmente un oráculo de Dios. El que habla en la iglesia debe hablar como quien entrega los oráculos de Dios, para que en todo sea Dios glorificado por Jesucristo."
 ],
 [
 "h",
@@ -366,7 +350,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En el día doce estudiamos la claridad de la Escritura. Con la Confesión de Westminster aprendimos que lo necesario para la salvación está dicho tan claramente que los sencillos pueden entenderlo con los medios ordinarios. Vimos al eunuco etíope preguntar ¿cómo podré, si alguno no me enseñare?, a Moisés decir que la palabra está muy cerca de ti, y al salmista llamar a la palabra lámpara a mis pies."
+"En el día doce estudiamos la claridad de la Escritura. Con aquella confesión histórica aprendimos que lo necesario para la salvación está dicho tan claramente que los sencillos pueden entenderlo con los medios ordinarios. Vimos al eunuco etíope preguntar ¿cómo podré, si alguno no me enseñare?, a Moisés decir que la palabra está muy cerca de ti, y al salmista llamar a la palabra lámpara a mis pies."
 ],
 [
 "p",
@@ -390,7 +374,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"En el día dieciocho estudiamos la doctrina de Dios: YO SOY EL QUE SOY; la definición del Catecismo de Westminster; sus nombres; sus atributos incomunicables y comunicables; el santo, santo, santo de Isaías; y una primera aproximación a la Trinidad."
+"En el día dieciocho estudiamos la doctrina de Dios: YO SOY EL QUE SOY; la definición del catecismo histórico; sus nombres; sus atributos incomunicables y comunicables; el santo, santo, santo de Isaías; y una primera aproximación a la Trinidad."
 ],
 [
 "p",
@@ -414,7 +398,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¿Cómo, pues, invocarán a aquel en el cual no han creído? ¿Y cómo creerán en aquel de quien no han oído? ¿Y cómo oirán sin haber quien les predique? ¿Y cómo predicarán si no fueren enviados? Como está escrito: ¡Cuán hermosos son los pies de los que anuncian la paz, de los que anuncian buenas nuevas!» Así dice Romanos, capítulo diez, versículos catorce al quince."
+"«¿Cómo, pues, invocarán a aquel en el cual no han creído? ¿Y cómo creerán en aquel de quien no han oído? ¿Y cómo oirán sin haber quien les predique? ¿Y cómo predicarán si no fueren enviados? Como está escrito: ¡Cuán hermosos son los pies de los que anuncian la paz, de los que anuncian buenas nuevas!» Romanos 10:14-15."
 ],
 [
 "p",
@@ -422,7 +406,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y Pablo cita a Isaías: ¡cuán hermosos son los pies de los que anuncian la paz, de los que anuncian buenas nuevas! Anunciar buenas nuevas es euangelízō, ge dos mil noventa y siete, de donde viene evangelizar. En Isaías, la imagen es la de un mensajero que corre por los montes hacia Jerusalén con la noticia de la victoria y de la liberación del exilio, y que grita: ¡tu Dios reina! Sus pies estarían cansados, polvorientos, quizá heridos; pero para los que esperaban la noticia, eran los pies más hermosos del mundo."
+"Y Pablo cita a Isaías: ¡cuán hermosos son los pies de los que anuncian la paz, de los que anuncian buenas nuevas! Anunciar buenas nuevas es euangelízō[17], de donde viene evangelizar. En Isaías, la imagen es la de un mensajero que corre por los montes hacia Jerusalén con la noticia de la victoria y de la liberación del exilio, y que grita: ¡tu Dios reina! Sus pies estarían cansados, polvorientos, quizá heridos; pero para los que esperaban la noticia, eran los pies más hermosos del mundo."
 ],
 [
 "p",
@@ -430,7 +414,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¡Cuán hermosos son sobre los montes los pies del que trae alegres nuevas, del que anuncia la paz, del que trae nuevas del bien, del que publica salvación, del que dice a Sion: ¡Tu Dios reina!» Así dice Isaías, capítulo cincuenta y dos, versículo siete."
+"«¡Cuán hermosos son sobre los montes los pies del que trae alegres nuevas, del que anuncia la paz, del que trae nuevas del bien, del que publica salvación, del que dice a Sion: ¡Tu Dios reina!» Isaías 52:7."
 ],
 [
 "p",
@@ -442,7 +426,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y dije: No me acordaré más de él, ni hablaré más en su nombre; no obstante, había en mi corazón como un fuego ardiente metido en mis huesos; traté de sufrirlo, y no pude.» Así dice Jeremías, capítulo veinte, versículo nueve."
+"«Y dije: No me acordaré más de él, ni hablaré más en su nombre; no obstante, había en mi corazón como un fuego ardiente metido en mis huesos; traté de sufrirlo, y no pude» Jeremías 20:9."
 ],
 [
 "p",
@@ -462,7 +446,55 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso"
+"El repaso al servicio del heraldo"
+],
+[
+"p",
+"Los días once al veinte no fueron diez temas sueltos. Fueron el segundo tramo del cimiento: la Escritura basta y es clara; se interpreta consigo misma; se come cada día; narra la promesa y el cumplimiento; se oye de rodillas; revela a Dios y a su Cristo; y se predica. El repaso fija; la predicación derrama. Si el repaso se vuelve orgullo de haber «visto» diez lecciones, Babel vuelve con lenguaje piadoso. Si se vuelve memoria al servicio del anuncio, los pies se hacen hermosos."
+],
+[
+"h",
+"A tiempo y fuera de tiempo"
+],
+[
+"p",
+"El encargo no espera el púlpito ideal. que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina. 2 Timoteo 4:2. A tiempo y fuera de tiempo: cuando el calendario favorece y cuando no. Redargüir, reprender, exhortar: los tres oficios de la Palabra suficiente que vimos en el día once, ahora en boca del heraldo. Paciencia y doctrina: sin irritación que se cree celo, y sin celo vacío de contenido. El primer paso de la predicación es este versículo obedecido, no un curso de oratoria."
+],
+[
+"h",
+"Primeros pasos desde un texto predicable"
+],
+[
+"p",
+"Este día no es el tratado de homilética del módulo doce. Es el primer paso: predicar la palabra. El ancla sigue siendo 2 Timoteo 4:2. El modelo narrativo —Lucas 4, «hoy se ha cumplido»— muestra qué es predicar: leer, explicar, aplicar en Cristo. La excelencia de palabras de 1 Corintios 2 no sustituye a Cristo crucificado. El repaso de los días 11–20 no debe comerse la exégesis: sirve para fijar la suficiencia, la claridad, la analogía, la lectura, los dos testamentos, la devoción, Dios, Cristo y el encargo de anunciar. Quien predica sin texto, habla de sí; quien repasa sin oír de nuevo, colecciona títulos."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que habla y manda que se predique lo hablado."
+],
+[
+"p",
+"Convicción de pecado: haber predicado opiniones, o haber callado el texto."
+],
+[
+"p",
+"Arrepentimiento y conversión: volver a «que prediques la palabra»."
+],
+[
+"p",
+"Mantenerse firme: a tiempo y fuera de tiempo, con el rollo abierto."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -486,7 +518,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Quinta pregunta, del día trece. ¿Cuál es la regla infalible de interpretación según la Confesión de Westminster? Respuesta: la Escritura misma; la Escritura se interpreta con la Escritura."
+"Quinta pregunta, del día trece. ¿Cuál es la regla infalible de interpretación según la analogía de la Escritura? Respuesta: la Escritura misma; la Escritura se interpreta con la Escritura."
 ],
 [
 "p",
@@ -526,7 +558,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Decimoquinta pregunta, del día dieciocho. Recita la definición de Dios del Catecismo Menor de Westminster. Respuesta: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad."
+"Decimoquinta pregunta, del día dieciocho. Recita la definición de Dios de un catecismo histórico del siglo diecisiete. Respuesta: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad."
 ],
 [
 "p",
@@ -574,7 +606,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
@@ -594,67 +626,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Qué significan los tres verbos redarguye, reprende y exhorta?"
+"Primera pregunta. ¿Qué significan los tres verbos redarguye, reprende y exhorta? Pausa para responder. Respuesta: redargüir es convencer de error; reprender es censurar, amonestar; exhortar es llamar al lado, animar y consolar."
 ],
 [
 "p",
-"Respuesta: redargüir es convencer de error; reprender es censurar, amonestar; exhortar es llamar al lado, animar y consolar."
+"Segunda pregunta. ¿Qué cinco detalles de Lucas cuatro enseñan sobre la predicación? Pausa para responder. Respuesta: la costumbre de estar en el culto, la lectura pública de la Escritura, partir de un texto concreto, enseñar con autoridad, y aplicar el texto hoy, mostrando a Cristo."
 ],
 [
 "p",
-"Segunda pregunta. ¿Qué cinco detalles de Lucas cuatro enseñan sobre la predicación?"
+"Tercera pregunta. ¿Qué advierte Núñez sobre la predicación temática? Pausa para responder. Respuesta: que muchas veces parte de ideas preconcebidas del predicador y saca versículos de su contexto; aconseja que el sermón temático sea en gran medida expositivo."
 ],
 [
 "p",
-"Respuesta: la costumbre de estar en el culto, la lectura pública de la Escritura, partir de un texto concreto, enseñar con autoridad, y aplicar el texto hoy, mostrando a Cristo."
+"Cuarta pregunta. ¿Qué diferencia hay entre la paja y el trigo en Jeremías veintitrés? Pausa para responder. Respuesta: la paja son los sueños y opiniones del predicador; el trigo es la palabra de Dios, que es como fuego y como martillo."
 ],
 [
 "p",
-"Tercera pregunta. ¿Qué advierte Núñez sobre la predicación temática?"
+"Quinta pregunta. ¿Qué decidió Pablo al llegar a Corinto, y por qué? Pausa para responder. Respuesta: no saber cosa alguna sino a Jesucristo, y a este crucificado, sin confiar en la oratoria humana, para que la fe de los oyentes se fundara en el poder de Dios."
 ],
 [
 "p",
-"Respuesta: que muchas veces parte de ideas preconcebidas del predicador y saca versículos de su contexto; aconseja que el sermón temático sea en gran medida expositivo."
+"Sexta pregunta. ¿Qué enseña Judy Brown sobre el enfoque del sermón? Pausa para responder. Respuesta: que con cada paso el enfoque debe limitarse más, porque la precisión da poder, como el agua canalizada por un paso angosto."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué diferencia hay entre la paja y el trigo en Jeremías veintitrés?"
+"Séptima pregunta. Nombra los siete pasos para preparar un bosquejo. Pausa para responder. Respuesta: orar, leer el texto en su contexto, estudiarlo, escribir la idea central, ordenar los puntos a partir del texto, aplicar y llevar a Cristo, y preparar la introducción y la conclusión."
 ],
 [
 "p",
-"Respuesta: la paja son los sueños y opiniones del predicador; el trigo es la palabra de Dios, que es como fuego y como martillo."
-],
-[
-"p",
-"Quinta pregunta. ¿Qué decidió Pablo al llegar a Corinto, y por qué?"
-],
-[
-"p",
-"Respuesta: no saber cosa alguna sino a Jesucristo, y a este crucificado, sin confiar en la oratoria humana, para que la fe de los oyentes se fundara en el poder de Dios."
-],
-[
-"p",
-"Sexta pregunta. ¿Qué enseña Judy Brown sobre el enfoque del sermón?"
-],
-[
-"p",
-"Respuesta: que con cada paso el enfoque debe limitarse más, porque la precisión da poder, como el agua canalizada por un paso angosto."
-],
-[
-"p",
-"Séptima pregunta. Nombra los siete pasos para preparar un bosquejo."
-],
-[
-"p",
-"Respuesta: orar, leer el texto en su contexto, estudiarlo, escribir la idea central, ordenar los puntos a partir del texto, aplicar y llevar a Cristo, y preparar la introducción y la conclusión."
-],
-[
-"p",
-"Octava pregunta. ¿Cuál es el orden de los días once al veinte, resumido en seis palabras?"
-],
-[
-"p",
-"Respuesta: palabra, mapa, corazón, Dios, Cristo y boca."
+"Octava pregunta. ¿Cuál es el orden de los días once al veinte, resumido en seis palabras? Pausa para responder. Respuesta: palabra, mapa, corazón, Dios, Cristo y boca."
 ],
 [
 "p",
@@ -670,7 +670,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos en su manifestación y en su reino, que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina.» Así dice segunda de Timoteo, capítulo cuatro, versículos uno al dos."
+"«Te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos en su manifestación y en su reino, que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina» 2 Timoteo 4:1-2."
 ],
 [
 "p",
@@ -702,11 +702,87 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina.» Así dice segunda de Timoteo, capítulo cuatro, versículo dos."
+"«que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina» 2 Timoteo 4:2."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego ssō, G2784."
+],
+[
+"p",
+"[2] Griego kḗryx, G2783."
+],
+[
+"p",
+"[3] Griego lógos, G3056."
+],
+[
+"p",
+"[4] Griego ephístēmi, G2186."
+],
+[
+"p",
+"[5] Griego elénchō, G1651."
+],
+[
+"p",
+"[6] Griego epitimáō, G2008."
+],
+[
+"p",
+"[7] Griego parakaléō, G3870."
+],
+[
+"p",
+"[8] Griego makrothymía, G3115."
+],
+[
+"p",
+"[9] Griego didajḗ, G1322."
+],
+[
+"p",
+"[10] Griego orthotoméō, G3718."
+],
+[
+"p",
+"[11] Griego didáskalos, G1320."
+],
+[
+"p",
+"[12] Griego exousía, G1849."
+],
+[
+"p",
+"[13] Hebreo parásh, H6567."
+],
+[
+"p",
+"[14] Hebreo sékel, H7922."
+],
+[
+"p",
+"[15] Griego boulḗ, G1012."
+],
+[
+"p",
+"[16] Griego lógion, G3051."
+],
+[
+"p",
+"[17] Griego euangelízō, G2097."
 ]
 ];
 export default bloques;

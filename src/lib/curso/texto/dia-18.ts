@@ -1,20 +1,24 @@
-/** Generado desde el txt del Día 18 en Drive (carpeta «Audios para ElevenLabs (txt)»). No editar a mano. */
+/** Generado desde el texto reescrito del Día 18. No editar a mano. */
 const bloques: ["h" | "p" | "q", string][] = [
+[
+"p",
+"Escuela Bíblica Cielo Efata, por el Dr. (h. c.) Alejandro Sirit."
+],
 [
 "h",
 "Introducción"
 ],
 [
 "p",
-"Ayer terminamos de rodillas, a los pies del Maestro. Y es desde allí, de rodillas, desde donde hoy comenzamos la parte más alta de toda la teología: el estudio de Dios mismo. Los teólogos la llaman teología propia, porque teología significa literalmente estudio o palabra acerca de Dios, theós, ge dos mil trescientos dieciséis, y esta es la parte que trata de Dios en sí mismo, de su ser, sus nombres y sus perfecciones."
+"Ayer terminamos de rodillas, a los pies del Maestro. Y es desde allí, de rodillas, desde donde hoy comenzamos la parte más alta de toda la teología: el estudio de Dios mismo. Los teólogos la llaman teología propia, porque teología significa literalmente estudio o palabra acerca de Dios, theós[1], y esta es la parte que trata de Dios en sí mismo, de su ser, sus nombres y sus perfecciones."
 ],
 [
 "p",
-"Escucha la pregunta: ¿quién es Dios? No hay pregunta más importante. Todo lo demás depende de ella. Lo que pienses de Dios determina lo que pienses de ti mismo, del pecado, de la salvación, de la oración, del sufrimiento, de la muerte y del futuro. Un hombre que piensa que Dios es pequeño vivirá con temores grandes. Un hombre que piensa que Dios no es santo tomará el pecado a la ligera. Un hombre que piensa que Dios no es amor vivirá en desesperación. Por eso los grandes maestros de la iglesia han dicho que lo más importante acerca de una persona es lo que viene a su mente cuando piensa en Dios."
+"la pregunta: ¿quién es Dios? No hay pregunta más importante. Todo lo demás depende de ella. Lo que pienses de Dios determina lo que pienses de ti mismo, del pecado, de la salvación, de la oración, del sufrimiento, de la muerte y del futuro. Un hombre que piensa que Dios es pequeño vivirá con temores grandes. Un hombre que piensa que Dios no es santo tomará el pecado a la ligera. Un hombre que piensa que Dios no es amor vivirá en desesperación. Por eso los grandes maestros de la iglesia han dicho que lo más importante acerca de una persona es lo que viene a su mente cuando piensa en Dios."
 ],
 [
 "p",
-"Los cursos de teología sistemática que se enseñan en los seminarios de tradición bíblica e histórica tratan este tema con un orden que vamos a seguir hoy de manera sencilla: primero, que Dios es incomprensible y, al mismo tiempo, cognoscible; después, sus nombres; después, sus atributos, que suelen dividirse en dos grupos: los que no comparte con sus criaturas, llamados incomunicables, como su existencia por sí mismo, su inmutabilidad, su eternidad, su inmensidad y su unidad; y los que en alguna medida comparte con nosotros, llamados comunicables, como su sabiduría, su santidad, su justicia, su amor y su verdad. Y finalmente, la Trinidad, que estudiaremos con más detalle en el módulo nueve."
+"Los cursos de teología sistemática que se enseñan en los seminarios de tradición bíblica e histórica tratan este tema con un orden que vamos a seguir hoy de manera sencilla: primero, que Dios es incomprensible y, al mismo tiempo, cognoscible; después, sus nombres; después, sus atributos, que suelen dividirse en dos grupos: los que no comparte con sus criaturas, llamados incomunicables, como su existencia por sí mismo, su inmutabilidad, su eternidad, su inmensidad y su unidad; y los que en alguna medida comparte con nosotros, llamados comunicables, como su sabiduría, su santidad, su justicia, su amor y su verdad. Y finalmente, la unidad de Dios y las personas divinas, que este mismo día debe sostener con los textos, sin aplazar lo que la Escritura ya pone delante; el módulo nueve volverá al locus con más espacio sistemático, no porque hoy baste un umbral vacío."
 ],
 [
 "p",
@@ -22,27 +26,23 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"La lección tiene nueve partes. Primero, estaremos con Moisés ante la zarza, cuando preguntó el nombre de Dios. Segundo, aprenderemos la definición de Dios del Catecismo de Westminster. Tercero, veremos que Dios es incomprensible y, al mismo tiempo, cognoscible. Cuarto, estudiaremos los nombres de Dios. Quinto, sus atributos incomunicables. Sexto, sus atributos comunicables. Séptimo, nos asomaremos al templo con Isaías para escuchar el santo, santo, santo. Octavo, haremos una primera aproximación a la Trinidad. Y noveno, escucharemos a Jeremías decirnos de qué debemos gloriarnos."
+"La lección tiene nueve partes. Primero, estaremos con Moisés ante la zarza, cuando preguntó el nombre de Dios. Segundo, aprenderemos la definición de Dios del catecismo histórico. Tercero, veremos que Dios es incomprensible y, al mismo tiempo, cognoscible. Cuarto, estudiaremos los nombres de Dios. Quinto, sus atributos incomunicables. Sexto, sus atributos comunicables. Séptimo, nos asomaremos al templo con Isaías para escuchar el santo, santo, santo. Octavo, haremos una primera aproximación a la Trinidad. Y noveno, escucharemos a Jeremías decirnos de qué debemos gloriarnos."
 ],
 [
-"p",
+"h",
 "Primera parte. ¿Cuál es su nombre?"
 ],
 [
 "p",
-"Moisés tiene ochenta años. Hace cuarenta que huyó de Egipto, y ahora apacienta las ovejas de su suegro en el desierto, cerca del monte Horeb. Y allí ve una zarza que arde en fuego, y la zarza no se consume. Se acerca a mirar, y Dios lo llama desde la zarza, le manda quitarse el calzado porque el lugar es santo, y le dice que lo enviará a Faraón para sacar a su pueblo de Egipto. Moisés pone objeciones. Y una de ellas es esta. Escucha."
-],
-[
-"q",
-"«Dijo Moisés a Dios: He aquí que llego yo a los hijos de Israel, y les digo: El Dios de vuestros padres me ha enviado a vosotros. Si ellos me preguntaren: ¿Cuál es su nombre?, ¿qué les responderé? Y respondió Dios a Moisés: YO SOY EL QUE SOY. Y dijo: Así dirás a los hijos de Israel: YO SOY me envió a vosotros. Además dijo Dios a Moisés: Así dirás a los hijos de Israel: Jehová, el Dios de vuestros padres, el Dios de Abraham, Dios de Isaac y Dios de Jacob, me ha enviado a vosotros. Este es mi nombre para siempre; con él se me recordará por todos los siglos.» Así dice Éxodo, capítulo tres, versículos trece al quince."
+"Moisés tiene ochenta años. Hace cuarenta que huyó de Egipto, y ahora apacienta las ovejas de su suegro en el desierto, cerca del monte Horeb. Y allí ve una zarza que arde en fuego, y la zarza no se consume. Se acerca a mirar, y Dios lo llama desde la zarza, le manda quitarse el calzado porque el lugar es santo, y le dice que lo enviará a Faraón para sacar a su pueblo de Egipto. Moisés pone objeciones. Y una de ellas es esta. Dijo Moisés a Dios: He aquí que llego yo a los hijos de Israel, y les digo: El Dios de vuestros padres me ha enviado a vosotros. Si ellos me preguntaren: ¿Cuál es su nombre?, ¿qué les responderé? Y respondió Dios a Moisés: YO SOY EL QUE SOY. Y dijo: Así dirás a los hijos de Israel: YO SOY me envió a vosotros. Además dijo Dios a Moisés: Así dirás a los hijos de Israel: Jehová, el Dios de vuestros padres, el Dios de Abraham, Dios de Isaac y Dios de Jacob, me ha enviado a vosotros. Este es mi nombre para siempre; con él se me recordará por todos los siglos. Éxodo 3:13-15."
 ],
 [
 "p",
-"¿Cuál es su nombre? En el mundo antiguo, el nombre no era una simple etiqueta; expresaba la naturaleza, el carácter y la autoridad de una persona. Los israelitas, después de cuatro siglos en Egipto, rodeados de dioses con nombres e imágenes, querrían saber quién era el Dios que enviaba a Moisés. Y Dios respondió: YO SOY EL QUE SOY. En hebreo, ehyéh ashér ehyéh. El verbo es hayáh, hache mil novecientos sesenta y uno, que el diccionario de Strong explica como existir, ser o llegar a ser, y añade que siempre es enfático, nunca un simple verbo auxiliar."
+"¿Cuál es su nombre? En el mundo antiguo, el nombre no era una simple etiqueta; expresaba la naturaleza, el carácter y la autoridad de una persona. Los israelitas, después de cuatro siglos en Egipto, rodeados de dioses con nombres e imágenes, querrían saber quién era el Dios que enviaba a Moisés. Y Dios respondió: YO SOY EL QUE SOY. En hebreo, ehyéh ashér ehyéh. El verbo es hayáh[2], que en la concordancia de Strong se glosa como existir, ser o llegar a ser, y añade que siempre es enfático, nunca un simple verbo auxiliar."
 ],
 [
 "p",
-"En el día cinco aprendimos que el nombre de Dios, Jehová, hache tres mil sesenta y ocho, se relaciona con este verbo ser. Hoy vamos a sacar de él la teología que contiene. Yo soy el que soy dice, al menos, tres cosas."
+"En el día cinco aprendimos que el nombre de Dios, Jehová[3], se relaciona con este verbo ser. Hoy vamos a sacar de él la teología que contiene. Yo soy el que soy dice, al menos, tres cosas."
 ],
 [
 "p",
@@ -54,19 +54,19 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Y tercera, que Dios es fiel a su pacto. Fíjate en que Dios no solo dice yo soy, sino también el Dios de vuestros padres, el Dios de Abraham, de Isaac y de Jacob. El Dios que existe por sí mismo no es una fuerza lejana e impersonal. Es el Dios que hizo promesas a personas concretas, y que ahora viene a cumplirlas. Su ser eterno es la garantía de su fidelidad. Porque él es el que es, sus promesas permanecen."
+"Y tercera, que Dios es fiel a su pacto. en que Dios no solo dice yo soy, sino también el Dios de vuestros padres, el Dios de Abraham, de Isaac y de Jacob. El Dios que existe por sí mismo no es una fuerza lejana e impersonal. Es el Dios que hizo promesas a personas concretas, y que ahora viene a cumplirlas. Su ser eterno es la garantía de su fidelidad. Porque él es el que es, sus promesas permanecen."
 ],
 [
 "p",
 "Y hay algo más, que solo el Nuevo Testamento revela. Muchos siglos después, en Jerusalén, el Señor Jesucristo dijo a los judíos: de cierto, de cierto os digo: antes que Abraham fuese, yo soy. Y tomaron piedras para arrojárselas, porque entendieron perfectamente lo que decía. El que habló a Moisés desde la zarza es el mismo que se hizo carne. Lo estudiaremos mañana."
 ],
 [
-"p",
+"h",
 "Segunda parte. ¿Qué es Dios?"
 ],
 [
 "p",
-"Ahora vamos a aprender una definición. Los teólogos de la Reforma, al preparar catecismos para enseñar a los niños y a los sencillos, se esforzaron por resumir la enseñanza bíblica en frases breves y exactas. Y la definición de Dios del Catecismo Menor de Westminster, compuesto en el siglo diecisiete, es considerada por muchos como la mejor que se ha formulado. Myer Pearlman, en su Teología bíblica y sistemática, que tienes en la biblioteca de esta escuela, la cita diciendo que es la mejor definición que jamás se haya dado. Dice así: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad."
+"Ahora vamos a aprender una definición. Los teólogos de la Reforma, al preparar catecismos para enseñar a los niños y a los sencillos, se esforzaron por resumir la enseñanza bíblica en frases breves y exactas. Y la definición de Dios de un catecismo histórico del siglo diecisiete, compuesto en el siglo diecisiete, es considerada por muchos como la mejor que se ha formulado. Myer Pearlman, en su Teología bíblica y sistemática, que tienes en la biblioteca de esta escuela, la cita diciendo que es la mejor definición que jamás se haya dado. Dice así: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad."
 ],
 [
 "p",
@@ -74,7 +74,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Fíjate en su estructura. Primero dice qué es Dios: Espíritu. Después dice cómo es en todo lo que es: infinito, eterno e inmutable. Y después enumera siete perfecciones: su ser, su sabiduría, su poder, su santidad, su justicia, su bondad y su verdad. Y las tres primeras palabras, infinito, eterno e inmutable, se aplican a cada una de las siete. Es decir, Dios no solo es sabio, sino infinitamente, eternamente e inmutablemente sabio. No solo es santo, sino infinitamente, eternamente e inmutablemente santo. No solo es bueno, sino infinitamente, eternamente e inmutablemente bueno. Cada perfección de Dios es ilimitada, sin principio ni fin, y sin cambio."
+"en su estructura. Primero dice qué es Dios: Espíritu. Después dice cómo es en todo lo que es: infinito, eterno e inmutable. Y después enumera siete perfecciones: su ser, su sabiduría, su poder, su santidad, su justicia, su bondad y su verdad. Y las tres primeras palabras, infinito, eterno e inmutable, se aplican a cada una de las siete. Es decir, Dios no solo es sabio, sino infinitamente, eternamente e inmutablemente sabio. No solo es santo, sino infinitamente, eternamente e inmutablemente santo. No solo es bueno, sino infinitamente, eternamente e inmutablemente bueno. Cada perfección de Dios es ilimitada, sin principio ni fin, y sin cambio."
 ],
 [
 "p",
@@ -86,19 +86,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Antes de estudiar los nombres y los atributos de Dios, debemos aprender dos verdades que parecen opuestas, pero que la Biblia sostiene juntas. La primera es que Dios es incomprensible. Escucha a uno de los amigos de Job."
+"Antes de estudiar los nombres y los atributos de Dios, debemos aprender dos verdades que parecen opuestas, pero que la Biblia sostiene juntas. La primera es que Dios es incomprensible. a uno de los amigos de Job."
 ],
 [
 "q",
-"«¿Descubrirás tú los secretos de Dios? ¿Llegarás tú a la perfección del Todopoderoso? Es más alta que los cielos; ¿qué harás? Es más profunda que el Seol; ¿cómo la conocerás?» Así dice Job, capítulo once, versículos siete al ocho."
+"«¿Descubrirás tú los secretos de Dios? ¿Llegarás tú a la perfección del Todopoderoso? Es más alta que los cielos; ¿qué harás? Es más profunda que el Seol; ¿cómo la conocerás?» Job 11:7-8."
 ],
 [
 "p",
-"¿Descubrirás tú los secretos de Dios? ¿Llegarás tú a la perfección del Todopoderoso? Es más alta que los cielos; ¿qué harás? Es más profunda que el Seol; ¿cómo la conocerás? Sofar, el amigo de Job, se equivocó en muchas cosas, y Dios lo reprendió al final del libro; pero en esto dijo la verdad, y el resto de la Escritura lo confirma. Pablo, después de tres capítulos sobre el plan de Dios en la historia, termina en Romanos once con una explosión de adoración. Escucha."
-],
-[
-"q",
-"«¡Oh profundidad de las riquezas de la sabiduría y de la ciencia de Dios! ¡Cuán insondables son sus juicios, e inescrutables sus caminos! Porque ¿quién entendió la mente del Señor? ¿O quién fue su consejero? ¿O quién le dio a él primero, para que le fuese recompensado? Porque de él, y por él, y para él, son todas las cosas. A él sea la gloria por los siglos. Amén.» Así dice Romanos, capítulo once, versículos treinta y tres al treinta y seis."
+"¿Descubrirás tú los secretos de Dios? ¿Llegarás tú a la perfección del Todopoderoso? Es más alta que los cielos; ¿qué harás? Es más profunda que el Seol; ¿cómo la conocerás? Sofar, el amigo de Job, se equivocó en muchas cosas, y Dios lo reprendió al final del libro; pero en esto dijo la verdad, y el resto de la Escritura lo confirma. Pablo, después de tres capítulos sobre el plan de Dios en la historia, termina en Romanos once con una explosión de adoración. ¡Oh profundidad de las riquezas de la sabiduría y de la ciencia de Dios! ¡Cuán insondables son sus juicios, e inescrutables sus caminos! Porque ¿quién entendió la mente del Señor? ¿O quién fue su consejero? ¿O quién le dio a él primero, para que le fuese recompensado? Porque de él, y por él, y para él, son todas las cosas. A él sea la gloria por los siglos. Amén. Romanos 11:33-36."
 ],
 [
 "p",
@@ -106,15 +102,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Pero la segunda verdad es igualmente importante: Dios es cognoscible. No porque nosotros podamos subir hasta él, sino porque él ha bajado hasta nosotros y se ha revelado. Escucha las palabras del Señor Jesús en su oración sacerdotal."
+"Pero la segunda verdad es igualmente importante: Dios es cognoscible. No porque nosotros podamos subir hasta él, sino porque él ha bajado hasta nosotros y se ha revelado. las palabras del Señor Jesús en su oración sacerdotal."
 ],
 [
 "q",
-"«Y esta es la vida eterna: que te conozcan a ti, el único Dios verdadero, y a Jesucristo, a quien has enviado.» Así dice Juan, capítulo diecisiete, versículo tres."
+"«Y esta es la vida eterna: que te conozcan a ti, el único Dios verdadero, y a Jesucristo, a quien has enviado» Juan 17:3."
 ],
 [
 "p",
-"Y esta es la vida eterna: que te conozcan a ti, el único Dios verdadero. Conocer es ginṓskō, ge mil noventa y siete, que Strong explica como conocer, en una gran variedad de sentidos, y que en la Biblia, como el hebreo yadá, hache tres mil cuarenta y cinco, no se refiere solo a saber datos, sino a una relación personal. Adán conoció a Eva su mujer, dice Génesis cuatro, y ella concibió. Conocer a Dios es tener comunión con él. Y eso es la vida eterna."
+"Y esta es la vida eterna: que te conozcan a ti, el único Dios verdadero. Conocer es ginṓskō[4], que Strong glosa como conocer, en una gran variedad de sentidos, y que en la Biblia, como el hebreo yadá[5], no se refiere solo a saber datos, sino a una relación personal. Adán conoció a Eva su mujer, dice Génesis cuatro, y ella concibió. Conocer a Dios es tener comunión con él. Y eso es la vida eterna."
 ],
 [
 "p",
@@ -134,7 +130,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El primero es Elohim, hache cuatrocientos treinta, que se traduce Dios. Es el nombre que aparece en el primer versículo de la Biblia: en el principio creó Dios los cielos y la tierra. Es la palabra hebrea común para Dios, y en la Biblia se asocia especialmente con su poder creador y su gobierno sobre todo. Tiene una forma plural, aunque se usa con verbos en singular cuando se refiere al Dios verdadero. Muchos intérpretes ven en esa forma un plural de majestad y de plenitud; y muchos intérpretes fieles han visto también en ella una insinuación de la pluralidad de personas en el único Dios, que el Nuevo Testamento revelará con claridad. Conviene decirlo con prudencia: el plural de Elohim no prueba por sí solo la Trinidad, pero es coherente con ella."
+"El primero es Elohim[6], que se traduce Dios. Es el nombre que aparece en el primer versículo de la Biblia: en el principio creó Dios los cielos y la tierra. Es la palabra hebrea común para Dios, y en la Biblia se asocia especialmente con su poder creador y su gobierno sobre todo. Tiene una forma plural, aunque se usa con verbos en singular cuando se refiere al Dios verdadero. Muchos intérpretes ven en esa forma un plural de majestad y de plenitud; y muchos intérpretes fieles han visto también en ella una insinuación de la pluralidad de personas en el único Dios, que el Nuevo Testamento revelará con claridad. Conviene decirlo con prudencia: el plural de Elohim no prueba por sí solo la Trinidad, pero es coherente con ella."
 ],
 [
 "p",
@@ -142,11 +138,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El tercero es El, la forma breve de Dios, que aparece en nombres compuestos. El Elyón, hache cinco mil novecientos cuarenta y cinco, el Dios Altísimo, que es el nombre con que Melquisedec bendijo a Abraham. El Shaddai, hache siete mil setecientos seis, el Todopoderoso, el nombre con que Dios se reveló a Abraham, Isaac y Jacob, según Éxodo seis, tres. Y El Olam, el Dios eterno, en Génesis veintiuno."
+"El tercero es El, la forma breve de Dios, que aparece en nombres compuestos. El Elyón[7], el Dios Altísimo, que es el nombre con que Melquisedec bendijo a Abraham. El Shaddai[8], el Todopoderoso, el nombre con que Dios se reveló a Abraham, Isaac y Jacob, según Éxodo seis, tres. Y El Olam, el Dios eterno, en Génesis veintiuno."
 ],
 [
 "p",
-"El cuarto es Adonai, hache ciento treinta y seis, que significa Señor, y expresa la idea de dominio y autoridad. Cuando Isaías dice vi yo al Señor sentado sobre un trono, la palabra es Adonai. Y Pearlman señala que el equivalente de este título se aplica en el Nuevo Testamento al Cristo glorificado: Señor, kýrios, como vimos en el sermón de Pentecostés."
+"El cuarto es Adonai[9], que significa Señor, y expresa la idea de dominio y autoridad. Cuando Isaías dice vi yo al Señor sentado sobre un trono, la palabra es Adonai. Y Pearlman señala que el equivalente de este título se aplica en el Nuevo Testamento al Cristo glorificado: Señor, kýrios, como vimos en el sermón de Pentecostés."
 ],
 [
 "p",
@@ -166,11 +162,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El primero es la aseidad, su existencia por sí mismo, que ya vimos en Éxodo tres. Pablo la explicó a los filósofos de Atenas. Escucha."
-],
-[
-"q",
-"«El Dios que hizo el mundo y todas las cosas que en él hay, siendo Señor del cielo y de la tierra, no habita en templos hechos por manos humanas, ni es honrado por manos de hombres, como si necesitase de algo; pues él es quien da a todos vida y aliento y todas las cosas.» Así dice Hechos, capítulo diecisiete, versículos veinticuatro al veinticinco."
+"El primero es la aseidad, su existencia por sí mismo, que ya vimos en Éxodo tres. Pablo la explicó a los filósofos de Atenas. El Dios que hizo el mundo y todas las cosas que en él hay, siendo Señor del cielo y de la tierra, no habita en templos hechos por manos humanas, ni es honrado por manos de hombres, como si necesitase de algo; pues él es quien da a todos vida y aliento y todas las cosas. Hechos 17:24-25."
 ],
 [
 "p",
@@ -178,15 +170,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El segundo es la inmutabilidad. Escucha."
-],
-[
-"q",
-"«Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos.» Así dice Malaquías, capítulo tres, versículo seis."
+"El segundo es la inmutabilidad. Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos. Malaquías 3:6."
 ],
 [
 "p",
-"Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos. Cambiar es shanáh, hache ocho mil ciento treinta y ocho, que Strong explica como doblar, duplicar, y por implicación transformar, alterar. Dios no se altera. Su ser, sus perfecciones, sus propósitos y sus promesas no cambian. Y fíjate en la consecuencia que saca el mismo versículo: por esto no habéis sido consumidos. Si Dios cambiara, si su misericordia dependiera de su estado de ánimo, Israel habría sido destruido hace mucho tiempo. Pero porque él no cambia, su pacto permanece. Santiago lo dice en el Nuevo Testamento: el Padre de las luces, en el cual no hay mudanza, ni sombra de variación. El sol cambia de lugar y hace sombras que se mueven; Dios no."
+"Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos. Cambiar es shanáh[10], que Strong glosa como doblar, duplicar, y por implicación transformar, alterar. Dios no se altera. Su ser, sus perfecciones, sus propósitos y sus promesas no cambian. Y fíjate en la consecuencia que saca el mismo versículo: por esto no habéis sido consumidos. Si Dios cambiara, si su misericordia dependiera de su estado de ánimo, Israel habría sido destruido hace mucho tiempo. Pero porque él no cambia, su pacto permanece. Santiago lo dice en el Nuevo Testamento: el Padre de las luces, en el cual no hay mudanza, ni sombra de variación. El sol cambia de lugar y hace sombras que se mueven; Dios no."
 ],
 [
 "p",
@@ -194,15 +182,15 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"El tercero es la eternidad. Escucha a Moisés."
+"El tercero es la eternidad. a Moisés."
 ],
 [
 "q",
-"«Antes que naciesen los montes Y formases la tierra y el mundo, Desde el siglo y hasta el siglo, tú eres Dios.» Así dice Salmos, capítulo noventa, versículo dos."
+"«Antes que naciesen los montes Y formases la tierra y el mundo, Desde el siglo y hasta el siglo, tú eres Dios» Salmos 90:2."
 ],
 [
 "p",
-"Antes que naciesen los montes, desde el siglo y hasta el siglo, tú eres Dios. Siglo es olám, hache cinco mil setecientos sesenta y nueve, que Strong explica como lo oculto, el punto que desaparece en el horizonte, tiempo inmemorial, en el pasado o en el futuro. Desde lo que se pierde de vista hacia atrás hasta lo que se pierde de vista hacia adelante, tú eres Dios. Fíjate en que Moisés no dice tú eras Dios, sino tú eres. Para Dios no hay pasado ni futuro como para nosotros. Él no tuvo principio, no tendrá fin, y no envejece. El Salmo noventa contrasta su eternidad con la brevedad de nuestra vida: los días de nuestra edad son setenta años; enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría."
+"Antes que naciesen los montes, desde el siglo y hasta el siglo, tú eres Dios. Siglo es olám[11], que Strong glosa como lo oculto, el punto que desaparece en el horizonte, tiempo inmemorial, en el pasado o en el futuro. Desde lo que se pierde de vista hacia atrás hasta lo que se pierde de vista hacia adelante, tú eres Dios. en que Moisés no dice tú eras Dios, sino tú eres. Para Dios no hay pasado ni futuro como para nosotros. Él no tuvo principio, no tendrá fin, y no envejece. El Salmo noventa contrasta su eternidad con la brevedad de nuestra vida: los días de nuestra edad son setenta años; enséñanos de tal modo a contar nuestros días, que traigamos al corazón sabiduría."
 ],
 [
 "p",
@@ -210,7 +198,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¿A dónde me iré de tu Espíritu? ¿Y a dónde huiré de tu presencia? Si subiere a los cielos, allí estás tú; Y si en el Seol hiciere mi estrado, he aquí, allí tú estás. Si tomare las alas del alba Y habitare en el extremo del mar, Aun allí me guiará tu mano, Y me asirá tu diestra.» Así dice Salmos, capítulo ciento treinta y nueve, versículos siete al diez."
+"«¿A dónde me iré de tu Espíritu? ¿Y a dónde huiré de tu presencia? Si subiere a los cielos, allí estás tú; Y si en el Seol hiciere mi estrado, he aquí, allí tú estás. Si tomare las alas del alba Y habitare en el extremo del mar, Aun allí me guiará tu mano, Y me asirá tu diestra» Salmos 139:7-10."
 ],
 [
 "p",
@@ -226,11 +214,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Oye, Israel: Jehová nuestro Dios, Jehová uno es.» Así dice Deuteronomio, capítulo seis, versículo cuatro."
+"«Oye, Israel: Jehová nuestro Dios, Jehová uno es» Deuteronomio 6:4."
 ],
 [
 "p",
-"Oye, Israel: Jehová nuestro Dios, Jehová uno es. Uno es ejád, hache doscientos cincuenta y nueve, que Strong explica como unido, uno. Hay un solo Dios verdadero. No hay otros dioses junto a él, ni por encima de él, ni compitiendo con él. Isaías lo repite muchas veces: yo soy Jehová, y ninguno más hay; no hay Dios fuera de mí. Y esta unidad no se opone a la Trinidad, como veremos en la octava parte. Es interesante que la palabra ejád se usa también en Génesis dos, veinticuatro, cuando dice que el hombre y la mujer serán una sola carne: una unidad real que no anula la distinción de personas. Pero, otra vez, conviene no forzar el argumento: la palabra en sí significa uno, y la doctrina de la Trinidad descansa en el testimonio de toda la Escritura, no en una sola palabra."
+"Oye, Israel: Jehová nuestro Dios, Jehová uno es. Uno es ejád[12], que Strong glosa como unido, uno. Hay un solo Dios verdadero. No hay otros dioses junto a él, ni por encima de él, ni compitiendo con él. Isaías lo repite muchas veces: yo soy Jehová, y ninguno más hay; no hay Dios fuera de mí. Y esta unidad no se opone a la Trinidad, como veremos en la octava parte. Es interesante que la palabra ejád se usa también en Génesis dos, veinticuatro, cuando dice que el hombre y la mujer serán una sola carne: una unidad real que no anula la distinción de personas. Pero, otra vez, conviene no forzar el argumento: la palabra en sí significa uno, y la doctrina de la Trinidad descansa en el testimonio de toda la Escritura, no en una sola palabra."
 ],
 [
 "h",
@@ -246,7 +234,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y no hay cosa creada que no sea manifiesta en su presencia; antes bien todas las cosas están desnudas y abiertas a los ojos de aquel a quien tenemos que dar cuenta.» Así dice Hebreos, capítulo cuatro, versículo trece."
+"«Y no hay cosa creada que no sea manifiesta en su presencia; antes bien todas las cosas están desnudas y abiertas a los ojos de aquel a quien tenemos que dar cuenta» Hebreos 4:13."
 ],
 [
 "p",
@@ -262,7 +250,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Nuestro Dios está en los cielos; Todo lo que quiso ha hecho.» Así dice Salmos, capítulo ciento quince, versículo tres."
+"«Nuestro Dios está en los cielos; Todo lo que quiso ha hecho» Salmos 115:3."
 ],
 [
 "p",
@@ -270,11 +258,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Acordaos de las cosas pasadas desde los tiempos antiguos; porque yo soy Dios, y no hay otro Dios, y nada hay semejante a mí, que anuncio lo por venir desde el principio, y desde la antigüedad lo que aún no era hecho; que digo: Mi consejo permanecerá, y haré todo lo que quiero;» Así dice Isaías, capítulo cuarenta y seis, versículos nueve al diez."
+"«Acordaos de las cosas pasadas desde los tiempos antiguos; porque yo soy Dios, y no hay otro Dios, y nada hay semejante a mí, que anuncio lo por venir desde el principio, y desde la antigüedad lo que aún no era hecho; que digo: Mi consejo permanecerá, y haré todo lo que quiero;» Isaías 46:9-10."
 ],
 [
 "p",
-"Que anuncio lo por venir desde el principio. Fíjate en que Dios une dos cosas: su conocimiento del futuro y su gobierno del futuro. No solo sabe lo que va a pasar, como quien mira desde lejos; dice: mi consejo permanecerá, y haré todo lo que quiero. Para el creyente, esto no es una idea fría, sino una almohada para la noche: nada de lo que me sucede escapa al consejo de mi Padre."
+"Que anuncio lo por venir desde el principio. en que Dios une dos cosas: su conocimiento del futuro y su gobierno del futuro. No solo sabe lo que va a pasar, como quien mira desde lejos; dice: mi consejo permanecerá, y haré todo lo que quiero. Para el creyente, esto no es una idea fría, sino una almohada para la noche: nada de lo que me sucede escapa al consejo de mi Padre."
 ],
 [
 "p",
@@ -290,11 +278,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y pasando Jehová por delante de él, proclamó: ¡Jehová! ¡Jehová! fuerte, misericordioso y piadoso; tardo para la ira, y grande en misericordia y verdad; que guarda misericordia a millares, que perdona la iniquidad, la rebelión y el pecado, y que de ningún modo tendrá por inocente al malvado; que visita la iniquidad de los padres sobre los hijos y sobre los hijos de los hijos, hasta la tercera y cuarta generación.» Así dice Éxodo, capítulo treinta y cuatro, versículos seis al siete."
+"«Y pasando Jehová por delante de él, proclamó: ¡Jehová! ¡Jehová! fuerte, misericordioso y piadoso; tardo para la ira, y grande en misericordia y verdad; que guarda misericordia a millares, que perdona la iniquidad, la rebelión y el pecado, y que de ningún modo tendrá por inocente al malvado; que visita la iniquidad de los padres sobre los hijos y sobre los hijos de los hijos, hasta la tercera y cuarta generación» Éxodo 34:6-7."
 ],
 [
 "p",
-"Fíjate en la riqueza de estas palabras. Misericordioso y piadoso, tardo para la ira, grande en misericordia y verdad. Misericordia es jésed, el amor leal del pacto, que estudiamos en el día quince. Verdad es emét, hache quinientos setenta y uno, que Strong explica como estabilidad, certeza, fidelidad: lo que es firme y digno de confianza. Que guarda misericordia a millares, que perdona la iniquidad, la rebelión y el pecado. Pero también: que de ningún modo tendrá por inocente al malvado. El amor de Dios no es sentimentalismo que tolera el mal. Es un amor santo, que perdona al que se arrepiente y juzga al que persiste en su pecado. Este pasaje es uno de los más citados en todo el Antiguo Testamento; lo oímos en el día quince en la oración de Nehemías nueve, y aparece también en los Salmos, en Joel y en Jonás."
+"en la riqueza de estas palabras. Misericordioso y piadoso, tardo para la ira, grande en misericordia y verdad. Misericordia es jésed, el amor leal del pacto, que estudiamos en el día quince. Verdad es emét[13], que Strong glosa como estabilidad, certeza, fidelidad: lo que es firme y digno de confianza. Que guarda misericordia a millares, que perdona la iniquidad, la rebelión y el pecado. Pero también: que de ningún modo tendrá por inocente al malvado. El amor de Dios no es sentimentalismo que tolera el mal. Es un amor santo, que perdona al que se arrepiente y juzga al que persiste en su pecado. Este pasaje es uno de los más citados en todo el Antiguo Testamento; lo oímos en el día quince en la oración de Nehemías nueve, y aparece también en los Salmos, en Joel y en Jonás."
 ],
 [
 "p",
@@ -302,11 +290,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Misericordioso y clemente es Jehová; Lento para la ira, y grande en misericordia. No contenderá para siempre, Ni para siempre guardará el enojo. No ha hecho con nosotros conforme a nuestras iniquidades, Ni nos ha pagado conforme a nuestros pecados. Porque como la altura de los cielos sobre la tierra, Engrandeció su misericordia sobre los que le temen. Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones. Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen. Porque él conoce nuestra condición; Se acuerda de que somos polvo.» Así dice Salmos, capítulo ciento tres, versículos ocho al catorce."
+"«Misericordioso y clemente es Jehová; Lento para la ira, y grande en misericordia. No contenderá para siempre, Ni para siempre guardará el enojo. No ha hecho con nosotros conforme a nuestras iniquidades, Ni nos ha pagado conforme a nuestros pecados. Porque como la altura de los cielos sobre la tierra, Engrandeció su misericordia sobre los que le temen. Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones. Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen. Porque él conoce nuestra condición; Se acuerda de que somos polvo» Salmos 103:8-14."
 ],
 [
 "p",
-"Fíjate en las tres imágenes. Primera, la altura: como la altura de los cielos sobre la tierra, así es su misericordia, jésed, hache dos mil seiscientos diecisiete. Segunda, la distancia: cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones. Fíjate en que David no dice del norte al sur, que tienen un límite en los polos, sino del oriente al occidente, que nunca se encuentran. Y tercera, la familia: como el padre se compadece de los hijos. Compadecerse es rajám, de la familia de rájam, hache siete mil trescientos cincuenta y seis, que Strong relaciona con el seno materno, la entraña que acoge. Es una compasión que nace de las entrañas. Y la razón final es conmovedora: porque él conoce nuestra condición; se acuerda de que somos polvo. El Dios infinito no se olvida de lo frágiles que somos."
+"en las tres imágenes. Primera, la altura: como la altura de los cielos sobre la tierra, así es su misericordia, jésed[14]. Segunda, la distancia: cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones. en que David no dice del norte al sur, que tienen un límite en los polos, sino del oriente al occidente, que nunca se encuentran. Y tercera, la familia: como el padre se compadece de los hijos. Compadecerse es rajám, de la familia de rájam[15], que Strong relaciona con el seno materno, la entraña que acoge. Es una compasión que nace de las entrañas. Y la razón final es conmovedora: porque él conoce nuestra condición; se acuerda de que somos polvo. El Dios infinito no se olvida de lo frágiles que somos."
 ],
 [
 "p",
@@ -314,11 +302,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«El que no ama, no ha conocido a Dios; porque Dios es amor. En esto se mostró el amor de Dios para con nosotros, en que Dios envió a su Hijo unigénito al mundo, para que vivamos por él. En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en propiciación por nuestros pecados.» Así dice primera de Juan, capítulo cuatro, versículos ocho al diez."
+"«El que no ama, no ha conocido a Dios; porque Dios es amor. En esto se mostró el amor de Dios para con nosotros, en que Dios envió a su Hijo unigénito al mundo, para que vivamos por él. En esto consiste el amor: no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en propiciación por nuestros pecados» 1 Juan 4:8-10."
 ],
 [
 "p",
-"Dios es amor. Amor es agápē, ge veintiséis, que Strong explica como afecto, benevolencia. Pero Juan no deja que la definamos a nuestro gusto. Dice: en esto consiste el amor, no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en propiciación por nuestros pecados. El amor de Dios no se mide por nuestros sentimientos, sino por la cruz. Y fíjate en que el amor y la justicia no se contradicen: propiciación significa que el Hijo cargó con la ira justa que merecía nuestro pecado. En la cruz, el Dios justo y el Dios que ama se encuentran."
+"Dios es amor. Amor es agápē[16], que Strong glosa como afecto, benevolencia. Pero Juan no deja que la definamos a nuestro gusto. Dice: en esto consiste el amor, no en que nosotros hayamos amado a Dios, sino en que él nos amó a nosotros, y envió a su Hijo en propiciación por nuestros pecados. El amor de Dios no se mide por nuestros sentimientos, sino por la cruz. Y fíjate en que el amor y la justicia no se contradicen: propiciación significa que el Hijo cargó con la ira justa que merecía nuestro pecado. En la cruz, el Dios justo y el Dios que ama se encuentran."
 ],
 [
 "p",
@@ -330,11 +318,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.» Así dice Lamentaciones, capítulo tres, versículos veintidós al veintitrés."
+"«Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad» Lamentaciones 3:22-23."
 ],
 [
 "p",
-"Grande es tu fidelidad. Fidelidad es emunáh, hache quinientos treinta, que Strong explica literalmente como firmeza, y figuradamente como seguridad y fidelidad. Es algo que no se mueve, como una roca. Y fíjate dónde lo dice el profeta: no en un día de victoria, sino junto a un templo quemado y una ciudad vacía. Alrededor de él, todo se había derrumbado; pero las misericordias de Dios eran nuevas cada mañana. Como el maná del día catorce, la fidelidad de Dios se renueva cada día."
+"Grande es tu fidelidad. Fidelidad es emunáh[17], que Strong explica literalmente como firmeza, y figuradamente como seguridad y fidelidad. Es algo que no se mueve, como una roca. Y fíjate dónde lo dice el profeta: no en un día de victoria, sino junto a un templo quemado y una ciudad vacía. Alrededor de él, todo se había derrumbado; pero las misericordias de Dios eran nuevas cada mañana. Como el maná del día catorce, la fidelidad de Dios se renueva cada día."
 ],
 [
 "p",
@@ -346,11 +334,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.» Así dice Romanos, capítulo ocho, versículo veintiocho."
+"«Y sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados» Romanos 8:28."
 ],
 [
 "p",
-"Ahora mira cómo cada atributo sostiene esta promesa. Porque Dios es omnisciente, sabe exactamente lo que está pasando en el quirófano, aunque ella no lo sepa. Porque es omnipresente, está allí dentro con su hijo, y está a la vez con ella en la sala de espera. Porque es omnipotente y soberano, nada de lo que pase escapa a su consejo. Porque es sabio, sabe ordenar aun el dolor hacia el bien de los que lo aman. Porque es bueno y misericordioso, ese bien no es un castigo disfrazado, sino el bien de un Padre. Y porque es fiel e inmutable, lo que prometió ayer sigue siendo verdad hoy. Fíjate en que el versículo no dice que todas las cosas son buenas, sino que todas las cosas ayudan a bien. La enfermedad no es buena; pero en las manos de este Dios, aun la enfermedad sirve a su buen propósito, que el versículo siguiente define: que seamos hechos conformes a la imagen de su Hijo."
+"Ahora mira cómo cada atributo sostiene esta promesa. Porque Dios es omnisciente, sabe exactamente lo que está pasando en el quirófano, aunque ella no lo sepa. Porque es omnipresente, está allí dentro con su hijo, y está a la vez con ella en la sala de espera. Porque es omnipotente y soberano, nada de lo que pase escapa a su consejo. Porque es sabio, sabe ordenar aun el dolor hacia el bien de los que lo aman. Porque es bueno y misericordioso, ese bien no es un castigo disfrazado, sino el bien de un Padre. Y porque es fiel e inmutable, lo que prometió ayer sigue siendo verdad hoy. en que el versículo no dice que todas las cosas son buenas, sino que todas las cosas ayudan a bien. La enfermedad no es buena; pero en las manos de este Dios, aun la enfermedad sirve a su buen propósito, que el versículo siguiente define: que seamos hechos conformes a la imagen de su Hijo."
 ],
 [
 "p",
@@ -366,11 +354,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo. Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban. Y el uno al otro daba voces, diciendo: Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria.» Así dice Isaías, capítulo seis, versículos uno al tres."
+"«En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo. Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban. Y el uno al otro daba voces, diciendo: Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria» Isaías 6:1-3."
 ],
 [
 "p",
-"Santo, santo, santo, Jehová de los ejércitos. Santo es qadósh, hache seis mil novecientos dieciocho, que Strong explica como sagrado, en sentido ceremonial o moral, y como sustantivo, Dios por excelencia. La idea básica de la santidad es separación: Dios está separado de todo lo creado por su majestad, y separado de todo lo pecaminoso por su pureza. Y fíjate en la repetición. En hebreo, para expresar el grado máximo de algo, se repite la palabra. Pero en toda la Biblia, el único atributo de Dios que se repite tres veces de esta manera es la santidad. Los serafines no dicen amor, amor, amor, ni poder, poder, poder, sino santo, santo, santo. Y en el Apocalipsis, los seres vivientes repiten lo mismo día y noche sin cesar: santo, santo, santo es el Señor Dios Todopoderoso."
+"Santo, santo, santo, Jehová de los ejércitos. Santo es qadósh[18], que Strong glosa como sagrado, en sentido ceremonial o moral, y como sustantivo, Dios por excelencia. La idea básica de la santidad es separación: Dios está separado de todo lo creado por su majestad, y separado de todo lo pecaminoso por su pureza. Y fíjate en la repetición. En hebreo, para expresar el grado máximo de algo, se repite la palabra. Pero en toda la Biblia, el único atributo de Dios que se repite tres veces de esta manera es la santidad. Los serafines no dicen amor, amor, amor, ni poder, poder, poder, sino santo, santo, santo. Y en el Apocalipsis, los seres vivientes repiten lo mismo día y noche sin cesar: santo, santo, santo es el Señor Dios Todopoderoso."
 ],
 [
 "p",
@@ -394,7 +382,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo;» Así dice Mateo, capítulo veintiocho, versículo diecinueve."
+"«Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo;» Mateo 28:19."
 ],
 [
 "p",
@@ -402,7 +390,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«La gracia del Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo sean con todos vosotros. Amén.» Así dice segunda de Corintios, capítulo trece, versículo catorce."
+"«La gracia del Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo sean con todos vosotros. Amén» 2 Corintios 13:14."
 ],
 [
 "p",
@@ -422,7 +410,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¿A qué, pues, me haréis semejante o me compararéis? dice el Santo. Levantad en alto vuestros ojos, y mirad quién creó estas cosas; él saca y cuenta su ejército; a todas llama por sus nombres; ninguna faltará; tal es la grandeza de su fuerza, y el poder de su dominio.» Así dice Isaías, capítulo cuarenta, versículos veinticinco al veintiséis."
+"«¿A qué, pues, me haréis semejante o me compararéis? dice el Santo. Levantad en alto vuestros ojos, y mirad quién creó estas cosas; él saca y cuenta su ejército; a todas llama por sus nombres; ninguna faltará; tal es la grandeza de su fuerza, y el poder de su dominio» Isaías 40:25-26."
 ],
 [
 "p",
@@ -430,7 +418,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«¿No has sabido, no has oído que el Dios eterno es Jehová, el cual creó los confines de la tierra? No desfallece, ni se fatiga con cansancio, y su entendimiento no hay quien lo alcance. El da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas. Los muchachos se fatigan y se cansan, los jóvenes flaquean y caen; pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.» Así dice Isaías, capítulo cuarenta, versículos veintiocho al treinta y uno."
+"«¿No has sabido, no has oído que el Dios eterno es Jehová, el cual creó los confines de la tierra? No desfallece, ni se fatiga con cansancio, y su entendimiento no hay quien lo alcance. El da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas. Los muchachos se fatigan y se cansan, los jóvenes flaquean y caen; pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán» Isaías 40:28-31."
 ],
 [
 "p",
@@ -454,7 +442,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Así dijo Jehová: No se alabe el sabio en su sabiduría, ni en su valentía se alabe el valiente, ni el rico se alabe en sus riquezas. Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.» Así dice Jeremías, capítulo nueve, versículos veintitrés al veinticuatro."
+"«Así dijo Jehová: No se alabe el sabio en su sabiduría, ni en su valentía se alabe el valiente, ni el rico se alabe en sus riquezas. Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová» Jeremías 9:23-24."
 ],
 [
 "p",
@@ -470,11 +458,59 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Recapitulemos el camino de hoy. La teología propia es el estudio de Dios en sí mismo, y debe hacerse de rodillas. Ante la zarza, Dios se reveló como YO SOY EL QUE SOY, con el verbo hayáh: el Dios que existe por sí mismo, que no cambia y que es fiel a su pacto. El Catecismo Menor de Westminster lo define así: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad. Dios es incomprensible y cognoscible: lo conocemos verdaderamente, aunque no exhaustivamente. Estudiamos sus nombres: Elohim, Jehová y sus compuestos, El Elyón, El Shaddai, Adonai y Padre. Sus atributos incomunicables: la aseidad, la inmutabilidad, la eternidad, la inmensidad y la unidad. Sus atributos comunicables: la sabiduría, el poder, la santidad, la justicia, el amor y la verdad. Con Isaías oímos el santo, santo, santo, y vimos que la visión de Dios produce confesión, limpieza y entrega. Hicimos una primera aproximación a la Trinidad. Y Jeremías nos enseñó que el único motivo de gloria es entender y conocer a Dios."
+"Recapitulemos el camino de hoy. La teología propia es el estudio de Dios en sí mismo, y debe hacerse de rodillas. Ante la zarza, Dios se reveló como YO SOY EL QUE SOY, con el verbo hayáh: el Dios que existe por sí mismo, que no cambia y que es fiel a su pacto. El catecismo histórico del siglo diecisiete lo define así: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad. Dios es incomprensible y cognoscible: lo conocemos verdaderamente, aunque no exhaustivamente. Estudiamos sus nombres: Elohim, Jehová y sus compuestos, El Elyón, El Shaddai, Adonai y Padre. Sus atributos incomunicables: la aseidad, la inmutabilidad, la eternidad, la inmensidad y la unidad. Sus atributos comunicables: la sabiduría, el poder, la santidad, la justicia, el amor y la verdad. Con Isaías oímos el santo, santo, santo, y vimos que la visión de Dios produce confesión, limpieza y entrega. Hicimos una primera aproximación a la Trinidad. Y Jeremías nos enseñó que el único motivo de gloria es entender y conocer a Dios."
 ],
 [
 "h",
-"Repaso"
+"Lo que este día ya no aplaza: unidad y personas"
+],
+[
+"p",
+"El módulo nueve tratará la Trinidad con el espacio de un locus sistemático. Eso no autoriza a dejar este día en umbral. La Escritura ya pone delante lo que hay que sostener. Un solo Dios: Oye, Israel: Jehová nuestro Dios, Jehová uno es. Deuteronomio 6:4. El Padre, el Hijo y el Espíritu Santo en el mandato del bautismo: Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo; Mateo 28:19. La gracia, el amor y la comunión en el saludo apostólico: La gracia del Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo sean con todos vosotros. Amén. 2 Corintios 13:14. El Verbo que era con Dios y era Dios: En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios. Juan 1:1. No inventamos procesiones que el texto no diga; no negamos lo que el texto acumula. Hay un solo Dios; el Padre es Dios, el Hijo es Dios, el Espíritu es Dios; no son tres dioses, ni una sola persona con tres máscaras. Lo que no se debe decir: tres dioses; un Hijo criado; un Espíritu que sea solo fuerza. Lo que se debe decir: el nombre uno del bautismo, la adoración una, la salvación del Padre por el Hijo en el Espíritu. Los atributos que hoy recorrimos —aseidad, inmutabilidad, eternidad, santidad, amor— no son un listado para lucirse: son el Dios de la zarza, el Santo de Isaías 6, el Padre de misericordias, conocido en el Hijo."
+],
+[
+"p",
+"—A. S."
+],
+[
+"h",
+"El Shemá y el nombre del bautismo"
+],
+[
+"p",
+"El Shemá no se negocia: Jehová uno es. El mandato bautismal no se negocia: el nombre —singular— del Padre, y del Hijo, y del Espíritu Santo. La inmutabilidad, oída en Malaquías, es misericordia pactal: Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos. Malaquías 3:6. La fe de la iglesia no resuelve el misterio reduciéndolo a una sola persona con tres papeles, ni multiplicando dioses. Adora. El día dieciocho, si es doctoral, deja al alumno capaz de decir qué afirma la Escritura y qué no, sin esperar al módulo nueve para no negar al Hijo ni al Espíritu. El detalle sistemático vendrá; la confesión bíblica empieza hoy."
+],
+[
+"h",
+"Densidad desde los pasajes, no desde el listado"
+],
+[
+"p",
+"Cuando digamos «inmutable», no pensemos primero en una etiqueta: oigamos Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos. Malaquías 3:6. La inmutabilidad es misericordia pactal antes de ser especulación. Cuando digamos «santo», oigamos el trisagio y la confesión de Isaías: hombre de labios inmundos. Cuando digamos «amor», oigamos Romanos 5:8: Cristo murió por nosotros siendo aún pecadores. Los atributos no son fichas; son el Dios que se ha dado a conocer, y que juzga la idolatría de fabricarnos un dios a medida."
+],
+[
+"h",
+"Lo que esto pide de ti"
+],
+[
+"p",
+"Conocer a Dios: el que es, y el que se da a conocer sin dejar de ser incomprensible."
+],
+[
+"p",
+"Convicción de pecado: haber pensado a Dios a nuestra medida."
+],
+[
+"p",
+"Arrepentimiento y conversión: alabarse solo en entenderle y conocerle."
+],
+[
+"p",
+"Mantenerse firme: confesar un solo Dios, y al Padre, al Hijo y al Espíritu Santo, según la Escritura."
+],
+[
+"h",
+"Repaso de la lección"
 ],
 [
 "p",
@@ -490,7 +526,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Tercera pregunta. Recita la definición de Dios del Catecismo Menor de Westminster. Respuesta: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad."
+"Tercera pregunta. Recita la definición de Dios de un catecismo histórico del siglo diecisiete. Respuesta: Dios es Espíritu, infinito, eterno e inmutable en su ser, sabiduría, poder, santidad, justicia, bondad y verdad."
 ],
 [
 "p",
@@ -538,7 +574,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Tarea para esta semana: memoriza Jeremías nueve, versículo veinticuatro, y la definición de Dios del Catecismo Menor de Westminster. Cada día de esta semana, escoge uno de los atributos estudiados, busca dos versículos que lo enseñen, y conviértelo en oración de adoración."
+"Tarea para esta semana: memoriza Jeremías nueve, versículo veinticuatro, y la definición de Dios de un catecismo histórico del siglo diecisiete. Cada día de esta semana, escoge uno de los atributos estudiados, busca dos versículos que lo enseñen, y conviértelo en oración de adoración."
 ],
 [
 "h",
@@ -562,11 +598,11 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "h",
-"Repaso de la lección"
+"Recapitulación"
 ],
 [
 "p",
-"La decimoctava lección comenzó el estudio de la teología propia, la doctrina de Dios. Ante la zarza, Dios se reveló como YO SOY EL QUE SOY, con el verbo hayáh, hache mil novecientos sesenta y uno, ser, existir: el Dios que existe por sí mismo, que no cambia y que es fiel a su pacto. Aprendimos la definición del Catecismo Menor de Westminster, y vimos que Dios es incomprensible y, al mismo tiempo, cognoscible, porque conocerlo, con el verbo ginṓskō, ge mil noventa y siete, es la vida eterna."
+"La decimoctava lección comenzó el estudio de la teología propia, la doctrina de Dios. Ante la zarza, Dios se reveló como YO SOY EL QUE SOY, con el verbo hayáh, hache mil novecientos sesenta y uno, ser, existir: el Dios que existe por sí mismo, que no cambia y que es fiel a su pacto. Aprendimos la definición del catecismo histórico del siglo diecisiete, y vimos que Dios es incomprensible y, al mismo tiempo, cognoscible, porque conocerlo, con el verbo ginṓskō, ge mil noventa y siete, es la vida eterna."
 ],
 [
 "p",
@@ -582,67 +618,35 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "p",
-"Primera pregunta. ¿Por qué lo que pensamos de Dios determina todo lo demás?"
+"Primera pregunta. ¿Por qué lo que pensamos de Dios determina todo lo demás? Pausa para responder. Respuesta: porque de ello depende lo que pensamos de nosotros mismos, del pecado, de la salvación, de la oración, del sufrimiento y del futuro."
 ],
 [
 "p",
-"Respuesta: porque de ello depende lo que pensamos de nosotros mismos, del pecado, de la salvación, de la oración, del sufrimiento y del futuro."
+"Segunda pregunta. ¿Por qué la aseidad de Dios es una buena noticia para el creyente? Pausa para responder. Respuesta: porque significa que Dios no necesita nada de nosotros, y por tanto todo lo que hace por nosotros es pura gracia."
 ],
 [
 "p",
-"Segunda pregunta. ¿Por qué la aseidad de Dios es una buena noticia para el creyente?"
+"Tercera pregunta. ¿Cómo está Dios presente en todas partes, según Pearlman? Pausa para responder. Respuesta: no repartido en pedazos, sino entero en cada lugar; su naturaleza está igualmente presente en todo el espacio como en cada una de sus partes."
 ],
 [
 "p",
-"Respuesta: porque significa que Dios no necesita nada de nosotros, y por tanto todo lo que hace por nosotros es pura gracia."
+"Cuarta pregunta. ¿Qué dos errores evita la doble verdad de que Dios es incomprensible y cognoscible? Pausa para responder. Respuesta: el orgullo del que cree saberlo todo de Dios y lo encierra en su sistema, y la desesperanza del que dice que de Dios no se puede saber nada."
 ],
 [
 "p",
-"Tercera pregunta. ¿Cómo está Dios presente en todas partes, según Pearlman?"
+"Quinta pregunta. ¿Qué enseña Éxodo treinta y cuatro, siete sobre el amor de Dios? Pausa para responder. Respuesta: que es un amor santo: perdona la iniquidad, la rebelión y el pecado, pero de ningún modo tendrá por inocente al malvado."
 ],
 [
 "p",
-"Respuesta: no repartido en pedazos, sino entero en cada lugar; su naturaleza está igualmente presente en todo el espacio como en cada una de sus partes."
+"Sexta pregunta. ¿Dónde se encontraron la justicia y la misericordia de Dios? Pausa para responder. Respuesta: en la cruz, donde Dios puso a Cristo como propiciación para ser el justo y el que justifica al que es de la fe de Jesús."
 ],
 [
 "p",
-"Cuarta pregunta. ¿Qué dos errores evita la doble verdad de que Dios es incomprensible y cognoscible?"
+"Séptima pregunta. ¿Cuáles son los cuatro momentos de la visión de Isaías que sirven de modelo al estudio de Dios? Pausa para responder. Respuesta: la visión de la santidad de Dios, la confesión del pecado, la limpieza por el fuego del altar, y la entrega para el servicio."
 ],
 [
 "p",
-"Respuesta: el orgullo del que cree saberlo todo de Dios y lo encierra en su sistema, y la desesperanza del que dice que de Dios no se puede saber nada."
-],
-[
-"p",
-"Quinta pregunta. ¿Qué enseña Éxodo treinta y cuatro, siete sobre el amor de Dios?"
-],
-[
-"p",
-"Respuesta: que es un amor santo: perdona la iniquidad, la rebelión y el pecado, pero de ningún modo tendrá por inocente al malvado."
-],
-[
-"p",
-"Sexta pregunta. ¿Dónde se encontraron la justicia y la misericordia de Dios?"
-],
-[
-"p",
-"Respuesta: en la cruz, donde Dios puso a Cristo como propiciación para ser el justo y el que justifica al que es de la fe de Jesús."
-],
-[
-"p",
-"Séptima pregunta. ¿Cuáles son los cuatro momentos de la visión de Isaías que sirven de modelo al estudio de Dios?"
-],
-[
-"p",
-"Respuesta: la visión de la santidad de Dios, la confesión del pecado, la limpieza por el fuego del altar, y la entrega para el servicio."
-],
-[
-"p",
-"Octava pregunta. ¿Qué podemos afirmar sobre la Trinidad aunque no la comprendamos del todo?"
-],
-[
-"p",
-"Respuesta: que hay un solo Dios; que el Padre, el Hijo y el Espíritu Santo son Dios; y que son tres personas distintas, no tres dioses."
+"Octava pregunta. ¿Qué podemos afirmar sobre la Trinidad aunque no la comprendamos del todo? Pausa para responder. Respuesta: que hay un solo Dios; que el Padre, el Hijo y el Espíritu Santo son Dios; y que son tres personas distintas, no tres dioses."
 ],
 [
 "p",
@@ -658,7 +662,7 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo. Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban. Y el uno al otro daba voces, diciendo: Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria.» Así dice Isaías, capítulo seis, versículos uno al tres."
+"«En el año que murió el rey Uzías vi yo al Señor sentado sobre un trono alto y sublime, y sus faldas llenaban el templo. Por encima de él había serafines; cada uno tenía seis alas; con dos cubrían sus rostros, con dos cubrían sus pies, y con dos volaban. Y el uno al otro daba voces, diciendo: Santo, santo, santo, Jehová de los ejércitos; toda la tierra está llena de su gloria» Isaías 6:1-3."
 ],
 [
 "p",
@@ -690,11 +694,91 @@ const bloques: ["h" | "p" | "q", string][] = [
 ],
 [
 "q",
-"«Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová.» Así dice Jeremías, capítulo nueve, versículo veinticuatro."
+"«Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio y justicia en la tierra; porque estas cosas quiero, dice Jehová» Jeremías 9:24."
 ],
 [
 "p",
 "Repítelo en voz alta hasta que lo digas sin mirar."
+],
+[
+"h",
+"Notas"
+],
+[
+"p",
+"Dr. (h. c.) Alejandro Sirit. Escuela Bíblica Cielo Efata."
+],
+[
+"p",
+"[1] Griego theós, G2316."
+],
+[
+"p",
+"[2] Hebreo hayáh, H1961."
+],
+[
+"p",
+"[3] Hebreo Jehová, H3068."
+],
+[
+"p",
+"[4] Griego ginṓskō, G1097."
+],
+[
+"p",
+"[5] Hebreo yadá, H3045."
+],
+[
+"p",
+"[6] Hebreo Elohim, H430."
+],
+[
+"p",
+"[7] Hebreo Elyón, H5945."
+],
+[
+"p",
+"[8] Hebreo Shaddai, H7706."
+],
+[
+"p",
+"[9] Hebreo Adonai, H136."
+],
+[
+"p",
+"[10] Hebreo shanáh, H8138."
+],
+[
+"p",
+"[11] Hebreo olám, H5769."
+],
+[
+"p",
+"[12] Hebreo ejád, H259."
+],
+[
+"p",
+"[13] Hebreo emét, H571."
+],
+[
+"p",
+"[14] Hebreo jésed, H2617."
+],
+[
+"p",
+"[15] Hebreo rájam, H7356."
+],
+[
+"p",
+"[16] Griego agápē, G26."
+],
+[
+"p",
+"[17] Hebreo emunáh, H530."
+],
+[
+"p",
+"[18] Hebreo qadósh, H6918."
 ]
 ];
 export default bloques;
