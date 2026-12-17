@@ -1,7 +1,10 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Adquirir } from "@/components/adquirir";
 import { Cite } from "@/components/cite";
-import { BookJsonLd } from "@/components/json-ld";
+import { ContinuacionEstudio } from "@/components/continuacion-estudio";
+import { BookJsonLd, BreadcrumbJsonLd } from "@/components/json-ld";
+import { afinesDeObra } from "@/lib/continuacion-estudio";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { ConLemas } from "@/components/lema";
 import { LeerCapitulo } from "@/components/leer-capitulo";
 import { BtnArrow } from "@/components/motif";
@@ -59,6 +62,12 @@ export function ObraPage() {
   return (
     <main className="casa-libros">
       <BookJsonLd slug={obra.slug} />
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Los libros de Cielo Efata", path: "/obras" },
+          { name: obra.title, path: `/obras/${obra.slug}` },
+        )}
+      />
       <Volver />
       <nav className="casa-anclas" aria-label="En este libro">
         {enOrden ? <a href="#orden">Orden de lectura</a> : null}
@@ -169,6 +178,9 @@ export function ObraPage() {
             </ul>
           ) : null}
         </section>
+      ) : null}
+      {obra.slug === "norma-normans-non-normata" ? (
+        <ContinuacionEstudio afines={afinesDeObra(obra.slug)} />
       ) : null}
       {obra.thesis ? (
         <p className="casa-tesis">

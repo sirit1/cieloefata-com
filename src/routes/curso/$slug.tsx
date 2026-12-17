@@ -6,7 +6,8 @@ import { IndiceLeccion } from "@/components/indice-leccion";
 import { InscripcionCurso } from "@/components/inscripcion-curso";
 import { LeccionCuerpo } from "@/components/leccion-curso";
 import { Subir } from "@/components/subir";
-import { LeccionJsonLd } from "@/components/json-ld";
+import { BreadcrumbJsonLd, LeccionJsonLd } from "@/components/json-ld";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { alumnoDeCuenta } from "@/lib/curso/acceso";
 import { cargarLeccion } from "@/lib/curso/leccion.functions";
 import {
@@ -49,6 +50,14 @@ function DiaPage() {
   const prev = DIAS.find((d) => d.n === dia.n - 1);
   const next = DIAS.find((d) => d.n === dia.n + 1);
   const path = `${CURSO_PATH}/${dia.slug}`;
+  const miga = (
+    <BreadcrumbJsonLd
+      items={migaCasa(
+        { name: CURSO_NOMBRE, path: CURSO_PATH },
+        { name: `Día ${dia.n}. ${dia.titulo}`, path },
+      )}
+    />
+  );
 
   useEffect(() => {
     if (!cerrado || !inscrito || pedido.current) return;
@@ -59,6 +68,7 @@ function DiaPage() {
   if (cerrado && !inscrito) {
     return (
       <main className="casa-escuela">
+        {dia.n === 1 ? miga : null}
         <p className="kicker">
           <Link to="/curso" className="underline">
             {CURSO_NOMBRE}
@@ -97,6 +107,7 @@ function DiaPage() {
           cursoNombre={CURSO_NOMBRE}
           cursoPath={CURSO_PATH}
         />
+        {dia.n === 1 ? miga : null}
         <p className="kicker">
           <Link to="/curso" className="underline">
             {CURSO_NOMBRE}

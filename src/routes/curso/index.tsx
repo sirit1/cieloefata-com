@@ -1,7 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CursoJsonLd } from "@/components/json-ld";
+import { BreadcrumbJsonLd, CursoJsonLd, FaqJsonLd } from "@/components/json-ld";
 import { Subir } from "@/components/subir";
 import { CURSO_NOMBRE, CURSO_PATH, DIAS } from "@/lib/curso";
+import { FAQ_CURSO } from "@/lib/curso/faq";
+import { faqLd, migaCasa } from "@/lib/datos-estructurados";
 import {
   CURSO_CUENTA,
   CURSO_DESCRIPCION,
@@ -43,6 +45,8 @@ function CursoPage() {
           path: `${CURSO_PATH}/${d.slug}`,
         }))}
       />
+      <BreadcrumbJsonLd items={migaCasa({ name: CURSO_NOMBRE, path: CURSO_PATH })} />
+      <FaqJsonLd data={faqLd(FAQ_CURSO)} />
       <nav className="casa-anclas" aria-label="En esta sección">
         <a href="#lecciones">Módulo uno</a>
         <a href="#dia-1">Día 1</a>
@@ -59,6 +63,17 @@ function CursoPage() {
       <p className="mt-6 text-lg leading-relaxed">{CURSO_RITMO}</p>
       <p className="mt-4 leading-relaxed">{CURSO_CUENTA}</p>
       <p className="mt-6 text-lg leading-relaxed">{RIGOR}</p>
+      <section id="preguntas" className="mt-12" aria-label="Preguntas sobre el curso">
+        <h2 className="text-3xl">Preguntas sobre el curso</h2>
+        <div className="mt-6 space-y-6">
+          {FAQ_CURSO.map((f) => (
+            <div key={f.q}>
+              <h3 className="font-serif text-2xl">{f.q}</h3>
+              <p className="mt-2 leading-relaxed">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
       <figure className="casa-muestra">
         <Link to="/certificado" className="casa-muestra-foto">
           <img

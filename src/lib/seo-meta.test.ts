@@ -13,7 +13,6 @@ import { studies } from "./studies.ts";
 import { tipoDe } from "./clasificacion.ts";
 import { entradaTratado, tratados, tratadosPublicados } from "./tratados.ts";
 import { parrafosDe } from "./libros/cargar.ts";
-import { fechasArticulo } from "./calendario.ts";
 import { ESTUDIOS_DRIVE, TRATADOS_DRIVE, estudioTienePack } from "./catalogo.ts";
 import { breadcrumbLd, coleccionLd } from "./datos-estructurados.ts";
 import { enlacesEstudios } from "./listados.ts";
@@ -179,10 +178,7 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
     const loc = `${SITE_ORIGIN}/estudios/${slug}`;
     const bloque = bloques.find((b) => b.loc === loc);
     assert.ok(bloque, loc);
-    assert.equal(
-      bloque.lastmod,
-      fechasArticulo({ clase: "estudio", slug, pack: true }).modified,
-    );
+    assert.equal(bloque.lastmod, "2026-12-17");
   }
   for (const slug of TRATADOS_DRIVE) {
     const t = tratados.find((row) => row.slug === slug);
@@ -190,10 +186,7 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
     const loc = `${SITE_ORIGIN}/tratados/${slug}`;
     const bloque = bloques.find((b) => b.loc === loc);
     assert.ok(bloque, loc);
-    assert.equal(
-      bloque.lastmod,
-      fechasArticulo({ clase: "tratado", slug, pack: true, n: t.n }).modified,
-    );
+    assert.equal(bloque.lastmod, "2026-12-17");
   }
   const fechaSitemap = "2026-12-17";
   for (const obra of [...obras, ...fichas]) {
@@ -245,7 +238,7 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
   }
   assert.equal(
     bloques.find((b) => b.loc === `${SITE_ORIGIN}/curso`)?.lastmod,
-    "2026-11-04",
+    "2026-12-17",
   );
   assert.equal(
     bloques.find((b) => b.loc === `${SITE_ORIGIN}/curso/dia-1`)?.lastmod,

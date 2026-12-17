@@ -1,7 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ObraV2Cuerpo } from "@/components/obra-v2";
 import { LeerCapitulo } from "@/components/leer-capitulo";
-import { ArticleJsonLd } from "@/components/json-ld";
+import { ContinuacionEstudio } from "@/components/continuacion-estudio";
+import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/json-ld";
+import { afinesDeAula } from "@/lib/continuacion-estudio";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { Volver } from "@/components/volver";
 import { pageHead } from "@/lib/seo";
 
@@ -38,6 +41,12 @@ function TrinidadPage() {
   return (
     <main className="mx-auto max-w-[44em] px-4 py-16 md:py-24">
       <ArticleJsonLd headline={TITLE} path={`/estudios/${SLUG}`} published="2026-10-31" modified="2026-10-31" />
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Estudios bíblicos", path: "/estudios" },
+          { name: TITLE, path: `/estudios/${SLUG}` },
+        )}
+      />
       <Volver />
       <p className="font-sans text-xs tracking-[0.2em] text-gold uppercase">Estudio de la Serie Cielo Efata</p>
       <h1 className="mt-3 font-serif text-4xl md:text-5xl">{TITLE}</h1>
@@ -61,6 +70,7 @@ function TrinidadPage() {
         Scriptures (CC BY-SA), traducidas al castellano por el autor.
       </p>
       {v2 ? <ObraV2Cuerpo obra={v2} tipo="Estudio" /> : null}
+      <ContinuacionEstudio afines={afinesDeAula("estudio", SLUG)} />
     </main>
   );
 }

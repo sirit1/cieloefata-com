@@ -8,7 +8,8 @@ import { ObraV2Cuerpo } from "@/components/obra-v2";
 import { esTratado } from "@/lib/clasificacion";
 import { Interlineal } from "@/components/interlineal";
 import { LeerCapitulo } from "@/components/leer-capitulo";
-import { ArticleJsonLd } from "@/components/json-ld";
+import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/json-ld";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { fechasArticulo, lineaFechas } from "@/lib/calendario";
 import { estudioTienePack } from "@/lib/catalogo";
 import { etiquetaEstudio } from "@/lib/etiquetas";
@@ -118,6 +119,12 @@ function StudyPage() {
         path={`/estudios/${study.slug}`}
         published={fechas?.published}
         modified={fechas?.modified}
+      />
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Estudios bíblicos", path: "/estudios" },
+          { name: study.title, path: `/estudios/${study.slug}` },
+        )}
       />
       <p className="font-sans text-xs tracking-[0.2em] text-gold uppercase">
         {etiquetaEstudio(study.slug)} · {pasaje}

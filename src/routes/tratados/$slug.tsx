@@ -7,7 +7,8 @@ import { Refs } from "@/components/cite";
 import { ConLemas } from "@/components/lema";
 import { Interlineal } from "@/components/interlineal";
 import { LeerCapitulo } from "@/components/leer-capitulo";
-import { ArticleJsonLd } from "@/components/json-ld";
+import { ArticleJsonLd, BreadcrumbJsonLd } from "@/components/json-ld";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { fechasArticulo, lineaFechas } from "@/lib/calendario";
 import { etiquetaTratado } from "@/lib/etiquetas";
 import { entradaTratado } from "@/lib/tratados";
@@ -75,6 +76,12 @@ function TratadoPage() {
         path={`/tratados/${tratado.slug}`}
         published={fechas?.published}
         modified={fechas?.modified}
+      />
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Tratados", path: "/tratados" },
+          { name: tratado.title, path: `/tratados/${tratado.slug}` },
+        )}
       />
       <p className="casa-serie">Serie Cielo Efata</p>
       <p className="casa-tipo">{etiquetaTratado(tratado.slug)}</p>

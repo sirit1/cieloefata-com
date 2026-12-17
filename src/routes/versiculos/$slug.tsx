@@ -1,7 +1,10 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { track } from "@vercel/analytics";
-import { ArticleJsonLd, FaqJsonLd } from "@/components/json-ld";
+import { ContinuacionEstudio } from "@/components/continuacion-estudio";
+import { ArticleJsonLd, BreadcrumbJsonLd, FaqJsonLd } from "@/components/json-ld";
 import { Compartir } from "@/components/compartir";
+import { afinesDeVersiculoContexto } from "@/lib/continuacion-estudio";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { LeerCapitulo } from "@/components/leer-capitulo";
 import { ANCLAS_VERDAD, plantillaRevelatio } from "@/components/caja-verdad";
 import { pageHead, tituloSeccion } from "@/lib/seo";
@@ -53,6 +56,12 @@ function VersiculoContextoPage() {
     <main className="mx-auto max-w-[44em] px-4 py-16 md:py-24">
       <ArticleJsonLd headline={v.titulo} path={desde} />
       <FaqJsonLd data={faqJsonLd(v)} />
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Versículos fuera de contexto", path: "/versiculos" },
+          { name: v.ref, path: desde },
+        )}
+      />
       <p className="kicker">
         <Link to="/versiculos" className="hover:text-ink">Versículos fuera de contexto</Link>
       </p>
@@ -195,6 +204,8 @@ function VersiculoContextoPage() {
           ))}
         </div>
       </section>
+
+      <ContinuacionEstudio afines={afinesDeVersiculoContexto(v.slug)} />
 
       <section className="mt-14 border-2 border-gold p-5 sm:p-6" aria-label="Guía gratis V.E.R.D.A.D.">
         <p className="kicker">Guía gratis</p>

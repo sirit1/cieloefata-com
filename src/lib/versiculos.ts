@@ -29,6 +29,11 @@ export type Versiculo = {
   /** Ficha del buscador, cuando el título visible es más largo que la SERP. */
   seoTitle?: string;
   seoDescription?: string;
+  /**
+   * Preguntas exegéticas que la página muestra. Cada respuesta sale de `lectura`
+   * o de `strongProsa`: no se añade doctrina ni cita que la ficha no traiga.
+   */
+  faq?: readonly { q: string; a: string }[];
 };
 
 export const VERSICULOS: readonly Versiculo[] = [
@@ -71,6 +76,20 @@ export const VERSICULOS: readonly Versiculo[] = [
     seoTitle: "Isaías 53:5: herido por nuestras rebeliones | Cielo Efata",
     seoDescription:
       "Isaías 53:5, Reina-Valera 1960: el Siervo fue herido por nuestras rebeliones, no por las suyas. El hebreo châlal (Strong H2490) se lee en su capítulo.",
+    faq: [
+      {
+        q: "¿Qué significa «herido fue por nuestras rebeliones» en Isaías 53:5?",
+        a: "El versículo pone cuatro palabras de daño sobre una sola persona: herido, molido (H1792, triturar), castigo (H4148, disciplina) y llaga (H2250, la marca del golpe). Y las cuatro llevan delante la causa ajena: nuestras rebeliones (H6588, revuelta), nuestros pecados. El que sufre no es el lector; el lector es el curado.",
+      },
+      {
+        q: "¿Qué significa «herido» en el hebreo de Isaías 53:5?",
+        a: "El número Strong H2490 corresponde a la raíz hebrea חָלַל (châlal). Strong explica que su sentido propio es horadar, y de ahí herir; en otras formas la misma raíz significa también profanar o comenzar. El texto hebreo del Antiguo Testamento la usa 142 veces; en este versículo va en participio pasivo: el que ha sido traspasado.",
+      },
+      {
+        q: "¿El que sufre en Isaías 53:5 es el lector?",
+        a: "El que sufre no es el lector; el lector es el curado.",
+      },
+    ],
   },
   {
     slug: "2-corintios-12-9",

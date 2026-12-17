@@ -102,6 +102,34 @@ test("does not duplicate x:creator tags", () => {
   assert.equal(twice.split('property="x:creator:id"').length - 1, 1);
 });
 
+test("keeps the page og:type, and an x:game card replaces it", () => {
+  const book =
+    '<html><head><title>Norma</title><meta property="og:type" content="book"><meta property="og:title" content="Viejo"></head></html>';
+  const kept = injectGrokPwaHead(book, { site: { title: "Cielo Efata" } });
+  assert.match(kept, /property="og:type" content="book"/);
+  assert.equal((kept.match(/property="og:type"/g) ?? []).length, 1);
+  assert.doesNotMatch(kept, /content="Viejo"/);
+
+  const article = injectGrokPwaHead(
+    '<html><head><meta property="og:type" content="article"></head></html>',
+    { site: { title: "Cielo Efata" } },
+  );
+  assert.match(article, /property="og:type" content="article"/);
+
+  const website = injectGrokPwaHead(
+    '<html><head><meta property="og:type" content="website"></head></html>',
+    { site: { title: "Cielo Efata" } },
+  );
+  assert.match(website, /property="og:type" content="website"/);
+  const twice = injectGrokPwaHead(website, { site: { title: "Cielo Efata" } });
+  assert.equal((twice.match(/property="og:type"/g) ?? []).length, 1);
+
+  const game = injectGrokPwaHead(book, { site: { title: "Cielo Efata", type: "x:game" } });
+  assert.match(game, /property="og:type" content="x:game"/);
+  assert.doesNotMatch(game, /content="book"/);
+  assert.equal((game.match(/property="og:type"/g) ?? []).length, 1);
+});
+
 test("platform chrome overwrites share-card metas and always sets og:title", () => {
   const html =
     '<html><head><title>Hello World</title><meta property="og:title" content="Old"><meta name="twitter:card" content="summary"></head></html>';
