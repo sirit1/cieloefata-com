@@ -34,7 +34,7 @@ test("el XML está bien formado y cumple el contrato del feed", () => {
     /<itunes:category text="Religion &amp; Spirituality">\s*<itunes:category text="Christianity" \/>\s*<\/itunes:category>/,
   );
   assert.match(xml, /<itunes:name>Alejandro Sirit<\/itunes:name>/);
-  assert.equal(xml.includes("itunes:email"), false);
+  assert.match(xml, /<itunes:email>info@xtrametrik\.com<\/itunes:email>/);
   assert.match(xml, new RegExp(`<itunes:image href="${COVER_URL}" />`));
   assert.match(xml, new RegExp(`<url>${COVER_URL}</url>`));
 

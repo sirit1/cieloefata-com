@@ -10,9 +10,8 @@
  *   cierra tras el registro. No entran en este feed.
  * - /podcast lista lecturas futuras sin archivo de audio. No se inventan URL.
  *
- * No hay correo público en el repositorio (el contacto es el WhatsApp de
- * src/lib/nosotros.ts). itunes:email se omite: un correo inventado
- * recibiría la verificación de Apple y de YouTube.
+ * El correo del propietario lo confirmó Alejandro: info@xtrametrik.com.
+ * Apple y YouTube envían la verificación de propiedad a itunes:email.
  */
 
 export const FEED_URL = "https://www.cieloefata.com/podcast.xml";
@@ -22,6 +21,8 @@ export const COVER_PATH = "/images/podcast-cover.jpg";
 export const COVER_URL = "https://www.cieloefata.com/images/podcast-cover.jpg";
 export const CURSO_DIA_1 = "https://www.cieloefata.com/curso/dia-1";
 export const SHOW_URL = "https://www.cieloefata.com/podcast";
+/** Correo confirmado por Alejandro Sirit para la verificación del feed. */
+export const OWNER_EMAIL = "info@xtrametrik.com";
 
 /** Fecha de armado del feed. Caracas, sin horario de verano. */
 export const FEED_LAST_BUILD = "Thu, 17 Dec 2026 12:00:00 -0400";
@@ -333,6 +334,7 @@ export function renderPodcastRss(): string {
     `    <itunes:type>episodic</itunes:type>`,
     `    <itunes:owner>`,
     `      <itunes:name>Alejandro Sirit</itunes:name>`,
+    `      <itunes:email>${xmlEscape(OWNER_EMAIL)}</itunes:email>`,
     `    </itunes:owner>`,
     `    <itunes:category text="Religion &amp; Spirituality">`,
     `      <itunes:category text="Christianity" />`,
