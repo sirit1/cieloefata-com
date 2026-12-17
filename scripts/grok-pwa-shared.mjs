@@ -467,11 +467,18 @@ export function grokOgHeadTags({
   return tags;
 }
 
-export function stripShareMetaTags(html) {
+/**
+ * Drop share-card metas the platform rewrites.
+ * `og:type` stays: each page sets it (`website`, `article`, `book`).
+ * It is removed only for an `x:game` card, which replaces it with `x:game`.
+ */
+export function stripShareMetaTags(html, { keepOgType = false } = {}) {
   return String(html).replace(/<meta\b[^>]*>/gi, (tag) => {
     const attrs = [...tag.matchAll(/\b(?:property|name)\s*=\s*["']([^"']+)["']/gi)];
     for (const match of attrs) {
-      if (SHARE_META_KEYS.has(String(match[1]).toLowerCase())) return "";
+      const key = String(match[1]).toLowerCase();
+      if (keepOgType && key === "og:type") continue;
+      if (SHARE_META_KEYS.has(key)) return "";
     }
     return tag;
   });
@@ -526,7 +533,8 @@ export function injectGrokPwaHead(html, ctx = {}) {
     host,
     documentTitle,
   );
-  let next = stripShareMetaTags(html);
+  const gameCard = String(site.type ?? "").toLowerCase() === "x:game";
+  let next = stripShareMetaTags(html, { keepOgType: !gameCard });
 
   const missing = grokPwaHeadTags(appName)
     .filter(([key]) => {

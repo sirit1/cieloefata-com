@@ -1,6 +1,9 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArticleJsonLd } from "@/components/json-ld";
+import { ContinuacionEstudio } from "@/components/continuacion-estudio";
+import { ArticleJsonLd, BreadcrumbJsonLd, FaqJsonLd } from "@/components/json-ld";
 import { Compartir } from "@/components/compartir";
+import { afinesDeVersiculo } from "@/lib/continuacion-estudio";
+import { faqLd, migaCasa } from "@/lib/datos-estructurados";
 import { LeerCapitulo } from "@/components/leer-capitulo";
 import { TarjetaLibro } from "@/components/tarjeta-libro";
 import { obraBySlug } from "@/lib/content";
@@ -40,6 +43,13 @@ function VersiculoPage() {
   return (
     <main className="mx-auto max-w-[44em] px-4 py-16 md:py-24">
       <ArticleJsonLd headline={v.pregunta} path={desde} />
+      {v.faq?.length ? <FaqJsonLd data={faqLd(v.faq)} /> : null}
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Versículos clave", path: "/versiculo" },
+          { name: v.ref, path: desde },
+        )}
+      />
       <p className="kicker">Versículo clave</p>
       <h1 className="mt-3 font-serif text-4xl leading-tight md:text-5xl">
         {v.pregunta}
@@ -68,6 +78,19 @@ function VersiculoPage() {
       </p>
       <p className="mt-5 text-lg leading-relaxed">{v.strongProsa}</p>
       <p className="mt-5 text-lg leading-relaxed">{v.lectura}</p>
+      {v.faq?.length ? (
+        <section className="mt-12 border-t border-rule pt-10" aria-label={`Preguntas sobre ${v.ref}`}>
+          <h2 className="font-serif text-3xl">Preguntas sobre {v.ref}</h2>
+          <div className="mt-6 space-y-6">
+            {v.faq.map((f) => (
+              <div key={f.q}>
+                <h3 className="font-serif text-xl">{f.q}</h3>
+                <p className="mt-2 leading-relaxed">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
       <p className="mt-4 font-sans text-xs leading-relaxed text-muted">
         {v.lengua === "hebreo"
           ? "Hebreo: Códice de Leningrado (Westminster Leningrad Codex, OSHB), el texto que edita la Biblia Hebraica Stuttgartensia."
@@ -124,6 +147,8 @@ function VersiculoPage() {
       </p>
 
       {obra ? <TarjetaLibro obra={obra} /> : null}
+
+      <ContinuacionEstudio afines={afinesDeVersiculo(v.slug)} />
 
       <p className="mt-10 font-sans text-sm">
         <Link to="/versiculo" className="text-link underline">

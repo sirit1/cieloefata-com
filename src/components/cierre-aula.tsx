@@ -1,6 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { Cite } from "@/components/cite";
+import { ContinuacionEstudio } from "@/components/continuacion-estudio";
 import { LeerCapitulo } from "@/components/leer-capitulo";
+import { afinesDeAula } from "@/lib/continuacion-estudio";
 import { ESTUDIOS_DRIVE } from "@/lib/catalogo";
 import { TarjetaLibro } from "@/components/tarjeta-libro";
 import type { AulaKind } from "@/lib/content";
@@ -28,6 +30,7 @@ export function CierreAula({
   const conGuia = kind === "estudio" && i >= 0;
 
   return (
+    <>
     <section className="mt-14 border-t border-rule pt-10">
       <p className="kicker">V.E.R.D.A.D. · la última letra</p>
       <h2 className="mt-1 font-serif text-3xl">Tu D: decisión de la semana</h2>
@@ -103,5 +106,7 @@ export function CierreAula({
         <TarjetaLibro key={obra.slug} obra={obra} />
       ))}
     </section>
+    <ContinuacionEstudio afines={afinesDeAula(kind, slug)} />
+    </>
   );
 }

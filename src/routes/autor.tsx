@@ -1,5 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { Volver } from "@/components/volver";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { NOSOTROS } from "@/lib/nosotros";
 import { AMAZON_AUTHOR } from "@/lib/amazon";
 import { pageHead, tituloSeccion } from "@/lib/seo";
@@ -17,6 +19,7 @@ export const Route = createFileRoute("/autor")({
 function AutorPage() {
   return (
     <main className="mx-auto max-w-[44em] px-4 py-16 md:py-24">
+      <BreadcrumbJsonLd items={migaCasa({ name: "Alejandro Sirit", path: "/autor" })} />
       <Volver />
       <p className="kicker mt-6">El autor</p>
       <h1 className="mt-2 font-serif text-4xl">Dr. (h. c.) Alejandro Sirit</h1>

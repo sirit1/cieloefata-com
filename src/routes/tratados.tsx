@@ -5,6 +5,8 @@ import { Volver } from "@/components/volver";
 import { PARA_QUIEN, TRATADOS_CASA } from "@/lib/clasificacion";
 import { ESTUDIOS_INDICE } from "@/lib/estudios-indice";
 import { Subir } from "@/components/subir";
+import { BreadcrumbJsonLd } from "@/components/json-ld";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { pageHead, tituloSeccion } from "@/lib/seo";
 import { TRATADOS_INDICE } from "@/lib/tratados-indice";
 import { SLUGS_CON_PORTADA } from "@/lib/libros/v2";
@@ -50,6 +52,7 @@ function TratadosPage() {
 
   return (
     <main id="contenido" className="casa-tratados">
+      <BreadcrumbJsonLd items={migaCasa({ name: "Tratados", path: "/tratados" })} />
       <div className="casa-intro">
         <Volver />
         <nav className="casa-anclas" aria-label="En esta sección">

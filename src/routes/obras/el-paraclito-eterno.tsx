@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ObraV2Cuerpo } from "@/components/obra-v2";
 import { LeerCapitulo } from "@/components/leer-capitulo";
-import { LibroJsonLd } from "@/components/json-ld";
+import { BreadcrumbJsonLd, LibroJsonLd } from "@/components/json-ld";
+import { migaCasa } from "@/lib/datos-estructurados";
 import { BtnArrow } from "@/components/motif";
 import { Prosa } from "@/components/prosa";
 import { Volver } from "@/components/volver";
@@ -35,6 +36,12 @@ function ParaclitoPage() {
   return (
     <main className="mx-auto max-w-[44em] px-4 py-16 md:py-24">
       <LibroJsonLd title={p.title} slug={p.slug} description={p.seoDescription} />
+      <BreadcrumbJsonLd
+        items={migaCasa(
+          { name: "Los libros de Cielo Efata", path: "/obras" },
+          { name: p.title, path: `/obras/${p.slug}` },
+        )}
+      />
       <Volver />
       <p className="font-sans text-xs tracking-[0.2em] text-gold uppercase">
         Estudio de la Serie Cielo Efata
