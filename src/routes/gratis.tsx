@@ -18,6 +18,7 @@ export const Route = createFileRoute("/gratis")({
   head: () =>
     pageHead({
       path: "/gratis",
+      canonical: `${CURSO_PATH}/dia-1`,
       title: tituloSeccion(`Lección gratis · ${CURSO_NOMBRE}`),
       description: DESCRIPCION,
       exact: true,
@@ -32,7 +33,7 @@ function GratisPage() {
       <LeccionJsonLd
         headline={`Día 1. ${DIA1.titulo}`}
         description={metaDescription(DESCRIPCION)}
-        path="/gratis"
+        path={`${CURSO_PATH}/dia-1`}
         published={CURSO_PUBLICADO}
         cursoNombre={CURSO_NOMBRE}
         cursoPath={CURSO_PATH}

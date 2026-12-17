@@ -27,6 +27,8 @@ export type VersiculoContexto = {
   /** Lo que el texto original carga en la página: «hebreo» o «griego». */
   lengua: "hebreo" | "griego";
   titulo: string;
+  /** Título de la ficha, más corto que el encabezado de la página. */
+  seoTitle?: string;
   description: string;
   texto: string;
   /** El uso suelto que se oye, dicho con honestidad. */
@@ -63,8 +65,9 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
     capitulo: "Jeremías 29",
     lengua: "hebreo",
     titulo: "¿Qué significa Jeremías 29:11? Contexto, hebreo y uso correcto",
+    seoTitle: "Jeremías 29:11: la carta a los desterrados | Cielo Efata",
     description:
-      "Jeremías 29:11 en su carta: a desterrados en Babilonia, con setenta años de plazo. El hebreo, los Strong y el uso correcto, paso a paso con V.E.R.D.A.D.",
+      "Jeremías 29:11 es una cláusula de la carta a los deportados en Babilonia. Dios promete paz y porvenir después de setenta años, no un éxito personal pronto.",
     texto:
       "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.",
     usoSuelto:
@@ -197,8 +200,9 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
     capitulo: "Filipenses 4",
     lengua: "griego",
     titulo: "¿Qué significa Filipenses 4:13? Contentarse en Cristo",
+    seoTitle: "Filipenses 4:13: contentarse en Cristo | Cielo Efata",
     description:
-      "Filipenses 4:13 da fuerza para contentarse en la escasez y en la abundancia, no para cualquier meta. Cielo Efata lo estudia con el método V.E.R.D.A.D.",
+      "Filipenses 4:13 no promete el éxito de una meta cualquiera. Pablo, preso, dice que Cristo le da fuerza para contentarse en la escasez y en la abundancia.",
     texto: "Todo lo puedo en Cristo que me fortalece.",
     usoSuelto:
       "Se lleva tatuado o se recita antes del partido, del examen o de la venta, como si dijera: «con Cristo puedo lograr cualquier meta que me proponga».",

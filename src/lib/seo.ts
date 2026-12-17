@@ -170,6 +170,30 @@ export function camposLibro(obra: {
   };
 }
 
+export type OgType = "website" | "article" | "book";
+
+/**
+ * `website` en la portada y en las secciones; `article` en el estudio,
+ * el versículo, el tratado y la lección; `book` en la ficha de una obra.
+ */
+export function ogTypeDe(path: string): OgType {
+  const clean = (path.split(/[?#]/)[0] || "/").replace(/\/+$/, "") || "/";
+  if (clean === "/efata" || /^\/obras\/[^/]+$/.test(clean)) return "book";
+  if (
+    /^\/estudios\/[^/]+/.test(clean) ||
+    /^\/tratados\/[^/]+$/.test(clean) ||
+    /^\/versiculos\/[^/]+$/.test(clean) ||
+    /^\/versiculo\/[^/]+$/.test(clean) ||
+    /^\/articulos\/[^/]+$/.test(clean) ||
+    /^\/preguntas\/[^/]+$/.test(clean) ||
+    /^\/curso\/dia-\d+$/.test(clean) ||
+    clean === "/gratis"
+  ) {
+    return "article";
+  }
+  return "website";
+}
+
 export function pageHead({
   path,
   title,
@@ -180,6 +204,8 @@ export function pageHead({
   imageHeight,
   index = true,
   exact = false,
+  canonical,
+  robots,
 }: {
   path: string;
   title?: string;
@@ -193,8 +219,15 @@ export function pageHead({
   index?: boolean;
   /** true: usa `description` tal cual, sin recortar frases. */
   exact?: boolean;
+  /** Ruta canónica distinta de `path`. `/gratis` declara el día 1. */
+  canonical?: string;
+  /**
+   * Sustituye el robots por omisión. La puerta del curso usa
+   * `noindex, follow`: no se indexa, y se siguen los enlaces.
+   */
+  robots?: string;
 }) {
-  const url = canonicalUrl(path);
+  const url = canonical ? canonicalUrl(canonical) : canonicalUrl(path);
   const imageUrl = image
     ? image.startsWith("http")
       ? image
@@ -205,11 +238,13 @@ export function pageHead({
       ? norm(description)
       : metaDescription(description, detalle ?? "")
     : "";
+  const robotsContent = robots ?? (index ? undefined : "noindex");
   return {
     meta: [
       ...(title ? [{ title }] : []),
       ...(desc ? [{ name: "description" as const, content: desc }] : []),
-      ...(!index ? [{ name: "robots" as const, content: "noindex" }] : []),
+      ...(robotsContent ? [{ name: "robots" as const, content: robotsContent }] : []),
+      { property: "og:type" as const, content: ogTypeDe(path) },
       { property: "og:url", content: url },
       { property: "og:site_name", content: SITE_NAME },
       ...(title

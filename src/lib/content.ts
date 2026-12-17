@@ -419,9 +419,9 @@ export const fichas: Obra[] = [
     slug: "norma-normans-non-normata",
     title: "Norma normans non normata",
     subtitulo: "El método V.E.R.D.A.D. para leer la Escritura",
-    seoTitle: "Norma normans non normata: la Escritura norma | Alejandro Sirit",
+    seoTitle: "Norma normans non normata: la Escritura no es normada",
     seoDescription:
-      "«La norma que norma y no es normada»: la Escritura mide y no es medida. El libro de Alejandro Sirit presenta el método V.E.R.D.A.D.",
+      "«La norma que norma y no es normada»: la Escritura mide y no es medida por el lector. El libro de Alejandro Sirit presenta el método V.E.R.D.A.D.",
     line: "Cuando un texto puede significar cualquier cosa, deja de significar algo. Norma normans non normata presenta V.E.R.D.A.D.",
     significado:
       "La norma que norma y no es normada. La Escritura mide nuestra situación, y no al revés: no se lee para adaptarla al caso, sino para que el caso se ponga delante del texto. Este libro presenta el método V.E.R.D.A.D. para leer así. El método es el cauce, no el milagro.",

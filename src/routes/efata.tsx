@@ -23,7 +23,6 @@ export const Route = createFileRoute("/efata")({
       ...h,
       meta: [
         ...h.meta,
-        { property: "og:type", content: "book" },
         { property: "og:image:width", content: "1080" },
         { property: "og:image:height", content: "1350" },
         { property: "og:image:type", content: "image/jpeg" },

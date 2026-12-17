@@ -2,116 +2,145 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.cieloefata.com/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/canon</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/tratados</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/metodo</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/verdad</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/cuaderno</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/sello</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/palabra</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/guias</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/crisol</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/crisol/manual</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/metodo/manual</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/probad</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/nosotros</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.cieloefata.com/autor</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/lo-que-creemos</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios-y-tratados</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/podcast</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/sostener</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/camino</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/objeciones</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/buscar</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -195,6 +224,7 @@
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/un-solo-dios-tres-personas</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -284,76 +314,91 @@
   </url>
   <url>
     <loc>https://www.cieloefata.com/efata</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/efata</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/el-siervo-no-tu</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/bastate-mi-gracia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/cuando-el-cielo-se-cae</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/el-altar-del-espejo</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/de-una-misma-boca</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/portico-a-la-escritura</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/diakrisis</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/nunca-tocaras-mi-fe</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/el-paraclito-eterno</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/norma-normans-non-normata</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/callar-para-ganar</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/obras/el-mundo-pregunta-dios-responde</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/articulos</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -371,236 +416,283 @@
   </url>
   <url>
     <loc>https://www.cieloefata.com/pasajes</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculos</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/glosario</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculos/filipenses-4-13</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/mateo-6-33</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/3-juan-2</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/malaquias-3-10</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculos/jeremias-29-11</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/romanos-8-28</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/romanos-8-31</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/marcos-11-23-24</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/mateo-18-18-20</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/proverbios-18-21</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/2-timoteo-1-7</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/isaias-53-5</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/nehemias-8-8</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/preguntas/santiago-1-22-25</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/serie</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/recibir</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/privacidad</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/marcos-7-34</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/isaias-53-5</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/2-corintios-12-9</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/job-42-5</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/santiago-1-22</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/santiago-3-10</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/1-juan-4-1</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/efesios-2-8</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/lucas-24-27</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/filipenses-2-7</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/juan-3-16</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/versiculo/romanos-8-28</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/filipenses-2/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/2-pedro-1/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/santiago-1/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/apocalipsis-5/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/1-corintios-12-14/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/galatas-5/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/2-corintios-12/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/viajes-de-pablo/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/marcos-7/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/1-corintios-1-2/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/teologia-de-la-cruz/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/teologia-de-la-gloria/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.cieloefata.com/estudios/romanos-8-17/guia</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -634,36 +726,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://www.cieloefata.com/gratis</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://www.cieloefata.com/curso</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-1</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-2</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-3</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-4</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-5</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-6</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-7</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-8</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-9</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-10</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-11</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-12</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-13</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-14</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-15</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-16</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-17</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-18</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-19</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-20</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-21</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-22</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-23</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-24</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-25</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-26</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-27</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-28</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-29</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://www.cieloefata.com/curso/dia-30</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://www.cieloefata.com/curso/dia-1</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
