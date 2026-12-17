@@ -1,5 +1,8 @@
+import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PodcastSeriesJsonLd } from "@/components/json-ld";
 import datos from "@/lib/podcast-episodios.json";
+import { FEED_PATH, FEED_TITLE, FEED_URL } from "@/lib/podcast-feed";
 import { pageHead, tituloSeccion } from "@/lib/seo";
 
 /**
@@ -9,13 +12,26 @@ import { pageHead, tituloSeccion } from "@/lib/seo";
 const SPOTIFY_SHOW_URL = "";
 
 export const Route = createFileRoute("/podcast")({
-  head: () =>
-    pageHead({
+  head: () => {
+    const head = pageHead({
       path: "/podcast",
       title: tituloSeccion("Podcast Cielo Efata"),
       description:
         "Los estudios y tratados de Cielo Efata leídos en voz alta por Alejandro Sirit, en episodios de unos diez minutos, con la Reina-Valera 1960.",
-    }),
+    });
+    return {
+      ...head,
+      links: [
+        ...head.links,
+        {
+          rel: "alternate",
+          type: "application/rss+xml",
+          title: FEED_TITLE,
+          href: FEED_URL,
+        },
+      ],
+    };
+  },
   component: PodcastPage,
 });
 
@@ -32,6 +48,39 @@ function embedDe(url: string) {
   return m ? `https://open.spotify.com/embed/show/${m[1]}` : null;
 }
 
+function EnlaceFeed() {
+  const [aviso, setAviso] = useState("");
+  async function copiar() {
+    try {
+      await navigator.clipboard.writeText(FEED_URL);
+      setAviso("Enlace copiado.");
+    } catch {
+      setAviso("Copia el enlace a mano.");
+    }
+  }
+  return (
+    <div className="mt-8 border-t border-rule pt-6">
+      <p className="font-sans text-sm leading-relaxed text-ink-soft">
+        Los episodios que ya tienen audio público se distribuyen por un solo feed.
+      </p>
+      <p className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-2 font-sans text-sm">
+        <a href={FEED_PATH} className="text-link underline" type="application/rss+xml">
+          Feed RSS
+        </a>
+        <button type="button" className="text-link underline" onClick={() => void copiar()}>
+          Copiar enlace
+        </button>
+        <span className="text-ink-soft">{FEED_URL}</span>
+      </p>
+      {aviso ? (
+        <p className="mt-2 font-sans text-sm text-ink-soft" role="status">
+          {aviso}
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
 function PodcastPage() {
   const obras: { slug: string; obra: string; ref: string; url: string; revelatio: string; eps: Episodio[] }[] = [];
   for (const e of datos.episodios) {
@@ -42,6 +91,7 @@ function PodcastPage() {
   const embed = SPOTIFY_SHOW_URL ? embedDe(SPOTIFY_SHOW_URL) : null;
   return (
     <main className="mx-auto max-w-[48em] px-4 py-16 md:py-24">
+      <PodcastSeriesJsonLd />
       <p className="kicker">Podcast</p>
       <h1 className="mt-3 font-serif text-4xl leading-tight md:text-5xl">Cielo Efata, en voz alta</h1>
       <p className="mt-6 text-lg leading-relaxed">
@@ -52,6 +102,7 @@ function PodcastPage() {
       <p className="mt-4 leading-relaxed">
         Primeros episodios: {fecha(datos.lanzamiento)}. Después, lunes, miércoles y viernes.
       </p>
+      <EnlaceFeed />
 
       <section className="mt-10" aria-label="Escuchar en Spotify">
         {embed ? (

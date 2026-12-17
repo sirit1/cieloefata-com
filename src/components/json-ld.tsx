@@ -11,6 +11,7 @@ import {
   canonicalUrl,
 } from "@/lib/seo";
 import { isoCaracas } from "@/lib/calendario";
+import { podcastSeriesLd } from "@/lib/podcast-feed";
 
 function JsonLdScript({ data }: { data: unknown }) {
   return (
@@ -245,6 +246,11 @@ export function ColeccionJsonLd({
   items: EnlaceLd[];
 }) {
   return <JsonLdScript data={coleccionLd({ name, path, description, items })} />;
+}
+
+/** El programa cuyo audio público está en /podcast.xml. */
+export function PodcastSeriesJsonLd() {
+  return <JsonLdScript data={podcastSeriesLd()} />;
 }
 
 /** FAQPage: solo con las preguntas y respuestas que la página muestra. */
