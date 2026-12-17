@@ -35,6 +35,7 @@ import { Route as ObjecionesRouteImport } from './routes/objeciones'
 import { Route as PalabraRouteImport } from './routes/palabra'
 import { Route as PasajesRouteImport } from './routes/pasajes'
 import { Route as PodcastRouteImport } from './routes/podcast'
+import { Route as PodcastDotxmlRouteImport } from './routes/podcast[.]xml'
 import { Route as PrivacidadRouteImport } from './routes/privacidad'
 import { Route as ProbadRouteImport } from './routes/probad'
 import { Route as RecibirRouteImport } from './routes/recibir'
@@ -205,6 +206,11 @@ const PasajesRoute = PasajesRouteImport.update({
 const PodcastRoute = PodcastRouteImport.update({
   id: '/podcast',
   path: '/podcast',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PodcastDotxmlRoute = PodcastDotxmlRouteImport.update({
+  id: '/podcast.xml',
+  path: '/podcast.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacidadRoute = PrivacidadRouteImport.update({
@@ -441,6 +447,7 @@ export interface FileRoutesByFullPath {
   '/palabra': typeof PalabraRoute
   '/pasajes': typeof PasajesRoute
   '/podcast': typeof PodcastRoute
+  '/podcast.xml': typeof PodcastDotxmlRoute
   '/privacidad': typeof PrivacidadRoute
   '/probad': typeof ProbadRoute
   '/recibir': typeof RecibirRoute
@@ -510,6 +517,7 @@ export interface FileRoutesByTo {
   '/palabra': typeof PalabraRoute
   '/pasajes': typeof PasajesRoute
   '/podcast': typeof PodcastRoute
+  '/podcast.xml': typeof PodcastDotxmlRoute
   '/privacidad': typeof PrivacidadRoute
   '/probad': typeof ProbadRoute
   '/recibir': typeof RecibirRoute
@@ -580,6 +588,7 @@ export interface FileRoutesById {
   '/palabra': typeof PalabraRoute
   '/pasajes': typeof PasajesRoute
   '/podcast': typeof PodcastRoute
+  '/podcast.xml': typeof PodcastDotxmlRoute
   '/privacidad': typeof PrivacidadRoute
   '/probad': typeof ProbadRoute
   '/recibir': typeof RecibirRoute
@@ -651,6 +660,7 @@ export interface FileRouteTypes {
     | '/palabra'
     | '/pasajes'
     | '/podcast'
+    | '/podcast.xml'
     | '/privacidad'
     | '/probad'
     | '/recibir'
@@ -720,6 +730,7 @@ export interface FileRouteTypes {
     | '/palabra'
     | '/pasajes'
     | '/podcast'
+    | '/podcast.xml'
     | '/privacidad'
     | '/probad'
     | '/recibir'
@@ -789,6 +800,7 @@ export interface FileRouteTypes {
     | '/palabra'
     | '/pasajes'
     | '/podcast'
+    | '/podcast.xml'
     | '/privacidad'
     | '/probad'
     | '/recibir'
@@ -859,6 +871,7 @@ export interface RootRouteChildren {
   PalabraRoute: typeof PalabraRoute
   PasajesRoute: typeof PasajesRoute
   PodcastRoute: typeof PodcastRoute
+  PodcastDotxmlRoute: typeof PodcastDotxmlRoute
   PrivacidadRoute: typeof PrivacidadRoute
   ProbadRoute: typeof ProbadRoute
   RecibirRoute: typeof RecibirRoute
@@ -1083,6 +1096,13 @@ declare module '@tanstack/react-router' {
       path: '/podcast'
       fullPath: '/podcast'
       preLoaderRoute: typeof PodcastRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/podcast.xml': {
+      id: '/podcast.xml'
+      path: '/podcast.xml'
+      fullPath: '/podcast.xml'
+      preLoaderRoute: typeof PodcastDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacidad': {
@@ -1414,6 +1434,7 @@ const rootRouteChildren: RootRouteChildren = {
   PalabraRoute: PalabraRoute,
   PasajesRoute: PasajesRoute,
   PodcastRoute: PodcastRoute,
+  PodcastDotxmlRoute: PodcastDotxmlRoute,
   PrivacidadRoute: PrivacidadRoute,
   ProbadRoute: ProbadRoute,
   RecibirRoute: RecibirRoute,
