@@ -17,7 +17,8 @@ import {
   diaPorSlug,
 } from "@/lib/curso";
 import { useCurrentUserState } from "@/lib/auth/use-current-user";
-import { metaDescription, pageHead, tituloSeccion } from "@/lib/seo";
+import { ROBOTS_PUERTA, fichaDia } from "@/lib/curso/ficha";
+import { metaDescription } from "@/lib/seo";
 
 export const Route = createFileRoute("/curso/$slug")({
   loader: async ({ params }) => {
@@ -26,14 +27,15 @@ export const Route = createFileRoute("/curso/$slug")({
     const carga = await cargarLeccion({ data: dia.slug });
     return { dia, ...carga };
   },
+  headers: ({ loaderData }) => {
+    const dia = loaderData?.dia;
+    if (!dia || dia.n < 2 || !loaderData.cerrado) return undefined;
+    return { "X-Robots-Tag": ROBOTS_PUERTA };
+  },
   head: ({ loaderData }) => {
     const d = loaderData?.dia;
     if (!d) return {};
-    return pageHead({
-      path: `${CURSO_PATH}/${d.slug}`,
-      title: tituloSeccion(`Día ${d.n}: ${d.titulo} · ${CURSO_NOMBRE}`),
-      description: loaderData.descripcion,
-    });
+    return fichaDia(d, loaderData.descripcion, loaderData.cerrado);
   },
   component: DiaPage,
 });

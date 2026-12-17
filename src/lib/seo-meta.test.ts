@@ -17,6 +17,9 @@ import { fechasArticulo } from "./calendario.ts";
 import { ESTUDIOS_DRIVE, TRATADOS_DRIVE, estudioTienePack } from "./catalogo.ts";
 import { breadcrumbLd, coleccionLd } from "./datos-estructurados.ts";
 import { enlacesEstudios } from "./listados.ts";
+import { fichaDia, ROBOTS_PUERTA } from "./curso/ficha.ts";
+import { VERSICULOS } from "./versiculos.ts";
+import { VERSICULOS_CONTEXTO } from "./versiculos-contexto.ts";
 import {
   PERSONA_AUTOR,
   SITE_NAME,
@@ -29,6 +32,7 @@ import {
   destinoSinCita,
   llegadaDeHash,
   metaDescription,
+  ogTypeDe,
   pageHead,
   tituloEstudio,
   tituloSeccion,
@@ -191,19 +195,20 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
       fechasArticulo({ clase: "tratado", slug, pack: true, n: t.n }).modified,
     );
   }
+  const fechaSitemap = "2026-12-17";
   for (const obra of [...obras, ...fichas]) {
     const loc = `${SITE_ORIGIN}/obras/${obra.slug}`;
     const bloque = bloques.find((b) => b.loc === loc);
     assert.ok(bloque, loc);
-    assert.equal(bloque.lastmod, undefined);
+    assert.equal(bloque.lastmod, fechaSitemap);
   }
 
   const paraclito = bloques.find((b) => b.loc === `${SITE_ORIGIN}/obras/el-paraclito-eterno`);
   assert.ok(paraclito);
-  assert.equal(paraclito.lastmod, undefined);
+  assert.equal(paraclito.lastmod, fechaSitemap);
   const trinidad = bloques.find((b) => b.loc === `${SITE_ORIGIN}/estudios/un-solo-dios-tres-personas`);
   assert.ok(trinidad);
-  assert.equal(trinidad.lastmod, undefined);
+  assert.equal(trinidad.lastmod, fechaSitemap);
   assert.equal(locs.has(`${SITE_ORIGIN}/estudios/romanos-1`), false);
   assert.equal(locs.has(`${SITE_ORIGIN}/estudios/filipenses-2`), true);
   assert.equal(locs.has(`${SITE_ORIGIN}/tratados/isaias-53`), true);
@@ -231,28 +236,28 @@ test("el sitemap lista solo el pack validado y fecha lo que tiene fecha real", (
     assert.ok(bloque, a.slug);
     assert.equal(bloque.lastmod, a.published);
   }
-  const curso = [
-    `${SITE_ORIGIN}/gratis`,
-    `${SITE_ORIGIN}/curso`,
-    ...Array.from({ length: 30 }, (_, i) => `${SITE_ORIGIN}/curso/dia-${i + 1}`),
-  ];
-  for (const loc of curso) {
-    const bloque = bloques.find((b) => b.loc === loc);
-    assert.ok(bloque, loc);
-    const n = Number(loc.match(/dia-(\d+)$/)?.[1] ?? 0);
-    assert.equal(
-      bloque.lastmod,
-      n > 20 ? "2026-11-12" : n > 10 ? "2026-11-10" : "2026-11-04",
-    );
+  assert.equal(locs.has(`${SITE_ORIGIN}/gratis`), false);
+  assert.equal(locs.has(`${SITE_ORIGIN}/curso`), true);
+  assert.equal(locs.has(`${SITE_ORIGIN}/curso/dia-1`), true);
+  assert.equal(locs.has(`${SITE_ORIGIN}/autor`), true);
+  for (let n = 2; n <= 30; n++) {
+    assert.equal(locs.has(`${SITE_ORIGIN}/curso/dia-${n}`), false, `dia-${n}`);
   }
-  const conFecha = bloques.filter((b) => b.lastmod);
   assert.equal(
-    conFecha.length,
-    ESTUDIOS_DRIVE.length +
-      TRATADOS_DRIVE.length +
-      articulos.length +
-      tratados.filter((t) => t.soloEs).length +
-      curso.length,
+    bloques.find((b) => b.loc === `${SITE_ORIGIN}/curso`)?.lastmod,
+    "2026-11-04",
+  );
+  assert.equal(
+    bloques.find((b) => b.loc === `${SITE_ORIGIN}/curso/dia-1`)?.lastmod,
+    fechaSitemap,
+  );
+  assert.equal(
+    bloques.find((b) => b.loc === `${SITE_ORIGIN}/autor`)?.lastmod,
+    fechaSitemap,
+  );
+  assert.equal(
+    bloques.every((b) => /^\d{4}-\d{2}-\d{2}$/.test(b.lastmod ?? "")),
+    true,
   );
 });
 
@@ -556,6 +561,81 @@ test("?cita= no es otra página: la canónica la ignora y el 301 la deja en el f
   const norma = fichas.find((o) => o.slug === "norma-normans-non-normata");
   assert.match(norma?.seoDescription ?? "", /norma que norma y no es normada/);
   assert.match(norma?.seoTitle ?? "", /^Norma normans non normata:/);
+  assert.ok((norma?.seoTitle.length ?? 0) >= 50 && (norma?.seoTitle.length ?? 0) <= 60, norma?.seoTitle);
+  assert.ok(
+    (norma?.seoDescription.length ?? 0) >= 140 && (norma?.seoDescription.length ?? 0) <= 155,
+    String(norma?.seoDescription.length),
+  );
   assert.ok(norma?.puentes?.some((p) => p.href === "/versiculos/jeremias-29-11"));
   assert.ok(norma?.puentes?.some((p) => p.href === "/versiculos/filipenses-4-13"));
+});
+
+test("la puerta de los días 2 a 30 no se indexa, y /gratis canoniza el día 1", () => {
+  const puerta = fichaDia({ n: 2, slug: "dia-2", titulo: "Dios ha hablado" }, "Descripción.", true);
+  assert.equal(robotsDe(puerta), ROBOTS_PUERTA);
+  assert.equal(propDe(puerta, "og:type"), "article");
+  assert.equal(puerta.links[0]?.href, `${SITE_ORIGIN}/curso/dia-2`);
+  const ultima = fichaDia({ n: 30, slug: "dia-30", titulo: "El último" }, "Descripción.", true);
+  assert.equal(robotsDe(ultima), ROBOTS_PUERTA);
+  const dia1 = fichaDia({ n: 1, slug: "dia-1", titulo: "La puerta del sabio" }, "Descripción.", false);
+  assert.equal(robotsDe(dia1), undefined);
+  assert.equal(propDe(dia1, "og:type"), "article");
+  const alumno = fichaDia({ n: 30, slug: "dia-30", titulo: "El último" }, "Descripción.", false);
+  assert.equal(robotsDe(alumno), undefined);
+  const dia1Cerrado = fichaDia({ n: 1, slug: "dia-1", titulo: "La puerta del sabio" }, "Descripción.", true);
+  assert.equal(robotsDe(dia1Cerrado), undefined);
+
+  const gratis = pageHead({
+    path: "/gratis",
+    canonical: "/curso/dia-1",
+    title: "Lección gratis",
+    description: "El día 1, completo.",
+    exact: true,
+  });
+  assert.equal(gratis.links[0]?.href, `${SITE_ORIGIN}/curso/dia-1`);
+  assert.equal(propDe(gratis, "og:url"), `${SITE_ORIGIN}/curso/dia-1`);
+  assert.equal(propDe(gratis, "og:type"), "article");
+  assert.equal(robotsDe(gratis), undefined);
+
+  assert.equal(ogTypeDe("/"), "website");
+  assert.equal(ogTypeDe("/curso"), "website");
+  assert.equal(ogTypeDe("/estudios"), "website");
+  assert.equal(ogTypeDe("/obras"), "website");
+  assert.equal(ogTypeDe("/autor"), "website");
+  assert.equal(ogTypeDe("/estudios/2-pedro-1"), "article");
+  assert.equal(ogTypeDe("/estudios/2-pedro-1/guia"), "article");
+  assert.equal(ogTypeDe("/tratados/isaias-53"), "article");
+  assert.equal(ogTypeDe("/versiculos/jeremias-29-11"), "article");
+  assert.equal(ogTypeDe("/versiculo/isaias-53-5"), "article");
+  assert.equal(ogTypeDe("/obras/norma-normans-non-normata"), "book");
+  assert.equal(ogTypeDe("/efata"), "book");
+
+  const jer = VERSICULOS_CONTEXTO.find((v) => v.slug === "jeremias-29-11");
+  const fil = VERSICULOS_CONTEXTO.find((v) => v.slug === "filipenses-4-13");
+  const isa = VERSICULOS.find((v) => v.slug === "isaias-53-5");
+  assert.ok(jer?.seoTitle && fil?.seoTitle && isa?.seoTitle && isa.seoDescription);
+  for (const titulo of [jer.seoTitle, fil.seoTitle, isa.seoTitle]) {
+    assert.ok(titulo.length >= 50 && titulo.length <= 60, `${titulo.length} ${titulo}`);
+  }
+  for (const desc of [jer.description, fil.description, isa.seoDescription]) {
+    assert.ok(desc.length >= 140 && desc.length <= 155, `${desc.length} ${desc}`);
+    assert.match(desc, /[.!?]$/);
+  }
+  const fichaIsa = pageHead({
+    path: "/versiculo/isaias-53-5",
+    title: isa.seoTitle,
+    description: isa.seoDescription,
+    exact: true,
+  });
+  assert.equal(metaDe(fichaIsa, "description"), isa.seoDescription);
+  assert.equal(propDe(fichaIsa, "og:type"), "article");
+  const fichaNorma = pageHead({
+    path: "/obras/norma-normans-non-normata",
+    title: "Norma normans non normata: la Escritura no es normada",
+    description: fichas.find((o) => o.slug === "norma-normans-non-normata")?.seoDescription,
+    exact: true,
+  });
+  assert.equal(propDe(fichaNorma, "og:type"), "book");
+  const portada = pageHead({ path: "/", title: "Cielo Efata" });
+  assert.equal(propDe(portada, "og:type"), "website");
 });

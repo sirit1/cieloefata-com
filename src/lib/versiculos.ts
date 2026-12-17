@@ -26,6 +26,9 @@ export type Versiculo = {
   obra?: string;
   aula?: { kind: AulaKind; slug: string; title: string };
   pregunta: string;
+  /** Ficha del buscador, cuando el título visible es más largo que la SERP. */
+  seoTitle?: string;
+  seoDescription?: string;
 };
 
 export const VERSICULOS: readonly Versiculo[] = [
@@ -65,6 +68,9 @@ export const VERSICULOS: readonly Versiculo[] = [
     obra: "el-siervo-no-tu",
     aula: { kind: "tratado", slug: "isaias-53", title: "Isaías 53" },
     pregunta: "¿Qué significa «herido fue por nuestras rebeliones» en Isaías 53:5?",
+    seoTitle: "Isaías 53:5: herido por nuestras rebeliones | Cielo Efata",
+    seoDescription:
+      "Isaías 53:5, Reina-Valera 1960: el Siervo fue herido por nuestras rebeliones, no por las suyas. El hebreo châlal (Strong H2490) se lee en su capítulo.",
   },
   {
     slug: "2-corintios-12-9",

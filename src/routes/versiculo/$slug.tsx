@@ -17,10 +17,13 @@ export const Route = createFileRoute("/versiculo/$slug")({
     const v = loaderData?.v;
     return pageHead({
       path: `/versiculo/${v?.slug ?? ""}`,
-      title: tituloSeccion(v ? `${v.ref}: qué significa` : "Versículo"),
-      description: v
-        ? `${v.ref} en la Reina-Valera 1960. La palabra «${v.traduce}» en el ${v.lengua} original: ${v.translit}, Strong ${v.strong}, explicada en su capítulo.`
-        : undefined,
+      title: v?.seoTitle ?? tituloSeccion(v ? `${v.ref}: qué significa` : "Versículo"),
+      description:
+        v?.seoDescription ??
+        (v
+          ? `${v.ref} en la Reina-Valera 1960. La palabra «${v.traduce}» en el ${v.lengua} original: ${v.translit}, Strong ${v.strong}, explicada en su capítulo.`
+          : undefined),
+      exact: Boolean(v?.seoDescription),
     });
   },
   component: VersiculoPage,

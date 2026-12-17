@@ -17,7 +17,7 @@ export const Route = createFileRoute("/versiculos/$slug")({
     const v = loaderData?.v;
     return pageHead({
       path: `/versiculos/${v?.slug ?? ""}`,
-      title: v ? tituloSeccion(v.titulo) : tituloSeccion("Versículo"),
+      title: v?.seoTitle ?? (v ? tituloSeccion(v.titulo) : tituloSeccion("Versículo")),
       description: v?.description,
       exact: true,
       image: v?.og,

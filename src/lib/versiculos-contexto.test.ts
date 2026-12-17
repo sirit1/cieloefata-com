@@ -12,11 +12,23 @@ test("cada versículo: título, descripción 120–160, OG, sitemap, tratado y r
   const titulos = new Set<string>();
   for (const v of VERSICULOS_CONTEXTO) {
     assert.ok(v.titulo.startsWith(`¿Qué significa ${v.ref}?`), v.slug);
+    if (v.seoTitle) {
+      assert.ok(v.seoTitle.length >= 50 && v.seoTitle.length <= 60, `${v.slug} ${v.seoTitle.length}`);
+      assert.ok(v.seoTitle.endsWith("| Cielo Efata"), v.slug);
+    }
     if (v.slug === "filipenses-4-13") {
       assert.match(v.titulo, /Contentarse en Cristo$/);
-      assert.match(v.description, /Cielo Efata/);
+      assert.match(v.seoTitle ?? "", /contentarse en Cristo/);
       assert.match(v.description, /contentarse/);
+      assert.match(v.description, /preso/);
       assert.equal(v.description.startsWith("«"), false);
+      assert.ok(v.description.length >= 140 && v.description.length <= 155, String(v.description.length));
+    }
+    if (v.slug === "jeremias-29-11") {
+      assert.match(v.seoTitle ?? "", /desterrados/);
+      assert.match(v.description, /setenta años/);
+      assert.match(v.description, /deportados/);
+      assert.ok(v.description.length >= 140 && v.description.length <= 155, String(v.description.length));
     }
     assert.ok(!titulos.has(v.titulo));
     titulos.add(v.titulo);
