@@ -2,6 +2,8 @@ import { BtnArrow } from "@/components/motif";
 import { conVueltaCielo } from "@/lib/volver-revelatio";
 
 const INDICE = "https://revelatio.app/episodios";
+/** Felipe es un producto aparte. La puerta es la de RevelatiO; la vuelta, la portada. */
+const FELIPE = "https://revelatio.app/companero?voz=1";
 /** La portada: el helper de vuelta conserva la ruta, no el ancla. */
 const VUELTA = "/";
 
@@ -156,14 +158,23 @@ export function BannerPodcast() {
               y se escuchan en RevelatiO.
             </p>
           </div>
-          <a
-            href={conVueltaCielo(INDICE, VUELTA)}
-            rel="noopener noreferrer"
-            className="btn btn-ink"
-          >
-            Oír los episodios
-            <BtnArrow />
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href={conVueltaCielo(INDICE, VUELTA)}
+              rel="noopener noreferrer"
+              className="btn btn-ink"
+            >
+              Oír los episodios
+              <BtnArrow />
+            </a>
+            <a
+              href={conVueltaCielo(FELIPE, VUELTA)}
+              rel="noopener noreferrer"
+              className="btn btn-ghost"
+            >
+              Hablar con Felipe
+            </a>
+          </div>
         </div>
         <ol className="mt-8">
           {EPISODIOS.map((ep) => {
