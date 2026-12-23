@@ -1,5 +1,5 @@
 /**
- * Audios MP3 del Curso Experto Bíblico, días 1–30.
+ * Audios MP3 del Curso Experto Bíblico, días 1–40.
  * Cada archivo está en un Blob público (sin sufijo aleatorio).
  * Los bytes no se copian al repositorio: el reproductor pide /api/curso/audio/N
  * y esa ruta responde 307 hacia la URL de abajo, para que el elemento audio
@@ -9,7 +9,7 @@
 export const ORIGEN_AUDIO_PUBLICO =
   "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com";
 
-const ULTIMO_DIA_CON_AUDIO = 30;
+const ULTIMO_DIA_CON_AUDIO = 40;
 
 export function urlAudioLeccion(dia: number): string | null {
   if (!Number.isInteger(dia) || dia < 1 || dia > ULTIMO_DIA_CON_AUDIO)

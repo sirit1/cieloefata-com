@@ -35,6 +35,16 @@ const URLS: Record<number, string> = {
   28: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-28.mp3",
   29: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-29.mp3",
   30: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-30.mp3",
+  31: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-31.mp3",
+  32: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-32.mp3",
+  33: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-33.mp3",
+  34: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-34.mp3",
+  35: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-35.mp3",
+  36: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-36.mp3",
+  37: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-37.mp3",
+  38: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-38.mp3",
+  39: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-39.mp3",
+  40: "https://2z88gsf0bvii1lgk.public.blob.vercel-storage.com/curso/dia-40.mp3",
 };
 
 function diasPublicados(): number[] {
@@ -52,19 +62,19 @@ describe("audios de la lección", () => {
       assert.equal(rutaAudioLeccion(n), `/api/curso/audio/${n}`);
     }
     assert.equal(urlAudioLeccion(0), null);
-    assert.equal(urlAudioLeccion(31), null);
-    assert.equal(rutaAudioLeccion(31), null);
+    assert.equal(urlAudioLeccion(41), null);
+    assert.equal(rutaAudioLeccion(41), null);
   });
 
   it("responde 307 hacia el Blob y no atraviesa el archivo", async () => {
-    for (const n of [1, 10, 12, 30]) {
+    for (const n of [1, 10, 12, 30, 31, 40]) {
       const res = redirigirAudioLeccion(String(n));
       assert.equal(res.status, 307);
       assert.equal(res.headers.get("location"), URLS[n]);
       assert.equal(await res.text(), "");
     }
     assert.equal(redirigirAudioLeccion("0").status, 404);
-    assert.equal(redirigirAudioLeccion("31").status, 404);
+    assert.equal(redirigirAudioLeccion("41").status, 404);
     assert.equal(redirigirAudioLeccion("1e1").status, 404);
     assert.equal(redirigirAudioLeccion("01").status, 404);
   });
