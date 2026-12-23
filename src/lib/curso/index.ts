@@ -1,6 +1,6 @@
 /**
  * Curso Experto Bíblico · Escuela Bíblica Cielo Efata.
- * El índice público lleva el título y la cita de los días 1 a 30.
+ * El índice público lleva el título y la cita de los días 1 a 40.
  * El versículo, el párrafo de entrada y el cuerpo se cargan en el servidor.
  * Fuente: los txt de Drive (carpeta «Audios para ElevenLabs (txt)»). Texto bíblico: RVR1960.
  */
@@ -197,6 +197,66 @@ export const DIAS: DiaCurso[] = [
     "slug": "dia-30",
     "titulo": "Repaso del módulo uno: lo que hemos puesto por cimiento",
     "cita": "Lucas 6:47-48"
+  },
+  {
+    "n": 31,
+    "slug": "dia-31",
+    "titulo": "Las vocales que sostienen la letra: las vocales masoréticas en detalle",
+    "cita": "Salmos 119:18"
+  },
+  {
+    "n": 32,
+    "slug": "dia-32",
+    "titulo": "La sílaba que parte la palabra: shevá, daguésh y las reglas prometidas",
+    "cita": "Nehemías 8:8"
+  },
+  {
+    "n": 33,
+    "slug": "dia-33",
+    "titulo": "El aliento del versículo: el acento, el atnaj y la cantilación",
+    "cita": "Salmos 119:130"
+  },
+  {
+    "n": 34,
+    "slug": "dia-34",
+    "titulo": "El nombre y su casa: el sustantivo hebreo, género y número",
+    "cita": "Génesis 1:1"
+  },
+  {
+    "n": 35,
+    "slug": "dia-35",
+    "titulo": "Lo que se pega a la palabra: el artículo y las preposiciones inseparables",
+    "cita": "Génesis 1:4"
+  },
+  {
+    "n": 36,
+    "slug": "dia-36",
+    "titulo": "La cadena del sentido: el estado constructo",
+    "cita": "Salmos 33:6"
+  },
+  {
+    "n": 37,
+    "slug": "dia-37",
+    "titulo": "Los que hablan y los que poseen: pronombres independientes y sufijos en el nombre",
+    "cita": "Isaías 41:10"
+  },
+  {
+    "n": 38,
+    "slug": "dia-38",
+    "titulo": "En tu mano y sobre ti: sufijos en las preposiciones y la partícula del objeto directo",
+    "cita": "Salmos 31:15"
+  },
+  {
+    "n": 39,
+    "slug": "dia-39",
+    "titulo": "Tres letras que engendran una familia: la raíz de tres consonantes",
+    "cita": "Isaías 55:3"
+  },
+  {
+    "n": 40,
+    "slug": "dia-40",
+    "titulo": "Lo que ya ocurrió: el perfecto qal y el verbo que cuenta lo cumplido",
+    "cita": "Génesis 1:31"
   },
 ];
 

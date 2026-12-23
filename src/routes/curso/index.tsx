@@ -129,7 +129,23 @@ function CursoPage() {
         El día 1 se lee sin cuenta. Desde el día 2, la cuenta pide el nombre y el correo.
       </p>
       <ol className="casa-dias" aria-label="Días del módulo uno">
-        {DIAS.map((d) => (
+        {DIAS.filter((d) => d.n <= 30).map((d) => (
+          <li key={d.slug}>
+            <Link to="/curso/$slug" params={{ slug: d.slug }}>
+              <b>Día {d.n}</b>
+              <span>{d.titulo}</span>
+            </Link>
+          </li>
+        ))}
+      </ol>
+      <h2 id="modulo-dos" className="mt-12 text-3xl">
+        Módulo dos · Lenguas bíblicas: hebreo
+      </h2>
+      <p className="mt-4 leading-relaxed">
+        Vocales masoréticas, sílaba, acento, sustantivo, constructo, pronombres, sufijos, raíz trilítera y perfecto qal.
+      </p>
+      <ol className="casa-dias" aria-label="Días del módulo dos">
+        {DIAS.filter((d) => d.n >= 31).map((d) => (
           <li key={d.slug}>
             <Link to="/curso/$slug" params={{ slug: d.slug }}>
               <b>Día {d.n}</b>

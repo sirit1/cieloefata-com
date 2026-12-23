@@ -126,6 +126,46 @@ const APERTURA: Record<number, AperturaDia> = {
     versiculo: "Todo aquel que viene a mí, y oye mis palabras y las hace, os indicaré a quién es semejante. Semejante es al hombre que al edificar una casa, cavó y ahondó y puso el fundamento sobre la roca; y cuando vino una inundación, el río dio con ímpetu contra aquella casa, pero no la pudo mover, porque estaba fundada sobre la roca.",
     intro: "Hemos llegado al día treinta. Ayer estudiamos la oración del que estudia, y terminamos con tres verbos del Señor: pedid, buscad, llamad. Hoy cerramos el primer módulo, mirando hacia atrás para ver qué hemos edificado y para prepararte para el examen.",
   },
+  31: {
+    versiculo: "Abre mis ojos, y miraré Las maravillas de tu ley.",
+    intro: "El módulo uno ha quedado detrás de nosotros como un cimiento, no como un adorno. En el día treinta repasamos lo que habíamos puesto por base: la Palabra inspirada, el canon, el texto recibido, las primeras letras del hebreo y del griego, la hermenéutica que no inventa, y las doctrinas que la Escritura misma enseña acerca de Dios, de Cristo, del Espíritu, del hombre, del pecado y de la salvación. Al cerrar aquella lección dijimos que, presentado el examen, seguiríamos edificando. Hoy se abre el módulo dos, y el edificio que vamos a levantar es la lengua en que Dios quiso escribir la mayor parte de su Antiguo Testamento. No volvemos a enseñar el alefato como si no lo hubieras oído; el día cinco te lo dio letra por letra, y el día veinticinco te enseñó las vocales por familias y te dejó pendiente, de propósito, las reglas de las sílabas y el momento en que la qámets deja de leerse a para leerse o. Aquella promesa se cumple ahora, no en un cursillo ligero, sino con la seriedad de quien se sienta ante la Escritura como ante un doctorado: con paciencia, con precisión y con temor de Dios.",
+  },
+  32: {
+    versiculo: "Y leían en el libro de la ley de Dios claramente, y ponían el sentido, de modo que entendiesen la lectura.",
+    intro: "Ayer dimos nombre a las vocales. Aprendimos a ver la te de la qámets y la raya del pátaj, los dos puntos del tseré y el triángulo del segól, el jíreq, el jólem, el shúreq y el qibbúts, y dejamos anunciada, sin resolver del todo, la qámets que se lee o. Dijimos que esa resolución no es un presentimiento, sino una regla de sílabas. Hoy cumplimos esa promesa. Si el día treinta y uno nos enseñó a nombrar los signos que sostienen la letra, el día de hoy nos enseña a partir la palabra en las unidades de sonido que el oído hebreo realmente pronuncia, para que dejes de adivinar la pronunciación y empieces a leer con criterio.",
+  },
+  33: {
+    versiculo: "La exposición de tus palabras alumbra; Hace entender a los simples.",
+    intro: "Ayer partimos la palabra. Aprendimos a reconocer la sílaba abierta y la cerrada, a no adivinar la shevá, a no confundir los dos daguésh, y a leer kol con o cuando la regla lo pide. Hoy subimos un peldaño. No basta partir la palabra; hay que oír cómo las palabras se agrupan en el versículo. Los masoretas no solo puntualizaron las vocales: añadieron un sistema de acentos, los teameím, que sirven a un tiempo para marcar la sílaba tónica, para dividir el versículo en sus miembros de sentido, y para la cantilación, es decir, para el modo en que el texto se cantaba en la lectura pública. El día cinco te lo anunció en una frase. El día veinticinco te mostró el atnaj en Génesis quince, seis, separando lo que hizo Abram de lo que hizo Dios. Hoy vamos a caminar, acento a acento, el primer párrafo de la Biblia.",
+  },
+  34: {
+    versiculo: "En el principio creó Dios los cielos y la tierra.",
+    intro: "Tres días llevamos oyendo el primer versículo de la Biblia, y todavía no lo hemos agotado, ni lo agotaremos. Anteayer lo leímos vocal por vocal. Ayer, con sus pausas, y el atnaj nos detuvo bajo Elohím. Hoy entramos en la casa del nombre: el sustantivo hebreo, su género y su número. El eje sigue siendo Génesis uno, uno, y tres palabras de ese versículo nos bastan para una lección entera: Elohím, Dios; shamáyim, los cielos; érets, la tierra. No porque el hebreo se reduzca a tres ejemplos, sino porque, si aprendes a mirar estas tres con exactitud, habrás aprendido el modo en que esta lengua piensa el nombre, y habrás sido guardado, al mismo tiempo, de un peligro que el día cinco ya te señaló: el de convertir las letras y las formas en una especulación que la Escritura no enseña.",
+  },
+  35: {
+    versiculo: "Y vio Dios que la luz era buena; y separó Dios la luz de las tinieblas.",
+    intro: "Ayer entramos en la casa del nombre: el género, el singular, el dual, el plural, y aquellas tres palabras de Génesis uno, uno, Elohím, shamáyim y érets, oídas con más exactitud. Hoy nos ocupamos de lo que se pega a esa casa por fuera, las piezas pequeñas que el oído español casi no ve y que el hebreo no suelta. El artículo determinado, las preposiciones que se unen al nombre —be, le, ke—, y la conjunción vav, que sostiene el relato como un clavo de oro sostiene un dintel. Sin ellas, el versículo se deshace. Con ellas, el versículo anda.",
+  },
+  36: {
+    versiculo: "Por la palabra de Jehová fueron hechos los cielos, Y todo el ejército de ellos por el aliento de su boca.",
+    intro: "Ayer aprendimos lo que se pega al frente de la palabra: el artículo, las preposiciones inseparables y la vav. Hoy aprendemos lo que se pega, no por delante, sino por el costado, nombre con nombre, en una cadena que el hebreo no suelta y que el español, a menudo, traduce con un de. El temario llama a esta lección la cadena del sentido, y no es un adorno de título. En el hebreo bíblico, el peso teológico de una frase está, muchísimas veces, no en un adjetivo brillantemente elegido, sino en dos nombres unidos de tal modo que el segundo dice de quién o de qué es el primero. Romper esa cadena es, con frecuencia, romper el sentido.",
+  },
+  37: {
+    versiculo: "No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia.",
+    intro: "Ayer aprendimos a no romper la cadena del nombre con el nombre: el estado constructo, rúaj Elohím, debar YHWH, ish Elohím, y el Salmo treinta y tres, seis, bidvar YHWH y verúaj piv. Hoy aprendemos otra unión, no menos teológica y no menos frecuente: la del que habla y la del que posee. El hebreo tiene pronombres que se tienen en pie por sí, como un yo o un tú que ocupan su propio lugar en la frase, y tiene sufijos que se pegan al final del nombre, y que dicen de quién es esa cosa, o a quién pertenece esa relación. El temario llama a esta lección los que hablan y los que poseen, y el título no es un adorno. En la Escritura, el yo más grave no es el del hombre que se afirma, sino el de Dios que se nombra, y el tuyo más santo no es el del que reclama un derecho, sino el del que es llamado, poseído y guardado.",
+  },
+  38: {
+    versiculo: "En tu mano están mis tiempos; Líbrame de la mano de mis enemigos y de mis perseguidores.",
+    intro: "Ayer oímos el yo que se tiene en pie y el tuyo que se pega al nombre: aní, Eloheykha, tsidqí, el Shemá, y la voz de Dios que dice _No temas, porque yo estoy contigo_. En ese mismo versículo había, ya, una pieza que dejamos anunciada: immkha, contigo, una preposición con sufijo. Hoy esa pieza pasa al centro, junto con otra que conoces desde Génesis uno, uno, y que el día treinta y uno y el treinta y cinco te presentaron sin agotarla: la partícula et, {H853}, la que señala el complemento directo definido y que, las más de las veces, el español no traduce con una palabra llena.",
+  },
+  39: {
+    versiculo: "Inclinad vuestro oído, y venid a mí; oíd, y vivirá vuestra alma; y haré con vosotros pacto eterno, las misericordias firmes a David.",
+    intro: "Ayer cerramos el recorrido por lo que rodea al nombre y lo enlaza dentro de la cláusula hebrea: las preposiciones con sufijo, que colocan la vida del creyente en la mano de Dios y bajo su amparo, y la partícula et, que señala sin ruido el objeto definido sobre el cual cae la acción del verbo. Con esa lección terminamos la primera gran sección del módulo dos: la fonología masorética y el sistema nominal. Hoy cruzamos un umbral decisivo. Antes de entrar mañana en la conjugación del verbo, necesitamos mirar el corazón mismo del léxico hebreo: la raíz de tres consonantes.",
+  },
+  40: {
+    versiculo: "Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fue la tarde y la mañana el día sexto.",
+    intro: "Ayer entramos en el taller más íntimo de la lengua hebrea y aprendimos a ver el shóresh, la raíz de tres consonantes que engendra familias enteras de palabras, junto con la disciplina indispensable de no caer en la falacia etimológica. Hoy damos el paso que esa raíz estaba pidiendo a gritos: entramos en el verbo hebreo. Si los nombres nombran las cosas y las personas, el verbo es el músculo que mueve la historia de la redención. Desde la primera línea de la Escritura, Dios no se presenta como una idea inmóvil ni como un principio abstracto, sino como el Dios vivo que actúa, crea, habla, mira, llama, promete, juzga y salva.",
+  },
 };
 
 export function aperturaDia(n: number): AperturaDia | null {

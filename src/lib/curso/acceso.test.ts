@@ -19,20 +19,23 @@ import {
 const PROHIBIDO = /lecciones abiertas|lecciones disponibles|30 lecciones|treinta lecciones|diez lecciones/i;
 
 describe("acceso al curso", () => {
-  it("deja el día 1 abierto y pide cuenta del 2 al 30", () => {
-    assert.equal(DIAS.length, 30);
+  it("deja el día 1 abierto y pide cuenta del 2 al 40", () => {
+    assert.equal(DIAS.length, 40);
     assert.deepEqual(
       DIAS.map((d) => d.n),
-      Array.from({ length: 30 }, (_, i) => i + 1),
+      Array.from({ length: 40 }, (_, i) => i + 1),
     );
     assert.equal(leccionRequiereInscripcion(1), false);
     assert.equal(leccionRequiereInscripcion(2), true);
     assert.equal(leccionRequiereInscripcion(11), true);
     assert.equal(leccionRequiereInscripcion(30), true);
+    assert.equal(leccionRequiereInscripcion(31), true);
+    assert.equal(leccionRequiereInscripcion(40), true);
     assert.equal(leccionCerradaPara(1, true, null), false);
     assert.equal(leccionCerradaPara(2, true, null), true);
     assert.equal(leccionCerradaPara(11, true, null), true);
     assert.equal(leccionCerradaPara(30, true, null), true);
+    assert.equal(leccionCerradaPara(40, true, null), true);
     assert.equal(leccionCerradaPara(30, true, { name: "Ana", email: "ana@iglesia.org" }), false);
     assert.equal(leccionCerradaPara(2, true, { name: "", email: "ana@iglesia.org" }), true);
     assert.equal(leccionCerradaPara(2, true, { name: "Ana", email: "" }), true);
