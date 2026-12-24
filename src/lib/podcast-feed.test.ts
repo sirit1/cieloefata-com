@@ -40,7 +40,7 @@ test("el XML está bien formado y cumple el contrato del feed", () => {
 
   const items = xml.split("<item>").slice(1);
   assert.equal(items.length, EPISODIOS.length);
-  assert.equal(items.length, 14);
+  assert.equal(items.length, 30);
 
   for (const ep of EPISODIOS) {
     assert.ok(xml.includes(`<title>${xmlEscape(ep.titulo)}</title>`), ep.titulo);
@@ -70,8 +70,25 @@ test("el XML está bien formado y cumple el contrato del feed", () => {
   assert.equal(suelto.includes("<"), true);
 
   const primero = episodiosPorFecha()[0];
-  assert.equal(primero.titulo, "Pánico profético versus escatología bíblica");
-  assert.match(xml, new RegExp(`<item>\\s*<title>${primero.titulo}</title>`));
+  assert.equal(primero.titulo, "El dilema de la restitución: el gran cierre de Job");
+  assert.match(xml, new RegExp(`<item>\\s*<title>${xmlEscape(primero.titulo)}</title>`));
+  assert.equal(xml.includes("Muestra. La puerta del sabio"), true);
+  assert.equal(xml.includes("job-dilema-de-la-restitucion"), true);
+  assert.equal(xml.includes("job-behemot-y-leviatan"), true);
+  assert.equal(xml.includes("job-prologo-celestial"), true);
+  assert.equal(xml.includes("job-yo-se-que-mi-redentor-vive"), true);
+  assert.equal(xml.includes("job-cuando-dios-no-da-explicaciones"), true);
+  assert.equal(xml.includes("job-soberania-o-crisol"), true);
+  assert.equal(xml.includes("las-fronteras-del-canon"), true);
+  assert.equal(xml.includes("daniel-enoc-y-el-hijo-del-hombre"), true);
+  assert.equal(xml.includes("por-que-se-excluyeron-los-libros-apocrifos"), true);
+  assert.equal(xml.includes("las-setenta-semanas-de-daniel-a-debate"), true);
+  assert.equal(xml.includes("mapa-teologico-de-las-epistolas-paulinas"), true);
+  assert.equal(xml.includes("te-quieren-o-solo-te-necesitan"), true);
+  assert.equal(xml.includes("confias-en-el-texto-que-tienes"), true);
+  assert.equal(xml.includes("traducciones-new-age-que-diluyen-la-teologia"), true);
+  assert.equal(xml.includes("predicar-el-texto-o-cuidar-el-cristal"), true);
+  assert.equal(xml.includes("dios-no-es-dios-de-confusion"), true);
 
   const parsed = spawnSync(
     "python3",
