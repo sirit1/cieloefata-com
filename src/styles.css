@@ -1171,3 +1171,39 @@ button.term {
     scroll-padding-top: 8.4rem;
   }
 }
+
+/*
+ * El título del reproductor de Spotify no se parte: a 352 px pide unos 880 px
+ * y el compacto de 152 px unos 560 px. En escritorio el reproductor es más
+ * ancho que la columna. Por debajo de 960 px se usa el compacto y, si la
+ * columna es más estrecha que 560 px, se reduce para que el título quepa entero.
+ */
+/* 100cqi no puede medirse en el mismo elemento que declara container-type. */
+.spotify-player-shell {
+  container-type: inline-size;
+}
+
+.spotify-player {
+  height: calc(152px * min(1, 100cqi / 560px));
+  overflow: hidden;
+}
+
+.spotify-player iframe {
+  width: max(100%, 560px);
+  height: 152px;
+  transform: scale(min(1, 100cqi / 560px));
+  transform-origin: top left;
+  border-radius: 0.75rem;
+}
+
+@media (min-width: 960px) {
+  .spotify-player {
+    height: 352px;
+  }
+
+  .spotify-player iframe {
+    width: 100%;
+    height: 352px;
+    transform: none;
+  }
+}

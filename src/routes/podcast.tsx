@@ -103,20 +103,19 @@ function PodcastPage() {
         <EnlaceFeed />
       </div>
 
-      {/* El reproductor de 352 px pide unos 880 px para el título entero.
-          La columna de lectura se queda en 48 em; el reproductor puede ser más ancho.
-          Por debajo de 960 px el compacto de 152 px deja leer más del título. */}
-      <section className="mx-auto mt-10 w-full max-w-[920px] px-4" aria-label="Escuchar en Spotify">
+      <section className="spotify-player-shell mx-auto mt-10 w-full max-w-[920px] px-4" aria-label="Escuchar en Spotify">
         {embed ? (
-          <iframe
-            title="Podcast Cielo Efata en Spotify"
-            src={embed}
-            width="100%"
-            height="352"
-            loading="lazy"
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            className="h-[152px] w-full rounded-xl border-0 min-[960px]:h-[352px]"
-          />
+          <div className="spotify-player">
+            <iframe
+              title="Podcast Cielo Efata en Spotify"
+              src={embed}
+              width="100%"
+              height="352"
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              className="border-0"
+            />
+          </div>
         ) : (
           <p className="rounded-md border border-rule p-4 font-sans text-sm text-ink-soft">
             <strong className="text-ink">Próximamente en Spotify.</strong> El reproductor aparecerá aquí
