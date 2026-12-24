@@ -18,8 +18,74 @@ type Episodio = {
   sinopsis?: string;
 };
 
-/** Catálogo de RevelatiO en la portada, comprobado el 24 de diciembre de 2026. Veintitrés episodios. */
+/** Catálogo de RevelatiO en la portada, comprobado el 24 de diciembre de 2026. Veintinueve episodios. */
 const EPISODIOS: readonly Episodio[] = [
+  {
+    n: 29,
+    titulo: "El dilema de la restitución: el gran cierre de Job",
+    url: "https://revelatio.app/episodios/job-dilema-de-la-restitucion",
+    duracion: "24:42",
+    publicado: "24 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/job-dilema-de-la-restitucion.jpg",
+    spotify: "https://open.spotify.com/show/2cIrJz5APEEmPyT5IuupV7",
+    sinopsis:
+      "El cierre pregunta qué significa la restitución de Job. La conversación rechaza que Dios le esté pagando una deuda, y presenta el doble como gracia y como la presencia de Dios, que es más que una explicación.",
+  },
+  {
+    n: 28,
+    titulo: "Behemot y Leviatán: el debate ante el torbellino",
+    url: "https://revelatio.app/episodios/job-behemot-y-leviatan",
+    duracion: "21:56",
+    publicado: "24 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/job-behemot-y-leviatan.jpg",
+    spotify: "https://open.spotify.com/show/2cIrJz5APEEmPyT5IuupV7",
+    sinopsis:
+      "Desde la imagen de una barca dentro de un huracán, la conversación llega a los capítulos 40 y 41, donde Dios responde desde el torbellino y habla de Behemot y Leviatán. El debate deja el misterio abierto y afirma que el sufrimiento no escapa del gobierno de Dios.",
+  },
+  {
+    n: 27,
+    titulo: "El prólogo celestial de Job",
+    url: "https://revelatio.app/episodios/job-prologo-celestial",
+    duracion: "14:14",
+    publicado: "24 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/job-prologo-celestial.jpg",
+    spotify: "https://open.spotify.com/show/2cIrJz5APEEmPyT5IuupV7",
+    sinopsis:
+      "El debate entra en los capítulos 1 y 2, el prólogo celestial. Una voz lee esa escena como demostración de la soberanía de Dios, que pone límites al mal. La otra la lee como la vindicación del carácter de Dios frente a la acusación de que nadie lo ama sin interés.",
+  },
+  {
+    n: 26,
+    titulo: "Yo sé que mi Redentor vive: Job y el cuidado del que sufre",
+    url: "https://revelatio.app/episodios/job-yo-se-que-mi-redentor-vive",
+    duracion: "19:47",
+    publicado: "24 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/job-yo-se-que-mi-redentor-vive.jpg",
+    spotify: "https://open.spotify.com/show/2cIrJz5APEEmPyT5IuupV7",
+    sinopsis:
+      "La conversación pregunta cómo acompañar al que sufre. Una voz sostiene que el clamor de Job por un goel, un redentor, halla su respuesta en Cristo, el Siervo sufriente. La otra advierte que apresurar esa respuesta puede repetir el error de los amigos, y defiende los siete días de silencio (Job 2:13) y el derecho al lamento. Concluyen que la verdad de la cruz y la compasión que se sienta en el polvo deben ir juntas.",
+  },
+  {
+    n: 25,
+    titulo: "Cuando Dios no da explicaciones: el misterio de Job",
+    url: "https://revelatio.app/episodios/job-cuando-dios-no-da-explicaciones",
+    duracion: "20:14",
+    publicado: "24 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/job-cuando-dios-no-da-explicaciones.jpg",
+    spotify: "https://open.spotify.com/show/2cIrJz5APEEmPyT5IuupV7",
+    sinopsis:
+      "El debate recorre los capítulos 3 al 42: la teología de la retribución de Elifaz, Bildad y Zofar, el lamento de Job y su clamor por un mediador, los discursos de Eliú y la respuesta de Dios desde el torbellino. Una voz lee el libro como un proceso pedagógico que culmina en la intercesión de Job por sus amigos; la otra, como el derrumbe de toda teología humana ante la majestad de Dios. Las dos rechazan la idea de un Dios «máquina expendedora».",
+  },
+  {
+    n: 24,
+    titulo: "¿Soberanía o crisol? El evangelio acomodado frente a Job",
+    url: "https://revelatio.app/episodios/job-soberania-o-crisol",
+    duracion: "17:22",
+    publicado: "24 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/job-soberania-o-crisol.jpg",
+    spotify: "https://open.spotify.com/show/2cIrJz5APEEmPyT5IuupV7",
+    sinopsis:
+      "Dos voces debaten si el sufrimiento de Job es ante todo una demostración de la soberanía de Dios, que llama a adorar sin exigir explicaciones, o un crisol de disciplina paternal que refina la fe. En el camino aparecen el silencio de Dios, la Palabra atesorada más que el pan (Job 23:12) y la cruz. Ambas coinciden en rechazar la fe condicionada que solo ama a Dios mientras Él da.",
+  },
   {
     n: 23,
     titulo: "Dios no es Dios de confusión",
