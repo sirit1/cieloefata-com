@@ -1,7 +1,7 @@
 /**
  * Feed RSS 2.0 del podcast Cielo Efata.
  *
- * Fuentes de audio, comprobadas el 17 de diciembre de 2026:
+ * Fuentes de audio, comprobadas el 24 de diciembre de 2026:
  * - «Para oír» no publica MP3. Cada episodio de revelatio.app/episodios
  *   enlaza un M4A público (HTTP 200, audio/mp4, Content-Length real).
  *   La duración sale del átomo mvhd.
@@ -25,7 +25,7 @@ export const SHOW_URL = "https://www.cieloefata.com/podcast";
 export const OWNER_EMAIL = "info@xtrametrik.com";
 
 /** Fecha de armado del feed. Caracas, sin horario de verano. */
-export const FEED_LAST_BUILD = "Thu, 17 Dec 2026 12:00:00 -0400";
+export const FEED_LAST_BUILD = "Thu, 24 Dec 2026 12:00:00 -0400";
 
 const CTA =
   "La primera lección del Curso Experto Bíblico está abierta, sin cuenta, en https://www.cieloefata.com/curso/dia-1.";
@@ -56,6 +56,71 @@ const AUDIO = "https://revelatio.app/audio/episodios";
 const PAGINA = "https://revelatio.app/episodios";
 
 export const EPISODIOS: readonly EpisodioFeed[] = [
+  {
+    id: "tag:cieloefata.com,2026:episodio:dios-no-es-dios-de-confusion",
+    titulo: "Dios no es Dios de confusión",
+    texto: "Traza la línea entre la obra genuina del Espíritu y el espectáculo emocional o la manipulación humana, anclada en 1 Corintios 14:33: «Dios no es Dios de confusión, sino de paz». El fruto del Espíritu incluye el dominio propio, y la prueba es hacia dónde apunta un ministerio: a Cristo o al líder.",
+    enlace: `${PAGINA}/dios-no-es-dios-de-confusion`,
+    audio: `${AUDIO}/dios-no-es-dios-de-confusion.m4a`,
+    bytes: 15401741,
+    segundos: 1213,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-19",
+    hora: 8,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:predicar-el-texto-o-cuidar-el-cristal",
+    titulo: "¿Predicar el texto o cuidar el cristal?",
+    texto: "Examina la tentación de suavizar la Escritura para no herir, y defiende una predicación fiel aunque incomode. Queda la palabra pastoral de sembrar el evangelio de Dios con el texto fiel y dejar en Él el crecimiento.",
+    enlace: `${PAGINA}/predicar-el-texto-o-cuidar-el-cristal`,
+    audio: `${AUDIO}/predicar-el-texto-o-cuidar-el-cristal.m4a`,
+    bytes: 10688619,
+    segundos: 848,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-11",
+    hora: 12,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:traducciones-new-age-que-diluyen-la-teologia",
+    titulo: "Traducciones new age que diluyen la teología",
+    texto: "Hay traducciones que cambian el peso de las palabras y dejan la teología más blanda de lo que el texto dijo. Esta conversación distingue ese suavizado de una traducción fiel.",
+    enlace: `${PAGINA}/traducciones-new-age-que-diluyen-la-teologia`,
+    audio: `${AUDIO}/traducciones-new-age-que-diluyen-la-teologia.m4a`,
+    bytes: 8496663,
+    segundos: 675,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-11",
+    hora: 12,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:confias-en-el-texto-que-tienes",
+    titulo: "¿Confías en el texto que tienes?",
+    texto: "Recorre el camino desde el texto masorético y los manuscritos griegos hasta la traducción moderna, y pregunta si el texto que se abre en casa es el que fue entregado.",
+    enlace: `${PAGINA}/confias-en-el-texto-que-tienes`,
+    audio: `${AUDIO}/confias-en-el-texto-que-tienes.m4a`,
+    bytes: 9676191,
+    segundos: 772,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-11",
+    hora: 12,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:te-quieren-o-solo-te-necesitan",
+    titulo: "¿Te quieren o solo te necesitan?",
+    texto: "Hay un amor que cobra cada favor y otro, el ágape, que busca el bien del otro sin esperar pago. Amar así no obliga a soportar la manipulación, porque Proverbios 4:23 manda guardar el corazón. El modelo es Cristo.",
+    enlace: `${PAGINA}/te-quieren-o-solo-te-necesitan`,
+    audio: `${AUDIO}/te-quieren-o-solo-te-necesitan.m4a`,
+    bytes: 14309063,
+    segundos: 1143,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-11",
+    hora: 12,
+    tipo: "full",
+  },
   {
     id: "tag:cieloefata.com,2026:episodio:panico-profetico-versus-escatologia-biblica",
     titulo: "Pánico profético versus escatología bíblica",
@@ -106,6 +171,71 @@ export const EPISODIOS: readonly EpisodioFeed[] = [
     mime: "audio/x-m4a",
     publicado: "2026-12-07",
     hora: 8,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:mapa-teologico-de-las-epistolas-paulinas",
+    titulo: "Mapa teológico de las epístolas paulinas",
+    texto: "Recorre las cartas de Pablo y presenta la gracia como centro de su mensaje (Efesios 2:8). El mapa apunta a la obra de Cristo.",
+    enlace: `${PAGINA}/mapa-teologico-de-las-epistolas-paulinas`,
+    audio: `${AUDIO}/mapa-teologico-de-las-epistolas-paulinas.m4a`,
+    bytes: 15646889,
+    segundos: 1250,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-07",
+    hora: 8,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:las-setenta-semanas-de-daniel-a-debate",
+    titulo: "Las setenta semanas de Daniel a debate",
+    texto: "Sobre Daniel 9, una postura lee las setenta semanas como calendario literal y deja futura la semana setenta para Israel. La otra ve en Daniel 9:24 un cumplimiento unificado en Cristo. El debate advierte contra la especulación basada en el miedo.",
+    enlace: `${PAGINA}/las-setenta-semanas-de-daniel-a-debate`,
+    audio: `${AUDIO}/las-setenta-semanas-de-daniel-a-debate.m4a`,
+    bytes: 21195115,
+    segundos: 1686,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-05",
+    hora: 12,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:por-que-se-excluyeron-los-libros-apocrifos",
+    titulo: "Por qué se excluyeron los libros apócrifos",
+    texto: "A partir de textos como 1 Enoc, el debate pregunta por qué esos libros no están en la Biblia de hoy. Una voz apela al canon hebreo y a los criterios de canonicidad; la otra subraya que Judas cita a Enoc como profecía. Reconocer la complejidad del proceso no amenaza la fe.",
+    enlace: `${PAGINA}/por-que-se-excluyeron-los-libros-apocrifos`,
+    audio: `${AUDIO}/por-que-se-excluyeron-los-libros-apocrifos.m4a`,
+    bytes: 16830909,
+    segundos: 1338,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-05",
+    hora: 12,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:daniel-enoc-y-el-hijo-del-hombre",
+    titulo: "Daniel, Enoc y el Hijo del Hombre",
+    texto: "Pregunta si la apocalíptica de Daniel se distingue por su sobriedad y su confianza en la soberanía de Dios sobre la historia, o si es inseparable de escritos como 1 Enoc. El Hijo del hombre de Daniel 7 es el título que Jesús se aplicó a sí mismo.",
+    enlace: `${PAGINA}/daniel-enoc-y-el-hijo-del-hombre`,
+    audio: `${AUDIO}/daniel-enoc-y-el-hijo-del-hombre.m4a`,
+    bytes: 29431268,
+    segundos: 1279,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-05",
+    hora: 12,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:las-fronteras-del-canon",
+    titulo: "Las fronteras del canon",
+    texto: "Recorre cómo se formó la frontera de los 66 libros: el canon hebreo, la cita de Enoc en Judas y los criterios con que la iglesia reconoció los escritos apostólicos. Explorar esos bordes muestra cómo la iglesia discernió la voz de su Creador. Sola Scriptura sigue siendo la regla de la fe.",
+    enlace: `${PAGINA}/las-fronteras-del-canon`,
+    audio: `${AUDIO}/episodio-10-es.m4a`,
+    bytes: 31575881,
+    segundos: 1364,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-05",
+    hora: 9,
     tipo: "full",
   },
   {
