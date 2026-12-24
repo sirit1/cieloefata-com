@@ -1181,9 +1181,12 @@ button.term {
 /* 100cqi no puede medirse en el mismo elemento que declara container-type. */
 .spotify-player-shell {
   container-type: inline-size;
+  overflow-x: clip;
 }
 
 .spotify-player {
+  width: 100%;
+  max-width: 100%;
   height: calc(152px * min(1, 100cqi / 560px));
   overflow: hidden;
 }

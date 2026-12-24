@@ -94,7 +94,7 @@ export function SiteHeader() {
           onClick={() => setOpen(false)}
         >
           <Seal variant="onNavy" size={44} priority className="h-11 w-11 shrink-0" />
-          <span className="wordmark text-base leading-none whitespace-nowrap lg:max-xl:hidden" aria-hidden>Cielo Efata</span>
+          <span className="wordmark text-base leading-none whitespace-nowrap max-[430px]:hidden lg:max-xl:hidden" aria-hidden>Cielo Efata</span>
         </Link>
         <nav
           className="ml-auto hidden min-w-0 flex-1 items-center justify-end gap-0.5 lg:flex"
