@@ -5,11 +5,8 @@ import datos from "@/lib/podcast-episodios.json";
 import { FEED_PATH, FEED_TITLE, FEED_URL } from "@/lib/podcast-feed";
 import { pageHead, tituloSeccion } from "@/lib/seo";
 
-/**
- * Enlace del programa en Spotify (open.spotify.com/show/…). Pendiente: se pega aquí cuando exista
- * y la página muestra el reproductor. Mientras esté vacío, no se carga nada de Spotify.
- */
-const SPOTIFY_SHOW_URL = "";
+/** Programa Podcast Cielo Efata en Spotify. Con esta URL la página muestra el reproductor. */
+const SPOTIFY_SHOW_URL = "https://open.spotify.com/show/4B879RRjewhlGt3gjiPIpK";
 
 export const Route = createFileRoute("/podcast")({
   head: () => {
