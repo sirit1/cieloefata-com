@@ -18,8 +18,30 @@ type Episodio = {
   sinopsis?: string;
 };
 
-/** Catálogo de RevelatiO en la portada, comprobado el 24 de diciembre de 2026. Veintinueve episodios. */
+/** Catálogo de RevelatiO en la portada, comprobado el 1 de enero de 2027. Treinta y un episodios. */
 const EPISODIOS: readonly Episodio[] = [
+  {
+    n: 31,
+    titulo: "La trampa de decretar en Año Nuevo",
+    url: "https://revelatio.app/episodios/la-trampa-de-decretar-en-ano-nuevo",
+    duracion: "22:44",
+    publicado: "1 de enero de 2027",
+    arte: "https://revelatio.app/img/episodios/la-trampa-de-decretar-en-ano-nuevo.jpg",
+    spotify: "https://open.spotify.com/episode/389THeogt79vwWooKEQXOW",
+    sinopsis:
+      "Dos voces debaten los decretos y rituales cristianos de fin de año frente a la fidelidad bíblica: a partir de Mateo 7:7, explican que pedir a Dios exige someterse a su voluntad, reconocer el pecado, arrepentirse y perseverar.",
+  },
+  {
+    n: 30,
+    titulo: "Gracia barata o santidad innegociable",
+    url: "https://revelatio.app/episodios/gracia-barata-o-santidad-innegociable",
+    duracion: "17:55",
+    publicado: "29 de diciembre de 2026",
+    arte: "https://revelatio.app/img/episodios/gracia-barata-o-santidad-innegociable.jpg",
+    spotify: "https://open.spotify.com/episode/6X76f7QuHZT37I9y9aD5kZ",
+    sinopsis:
+      "Ante la desinformación y el relativismo moral, dos voces discuten si la gracia de Dios tolera la fragilidad humana o transforma al creyente para vivir en santidad, y cierran con siete pasos prácticos centrados en la Escritura, la oración, congregarse y mirar a Cristo.",
+  },
   {
     n: 29,
     titulo: "El dilema de la restitución: el gran cierre de Job",

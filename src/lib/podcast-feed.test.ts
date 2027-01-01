@@ -40,7 +40,7 @@ test("el XML está bien formado y cumple el contrato del feed", () => {
 
   const items = xml.split("<item>").slice(1);
   assert.equal(items.length, EPISODIOS.length);
-  assert.equal(items.length, 30);
+  assert.equal(items.length, 32);
 
   for (const ep of EPISODIOS) {
     assert.ok(xml.includes(`<title>${xmlEscape(ep.titulo)}</title>`), ep.titulo);
@@ -70,9 +70,11 @@ test("el XML está bien formado y cumple el contrato del feed", () => {
   assert.equal(suelto.includes("<"), true);
 
   const primero = episodiosPorFecha()[0];
-  assert.equal(primero.titulo, "El dilema de la restitución: el gran cierre de Job");
+  assert.equal(primero.titulo, "La trampa de decretar en Año Nuevo");
   assert.match(xml, new RegExp(`<item>\\s*<title>${xmlEscape(primero.titulo)}</title>`));
   assert.equal(xml.includes("Muestra. La puerta del sabio"), true);
+  assert.equal(xml.includes("la-trampa-de-decretar-en-ano-nuevo"), true);
+  assert.equal(xml.includes("gracia-barata-o-santidad-innegociable"), true);
   assert.equal(xml.includes("job-dilema-de-la-restitucion"), true);
   assert.equal(xml.includes("job-behemot-y-leviatan"), true);
   assert.equal(xml.includes("job-prologo-celestial"), true);
@@ -105,8 +107,12 @@ test("el XML está bien formado y cumple el contrato del feed", () => {
 test("las fechas RFC 2822 caen en el día de Caracas", () => {
   assert.equal(pubDateRfc2822("2026-12-07", 11), "Mon, 07 Dec 2026 11:00:00 -0400");
   assert.equal(pubDateRfc2822("2026-12-17", 12), "Thu, 17 Dec 2026 12:00:00 -0400");
+  assert.equal(pubDateRfc2822("2026-12-29", 8), "Tue, 29 Dec 2026 08:00:00 -0400");
+  assert.equal(pubDateRfc2822("2027-01-01", 8), "Fri, 01 Jan 2027 08:00:00 -0400");
   assert.equal(duracionItunes(4332), "01:12:12");
   assert.equal(duracionItunes(640), "00:10:40");
+  assert.equal(duracionItunes(1075), "00:17:55");
+  assert.equal(duracionItunes(1364), "00:22:44");
 });
 
 test("el feed se anuncia a sí mismo", () => {
