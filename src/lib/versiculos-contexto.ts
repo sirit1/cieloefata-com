@@ -187,6 +187,10 @@ export const VERSICULOS_CONTEXTO: readonly VersiculoContexto[] = [
     ],
     tratado: { slug: "el-pensamiento-que-no-era-tuyo", title: "El pensamiento que no era tuyo" },
     relacionados: [
+      {
+        href: "/articulos/jeremias-29-11-significado-en-su-contexto",
+        label: "Jeremías 29:11: su significado real en el contexto de la carta a los desterrados",
+      },
       { href: "/tratados/para-bien", label: "Tratado «Para bien» (Romanos 8:28)" },
       { href: "/tratados/las-ventanas-de-los-cielos", label: "Tratado «Las ventanas de los cielos» (Malaquías 3:10)" },
       { href: "/objeciones", label: "Otros versículos que se citan solos" },

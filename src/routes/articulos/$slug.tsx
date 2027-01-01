@@ -1,9 +1,14 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArticleJsonLd } from "@/components/json-ld";
+import { ArticleJsonLd, FaqJsonLd } from "@/components/json-ld";
 import { Prosa } from "@/components/prosa";
 import { Volver } from "@/components/volver";
 import { articuloBySlug } from "@/lib/articulos";
+import { faqLd } from "@/lib/datos-estructurados";
 import { pageHead } from "@/lib/seo";
+
+function textoFaq(texto: string) {
+  return texto.replace(/\*([^*]+)\*/g, "$1");
+}
 
 export const Route = createFileRoute("/articulos/$slug")({
   component: ArticuloPage,
@@ -40,6 +45,9 @@ function ArticuloPage() {
         published={a.published}
         modified={a.published}
       />
+      {a.faq?.length ? (
+        <FaqJsonLd data={faqLd(a.faq.map((f) => ({ q: f.q, a: textoFaq(f.a) })))} />
+      ) : null}
       <Volver />
       <p className="font-sans text-xs tracking-[0.2em] text-gold uppercase">Artículo · {a.pasaje}</p>
       <h1 className="mt-3 font-serif text-4xl md:text-5xl">{a.title}</h1>
@@ -57,6 +65,20 @@ function ArticuloPage() {
       ))}
 
       <p className="mt-10 font-sans text-sm tracking-wide text-gold">Alejandro Sirit</p>
+
+      {a.faq?.length ? (
+        <section className="mt-12 border-t border-rule pt-10" aria-label="Preguntas frecuentes">
+          <h2 className="font-serif text-3xl">Preguntas frecuentes</h2>
+          <div className="mt-6 space-y-6">
+            {a.faq.map((f) => (
+              <div key={f.q}>
+                <h3 className="font-serif text-xl">{f.q}</h3>
+                <Prosa texto={f.a} className="mt-2 leading-relaxed" />
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <h2 className="mt-12 font-serif text-3xl">Para seguir leyendo</h2>
       <ul className="mt-5 space-y-3">
