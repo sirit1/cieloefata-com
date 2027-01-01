@@ -1,7 +1,7 @@
 /**
  * Feed RSS 2.0 del podcast Cielo Efata.
  *
- * Fuentes de audio, comprobadas el 24 de diciembre de 2026:
+ * Fuentes de audio, comprobadas el 1 de enero de 2027:
  * - «Para oír» no publica MP3. Cada episodio de revelatio.app/episodios
  *   enlaza un M4A público (HTTP 200, audio/mp4, Content-Length real).
  *   La duración sale del átomo mvhd.
@@ -25,7 +25,7 @@ export const SHOW_URL = "https://www.cieloefata.com/podcast";
 export const OWNER_EMAIL = "info@xtrametrik.com";
 
 /** Fecha de armado del feed. Caracas, sin horario de verano. */
-export const FEED_LAST_BUILD = "Thu, 24 Dec 2026 12:00:00 -0400";
+export const FEED_LAST_BUILD = "Fri, 01 Jan 2027 12:00:00 -0400";
 
 const CTA =
   "La primera lección del Curso Experto Bíblico está abierta, sin cuenta, en https://www.cieloefata.com/curso/dia-1.";
@@ -56,6 +56,32 @@ const AUDIO = "https://revelatio.app/audio/episodios";
 const PAGINA = "https://revelatio.app/episodios";
 
 export const EPISODIOS: readonly EpisodioFeed[] = [
+  {
+    id: "tag:cieloefata.com,2027:episodio:la-trampa-de-decretar-en-ano-nuevo",
+    titulo: "La trampa de decretar en Año Nuevo",
+    texto: "Dos voces debaten los decretos y rituales cristianos de fin de año frente a la fidelidad bíblica: a partir de Mateo 7:7, explican que pedir a Dios exige someterse a su voluntad, reconocer el pecado, arrepentirse y perseverar.",
+    enlace: `${PAGINA}/la-trampa-de-decretar-en-ano-nuevo`,
+    audio: `${AUDIO}/la-trampa-de-decretar-en-ano-nuevo.m4a`,
+    bytes: 17227986,
+    segundos: 1364,
+    mime: "audio/x-m4a",
+    publicado: "2027-01-01",
+    hora: 8,
+    tipo: "full",
+  },
+  {
+    id: "tag:cieloefata.com,2026:episodio:gracia-barata-o-santidad-innegociable",
+    titulo: "Gracia barata o santidad innegociable",
+    texto: "Ante la desinformación y el relativismo moral, dos voces discuten si la gracia de Dios tolera la fragilidad humana o transforma al creyente para vivir en santidad, y cierran con siete pasos prácticos centrados en la Escritura, la oración, congregarse y mirar a Cristo.",
+    enlace: `${PAGINA}/gracia-barata-o-santidad-innegociable`,
+    audio: `${AUDIO}/gracia-barata-o-santidad-innegociable.m4a`,
+    bytes: 13638292,
+    segundos: 1075,
+    mime: "audio/x-m4a",
+    publicado: "2026-12-29",
+    hora: 8,
+    tipo: "full",
+  },
   {
     id: "tag:cieloefata.com,2026:episodio:job-dilema-de-la-restitucion",
     titulo: "El dilema de la restitución: el gran cierre de Job",
