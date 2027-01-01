@@ -27,7 +27,7 @@ const EPISODIOS: readonly Episodio[] = [
     duracion: "22:44",
     publicado: "1 de enero de 2027",
     arte: "https://revelatio.app/img/episodios/la-trampa-de-decretar-en-ano-nuevo.jpg",
-    spotify: SPOTIFY_SHOW,
+    spotify: "https://open.spotify.com/episode/389THeogt79vwWooKEQXOW",
     sinopsis:
       "Dos voces debaten los decretos y rituales cristianos de fin de año frente a la fidelidad bíblica: a partir de Mateo 7:7, explican que pedir a Dios exige someterse a su voluntad, reconocer el pecado, arrepentirse y perseverar.",
   },
@@ -38,7 +38,7 @@ const EPISODIOS: readonly Episodio[] = [
     duracion: "17:55",
     publicado: "29 de diciembre de 2026",
     arte: "https://revelatio.app/img/episodios/gracia-barata-o-santidad-innegociable.jpg",
-    spotify: SPOTIFY_SHOW,
+    spotify: "https://open.spotify.com/episode/6X76f7QuHZT37I9y9aD5kZ",
     sinopsis:
       "Ante la desinformación y el relativismo moral, dos voces discuten si la gracia de Dios tolera la fragilidad humana o transforma al creyente para vivir en santidad, y cierran con siete pasos prácticos centrados en la Escritura, la oración, congregarse y mirar a Cristo.",
   },
